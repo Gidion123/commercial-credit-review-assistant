@@ -1,0 +1,121 @@
+{
+  "AKSI": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/AKSI/Final%20Report%20PT%20MSM%20Tbk%20Des%202025-.pdf",
+    "sha256": "d82ec4d48eca1b6d42a8f2174fdde573ef18797d863bd031f7691f02743470f9",
+    "pages": 87,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "LPKR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/LPKR/LPKR%20Interim%2030%20Juni%202026.pdf",
+    "sha256": "5b87d50bbeb8637eecc3bf31c1a87fe1ff8fc16ecdb64f129573e384af041b12",
+    "pages": 140,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "JSMR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW1/JSMR/Laporan%20Keuangan%20JSMR%2031%20Maret%202025%20Unaudited.pdf",
+    "sha256": "8d3dec30e8d49db1d7c7613740bb3e2f5bb04ce6784afd8470840b27196c7f4d",
+    "pages": 183,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "PZZA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/PZZA/FS%20Report%20PZZA%20Q2%202026.pdf",
+    "sha256": "b882cf1bb230b9928d1ebfa822b63d2eb08806013d6952831e3be89be7a4e25a",
+    "pages": 91,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "GJTL": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/GJTL/GJTL%2030Sep26.pdf",
+    "sha256": "94e7269de5c586fcc707647428c758b2d1f5c7b2aede23bc5cea6d5fe2c7e238",
+    "pages": 98,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "ZATA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/ZATA/Audit%20Report%20PT%20Bersama%20Zata%20Jaya_SPD_OPINI_2025_R.pdf",
+    "sha256": "ec34ffba2df1bfa408f84770075f70139b19d9e9890f6db958975368c3b1bdc5",
+    "pages": 74,
+    "split": "dev",
+    "folder": "hybrid"
+  },
+  "BRPT": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/BRPT/BRPT%20Financial%20Statement%2030%20Sept.%202026.pdf",
+    "sha256": "c1383df3bacf130f1e18363cbc7a5044bc192ec7ffdbcfe87295ad073e7c4826",
+    "pages": 251,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "FAST": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/FAST/Fast%20Food%20Indonesia%20Tbk_Consolidation_31_Des_2025.pdf",
+    "sha256": "ba488319f204013a1e5af0328b3ba72adae52750830ed3115793d8c8eb6feab1",
+    "pages": 119,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "WGSH": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW2/WGSH/Report%2030%20Juni%202025.pdf",
+    "sha256": "8913d0f74dfb71ca3a8eae669d4029911334e04fa7b0df45123258bc50512936",
+    "pages": 82,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "LPCK": {
+    "pages": 94,
+    "sha256": "7fe8b5d78e40d225dfda2263b129a580acf82181c8ac45d62042ca7febcaafb1",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/LPCK/FS%20LPCK%20Sep%202026.pdf",
+    "folder": "layout",
+    "split": "dev"
+  },
+  "WIKA": {
+    "pages": 178,
+    "sha256": "944e9e1df65e6a96e2f6168e2b8e6dbf6978e1c7546af99e3e841411b388f533",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/WIKA/LK%20WIKA%20TW%20III%202026.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "GIAA": {
+    "pages": 175,
+    "sha256": "589e475f0f959e03485ea3ab471c8469bdfd4bb7ac6557f70b3fad192442f87b",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/GIAA/LK%20Garuda%20Indonesia%20Juni%202026.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "UVCR": {
+    "pages": 75,
+    "sha256": "5b4ca0aab25a29dd618c38bf8fdda2948086b26eca33968bcfbc24ff8531f2bc",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/UVCR/Final%20Report%20Q2%202026.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "VISI": {
+    "pages": 106,
+    "sha256": "71f5bdd63b2b13069220106a67e93f433573913361b753a4dd6172e15054faf8",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/VISI/2025%20VISI%20Audited%20Report%20Consolidated.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "ZONE": {
+    "pages": 93,
+    "sha256": "7726b750f25b7ae54b2aab4d266366f55b878e60856da39aee4121690e151476",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/ZONE/PT%20Mega%20Perintis%20Tbk%20Jun%202026%20Q2%20R.1.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "SGER": {
+    "pages": 109,
+    "sha256": "23799dc48bd1fea7c84a2029edf2919fc09611f93ad013dfc9eda762ed1544d8",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/SGER/Q2%202026%20SGER_Rev.pdf",
+    "folder": "layout",
+    "split": "held"
+  },
+  "ATIC": {
+    "pages": 144,
+    "sha256": "ced03e10a10ed13ab9b76dff02c01013be48b28123d048309862b043df300d55",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW1/ATIC/Anabatic%20Technologies%20Tbk%2031%20Maret%202026.pdf",
+    "folder": "layout",
+    "split": "held"
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "hold",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "hold",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "hold",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 603
+  },
+  {
+    "doc": "INDF",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 603
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "hold",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 752
+  },
+  {
+    "doc": "ASII",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 752
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "hold",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "hold",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "hold",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 503
+  },
+  {
+    "doc": "SCMA",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 503
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "hold",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "hold",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "hold",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 432
+  },
+  {
+    "doc": "AMRT",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 432
+  }
+]

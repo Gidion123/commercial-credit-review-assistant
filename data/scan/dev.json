@@ -1,0 +1,418 @@
+[
+  {
+    "id": "BOGOR-01",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Cash and cash equivalents",
+    "boxes": [
+      [
+        586,
+        512,
+        784,
+        542
+      ],
+      [
+        850,
+        524,
+        1044,
+        554
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-02",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Deposits",
+    "boxes": [
+      [
+        586,
+        545,
+        784,
+        573
+      ],
+      [
+        850,
+        556,
+        1044,
+        584
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-03",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Trade receivables",
+    "boxes": [
+      [
+        586,
+        576,
+        784,
+        604
+      ],
+      [
+        850,
+        585,
+        1044,
+        613
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-04",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Prepaid tax",
+    "boxes": [
+      [
+        586,
+        605,
+        784,
+        633
+      ],
+      [
+        850,
+        617,
+        1044,
+        645
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-05",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Other receivables",
+    "boxes": [
+      [
+        586,
+        636,
+        784,
+        664
+      ],
+      [
+        850,
+        647,
+        1044,
+        675
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-06",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Inventory",
+    "boxes": [
+      [
+        586,
+        696,
+        784,
+        724
+      ],
+      [
+        850,
+        705,
+        1044,
+        733
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-07",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Current assets",
+    "boxes": [
+      [
+        586,
+        755,
+        784,
+        785
+      ],
+      [
+        850,
+        764,
+        1044,
+        794
+      ]
+    ]
+  },
+  {
+    "id": "BOGOR-08",
+    "doc": "BOGOR",
+    "page": 78,
+    "issuer": "Perumda Tirta Pakuan, Bogor",
+    "periods": [
+      "2020",
+      "2019"
+    ],
+    "unit": "IDR",
+    "label": "Accumulated depreciation",
+    "boxes": [
+      [
+        586,
+        1160,
+        784,
+        1188
+      ],
+      [
+        850,
+        1163,
+        1044,
+        1191
+      ]
+    ]
+  },
+  {
+    "id": "TBN-01",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Sales",
+    "boxes": [
+      [
+        944,
+        520,
+        1188,
+        552
+      ],
+      [
+        1200,
+        516,
+        1455,
+        548
+      ]
+    ]
+  },
+  {
+    "id": "TBN-02",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Operating costs",
+    "boxes": [
+      [
+        944,
+        702,
+        1188,
+        738
+      ],
+      [
+        1200,
+        700,
+        1455,
+        736
+      ]
+    ]
+  },
+  {
+    "id": "TBN-03",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Operating loss",
+    "boxes": [
+      [
+        944,
+        743,
+        1188,
+        777
+      ],
+      [
+        1200,
+        741,
+        1455,
+        775
+      ]
+    ]
+  },
+  {
+    "id": "TBN-04",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Other expenses",
+    "boxes": [
+      [
+        944,
+        862,
+        1188,
+        898
+      ],
+      [
+        1200,
+        860,
+        1455,
+        896
+      ]
+    ]
+  },
+  {
+    "id": "TBN-05",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Other income",
+    "boxes": [
+      [
+        944,
+        902,
+        1188,
+        938
+      ],
+      [
+        1200,
+        899,
+        1455,
+        935
+      ]
+    ]
+  },
+  {
+    "id": "TBN-06",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Net other income",
+    "boxes": [
+      [
+        944,
+        1008,
+        1188,
+        1044
+      ],
+      [
+        1200,
+        1005,
+        1455,
+        1041
+      ]
+    ]
+  },
+  {
+    "id": "TBN-07",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Loss before tax",
+    "boxes": [
+      [
+        944,
+        1086,
+        1188,
+        1124
+      ],
+      [
+        1200,
+        1083,
+        1455,
+        1121
+      ]
+    ]
+  },
+  {
+    "id": "TBN-08",
+    "doc": "TBN",
+    "page": 62,
+    "issuer": "Tuban regional enterprise",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Net loss",
+    "boxes": [
+      [
+        944,
+        1232,
+        1188,
+        1268
+      ],
+      [
+        1200,
+        1229,
+        1455,
+        1265
+      ]
+    ]
+  }
+]

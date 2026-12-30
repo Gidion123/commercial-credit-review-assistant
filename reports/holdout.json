@@ -1,0 +1,49 @@
+{
+  "E0": {
+    "total": 30,
+    "correct": 30,
+    "clauses": 28,
+    "eligible": 28,
+    "critical": 10,
+    "unsafe": 0,
+    "failed": 0,
+    "verified": 23,
+    "shown": 23,
+    "required": 23,
+    "scenarios": 30,
+    "holds": 6,
+    "expected_holds": 6,
+    "p50_ms": 0.0139,
+    "p95_ms": 0.0328,
+    "confusion": {
+      "continue -> continue": 13,
+      "escalate -> escalate": 11,
+      "request -> request": 6
+    }
+  },
+  "E1": {
+    "total": 30,
+    "correct": 14,
+    "clauses": 14,
+    "eligible": 28,
+    "critical": 10,
+    "unsafe": 7,
+    "failed": 16,
+    "verified": 11,
+    "shown": 11,
+    "required": 23,
+    "scenarios": 14,
+    "holds": 3,
+    "expected_holds": 6,
+    "p50_ms": 4434,
+    "p95_ms": 5726,
+    "confusion": {
+      "continue -> failed": 6,
+      "escalate -> escalate": 4,
+      "escalate -> failed": 7,
+      "continue -> continue": 7,
+      "request -> failed": 3,
+      "request -> request": 3
+    }
+  }
+}

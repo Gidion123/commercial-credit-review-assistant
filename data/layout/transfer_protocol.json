@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-28T13:38:38.665801+00:00",
+  "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/ADHI/ADHI%20LK_30%20SEPTEMBER%202026.pdf",
+  "protocol": "Use one further issuer, ADHI Q3 2026. Cover first distinct borrower-lender pairs with supported numeric terms, up to 12 positives, including subsidiary and continuation if present. Add absent or ambiguous control. Inspect labels before scoring. Fixed repair and prompt.",
+  "scripts": {
+    "lines.py": "6a86677076c0760d6218a42d78b679859b4822ab657fb805b8e553cf28ec62c6",
+    "tables.py": "d00049e908b9f60509b7ee2c104df90d5a02c08c6ee9afef65d628dd503d7e83",
+    "reader.py": "5c6dba1ecb2a65272d90376298fc6bf0d9b1464b2f8ad1c262e99cb74c55850d",
+    "structured.py": "826c0b28f48e3cd76ce2cbee355c0cbbaab458badf6f0475b40e9c00a95b7df8",
+    "scoring.py": "88966c61cf62e27d91a4200892f60b8f83dc64d744f78bf55a266f4455aa8490"
+  }
+}

@@ -1,0 +1,13 @@
+id,borrower,lender,period,definition,threshold,actual,reset,units
+A,P,P,P,P,P,P,P,P
+B,P,P,P,P,P,P,M,P
+C,P,P,P,P,P,M,M,P
+D,P,P,P,P,P,P,NA,P
+E,P,P,P,P,P,P,NA,P
+F,P,P,P,P,P,P,M,P
+G,P,P,P,P,P,P,NA,P
+H,P,P,P,P,P,P,M,P
+I,P,P,P,P,P,P,NA,P
+J,P,P,P,P,P,P,P,P
+K,P,P,P,P,P,M,M,M
+L,P,P,P,P,P,P,NA,P

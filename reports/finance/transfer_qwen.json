@@ -1,0 +1,23 @@
+{
+  "seconds": 17.72,
+  "records": [
+    {
+      "doc": "CTRA",
+      "mode": "B",
+      "raw": "C,B",
+      "ms": 2802
+    },
+    {
+      "doc": "ROTI",
+      "mode": "B",
+      "raw": "C,P,R,B",
+      "ms": 4512
+    },
+    {
+      "doc": "ACES",
+      "mode": "B",
+      "raw": "C,P,B",
+      "ms": 3639
+    }
+  ]
+}

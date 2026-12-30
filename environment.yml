@@ -1,0 +1,10 @@
+name: commercial_credit_review
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements-dev.txt
+      - -r requirements-model.txt
+      - -r requirements-scan.txt

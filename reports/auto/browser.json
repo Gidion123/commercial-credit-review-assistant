@@ -1,0 +1,122 @@
+[
+  {
+    "code": "ICBP",
+    "ms": 5462,
+    "model_ms": 172,
+    "cold": true,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "KLBF",
+    "ms": 1349,
+    "model_ms": 212,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "BIRD",
+    "ms": 842,
+    "model_ms": 153,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "SMGR",
+    "ms": 840,
+    "model_ms": 238,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": true
+  },
+  {
+    "code": "MIKA",
+    "ms": 847,
+    "model_ms": 114,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "UNVR",
+    "ms": 840,
+    "model_ms": 104,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": true
+  },
+  {
+    "code": "AALI",
+    "ms": 845,
+    "model_ms": 148,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "ISAT",
+    "ms": 851,
+    "model_ms": 161,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "TOWR",
+    "ms": 843,
+    "model_ms": 245,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "TPIA",
+    "ms": 1352,
+    "model_ms": 214,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "MYOR",
+    "ms": 844,
+    "model_ms": 139,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "UNTR",
+    "ms": 1361,
+    "model_ms": 230,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "ITMG",
+    "ms": 837,
+    "model_ms": 163,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "BSDE",
+    "ms": 1864,
+    "model_ms": 263,
+    "cold": false,
+    "method": "MiniLM + layout",
+    "held": false
+  },
+  {
+    "code": "BSDE",
+    "ms": 1361,
+    "model_ms": 0,
+    "cold": null,
+    "method": "Layout only",
+    "held": false
+  }
+]

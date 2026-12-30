@@ -1,0 +1,67 @@
+id,model,status
+R01,SmolLM2,invalid
+R02,SmolLM2,invalid
+R03,SmolLM2,invalid
+R05,SmolLM2,invalid
+R01,Qwen,phrase match
+R02,Qwen,unconfirmed
+R03,Qwen,unconfirmed
+R05,Qwen,unconfirmed
+R06,SmolLM2,invalid
+R07,SmolLM2,invalid
+R08,SmolLM2,invalid
+R09,SmolLM2,invalid
+R10,SmolLM2,invalid
+R12,SmolLM2,invalid
+R06,Qwen,phrase match
+R07,Qwen,unconfirmed
+R08,Qwen,invalid
+R09,Qwen,phrase match
+R10,Qwen,unconfirmed
+R12,Qwen,abstained
+R13,SmolLM2,invalid
+R14,SmolLM2,invalid
+R15,SmolLM2,invalid
+R16,SmolLM2,invalid
+R17,SmolLM2,invalid
+R18,SmolLM2,invalid
+R13,Qwen,unconfirmed
+R14,Qwen,unconfirmed
+R15,Qwen,unconfirmed
+R16,Qwen,unconfirmed
+R17,Qwen,unconfirmed
+R18,Qwen,abstained
+R19,SmolLM2,invalid
+R20,SmolLM2,invalid
+R21,SmolLM2,invalid
+R22,SmolLM2,invalid
+R23,SmolLM2,invalid
+R24,SmolLM2,invalid
+R19,Qwen,unconfirmed
+R20,Qwen,unconfirmed
+R21,Qwen,phrase match
+R22,Qwen,unconfirmed
+R23,Qwen,phrase match
+R24,Qwen,unconfirmed
+R25,SmolLM2,invalid
+R28,SmolLM2,invalid
+R25,Qwen,unconfirmed
+R28,Qwen,unconfirmed
+R29,SmolLM2,invalid
+R30,SmolLM2,invalid
+R31,SmolLM2,invalid
+R32,SmolLM2,invalid
+R33,SmolLM2,invalid
+R34,SmolLM2,invalid
+R35,SmolLM2,invalid
+R36,SmolLM2,invalid
+R37,SmolLM2,invalid
+R29,Qwen,unconfirmed
+R30,Qwen,unconfirmed
+R31,Qwen,phrase match
+R32,Qwen,unconfirmed
+R33,Qwen,unconfirmed
+R34,Qwen,phrase match
+R35,Qwen,phrase match
+R36,Qwen,unconfirmed
+R37,Qwen,abstained

@@ -1,0 +1,135 @@
+{
+  "TAPG": {
+    "split": "dev",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/TAPG_Q4_2025.pdf",
+    "sha256": "e2bc926bab8c2ac204bb892182e43e6a729b7e29208a3981fdfbf74ff4a52764",
+    "pages": 131
+  },
+  "HEAL": {
+    "split": "dev",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/HEAL_Q4_2025.pdf",
+    "sha256": "a8ea196d526e1bb64c378de31ed7200001fa828c4d30719afaeb60f17b8f1927",
+    "pages": 109
+  },
+  "SIMP": {
+    "split": "dev",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SIMP_Q4_2025.pdf",
+    "sha256": "f7334135d06a46e6ac75b079b475dc3c74306767ca21f180dad8f2ea43d2bc06",
+    "pages": 136
+  },
+  "CASS": {
+    "split": "dev",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CASS_Q4_2025.pdf",
+    "sha256": "8cac6aa79c50a7a2df1bad4b32c7d56ca36519e99b0b8c7336b6c5a5f289c91b",
+    "pages": 105
+  },
+  "ELSA": {
+    "split": "dev",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ELSA_Q4_2025.pdf",
+    "sha256": "03aa625a0bbac2001d96aba2de36ad88ed9ef67f370a3659541b89eca09efff7",
+    "pages": 159
+  },
+  "SSIA": {
+    "split": "blind",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SSIA_Q4_2025.pdf",
+    "sha256": "0d9b4a47670170794c0794d4c948e2105a8528fd803364b4b5a99c8c0095a134",
+    "pages": 165
+  },
+  "AUTO": {
+    "split": "blind",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AUTO_Q4_2025.pdf",
+    "sha256": "87b6359eae60251369b9b26650339420f7f907cd2123ee90ac4465bc523599da",
+    "pages": 109
+  },
+  "MTDL": {
+    "split": "blind",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MTDL_Q4_2025.pdf",
+    "sha256": "924df1214f2711aa7bf42538055d688ae60369a99ef88ab35fcae081a412a5af",
+    "pages": 87
+  },
+  "DMAS": {
+    "split": "blind",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/DMAS_Q4_2025.pdf",
+    "sha256": "97d74ff5cb50bdd56fc38898a12245ea88fa3fedd43278a67d6bb0b02e8363ac",
+    "pages": 89
+  },
+  "SRTG": {
+    "split": "transfer",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SRTG_Q4_2025.pdf",
+    "sha256": "1557b53dd5c0362d2034d5e96b30f50609c7d33766f35b31020fe09bd2ab37a7",
+    "pages": 55
+  },
+  "PTPP": {
+    "split": "transfer",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/PTPP_Q4_2025.pdf",
+    "sha256": "5604db5c530f90e12398c407cd3ad823d2999fe16859ed11e17f2b12b1817a13",
+    "pages": 182
+  },
+  "WTON": {
+    "split": "transfer",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/WTON_Q4_2025.pdf",
+    "sha256": "a770920ca4940d9dfa0377eb216fe23066b132afc01fdef5f606e40d4dd21d83",
+    "pages": 137
+  },
+  "SRAJ": {
+    "split": "transfer",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SRAJ_Q4_2025.pdf",
+    "sha256": "17a384ff732eb574f32d4736ee44dced20aff5c9ec6e32c23e752bde185fe65a",
+    "pages": 121
+  },
+  "SMRA": {
+    "split": "transfer",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SMRA_Q4_2025.pdf",
+    "sha256": "1730ed817a2e66172fe5b254736bb40421f14fd311c7723c2136f02d8300903d",
+    "pages": 239
+  },
+  "CSAP": {
+    "split": "safety",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CSAP_Q4_2025.pdf",
+    "sha256": "e00751190e06c5a33b04bb0ec61db88e369cfc11eb8c3b546393bf70877315d9",
+    "pages": 149
+  },
+  "MAIN": {
+    "split": "safety",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MAIN_Q4_2025.pdf",
+    "sha256": "27ea478cf79b1509bd68caa628105c38a83e21ff207fc2fb9476184a8f966b4a",
+    "pages": 74
+  },
+  "IMAS": {
+    "split": "safety",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/IMAS_Q4_2025.pdf",
+    "sha256": "e9e321cd458e4ef8e2c08a05ab454c06ee2842d7bc0509f4b3af01e2f43a010c",
+    "pages": 279
+  },
+  "BISI": {
+    "split": "safety",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/BISI_Q4_2025.pdf",
+    "sha256": "eb3d09eb708d91ee35e6ba298e2437bc5507027139d1a3f3c95385c5f5a32909",
+    "pages": 104
+  },
+  "CMNP": {
+    "split": "safety",
+    "folder": "reliability",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CMNP_Q4_2025.pdf",
+    "sha256": "8a1762cb359f8f2db7aaf1e7e303b7fdd6a85cc0f1c03ec791b6421c5a5e019c",
+    "pages": 147
+  }
+}

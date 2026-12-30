@@ -1,0 +1,13 @@
+{
+  "final": [
+    "ULTJ",
+    "LSIP",
+    "GGRM"
+  ],
+  "urls": {
+    "ULTJ": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ULTJ_Q4_2025.pdf",
+    "LSIP": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/LSIP_Q4_2025.pdf",
+    "GGRM": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/GGRM_Q4_2025.pdf"
+  },
+  "method": "Same scoring as transfer. Freeze decoder before examining issuer rows. Annual scheduled payments retain the reported sign. Distinct note detail and rate evidence remain exploratory."
+}

@@ -1,0 +1,88 @@
+{
+  "ULTJ": {
+    "notes": [
+      {
+        "page": 84,
+        "lex": 10,
+        "excerpt": " 2 years antara 3 dan 5 tahun / between 3 and 5 years kas kontraktual yang tidak didiskontokan/ total contractual undiscounted cashflows 2025 utang bank jangka pendek 1.622 - - 1.622 short-term bank loans utang usaha 484.062 - - 484.062 trade payables"
+      },
+      {
+        "page": 83,
+        "lex": 9,
+        "excerpt": "ngelola risiko likuiditas dengan memonitor arus kas aktual dan mencocokkan profil jatuh tempo aset dan liabilitas keuangan. liquidity risk arises in situations where the group has difficulty in obtaining funding. liquidity risk is also arises in situati"
+      },
+      {
+        "page": 63,
+        "lex": 4,
+        "excerpt": "sk, interest rate risk, and market (investment) risk. analisis jatuh tempo maturity analysis analisis kematangan pembayaran manfaat untuk sepuluh tahun berikutnya adalah sebagai berikut: maturity analysis of the benefit payments for the next ten years "
+      },
+      {
+        "page": 81,
+        "lex": 4,
+        "excerpt": "gan. termasuk risiko kredit. risiko mata uang asing. risiko suku bunga dan risiko likuiditas. tujuan manajemen risiko perusahaan dan entitas anak secara keseluruhan adalah untuk secara efektif mengendalikan risiko-risiko ini dan meminimalisasi pengaruh"
+      }
+    ],
+    "rates": [
+      {
+        "page": 83,
+        "signal": "Floating",
+        "excerpt": "ebagai akibat kenaikan/ penurunan biaya bunga atas pinjaman dengan tingkat bunga mengambang. as of 31 december 2025, had the interest rates of the loans and borrowings been 0.5% higher/ lower with all other variables held constant, profit before incom"
+      }
+    ],
+    "expenses": [],
+    "scores": [
+      0.7368,
+      0.48904,
+      0.57358,
+      0.31074
+    ],
+    "ms": 70
+  },
+  "LSIP": {
+    "notes": [
+      {
+        "page": 78,
+        "lex": 5,
+        "excerpt": "hir 329 3.558 ending balance dikurangi bagian yang jatuh tempo dalam waktu satu tahun 329 3.558 less current portion bagian jangka panjang - - long-term portion jumlah yang diakui dalam laporan laba rugi dan penghasilan komprehensif lain konsoli"
+      }
+    ],
+    "rates": [],
+    "expenses": [],
+    "scores": [
+      0.55907
+    ],
+    "ms": 25
+  },
+  "GGRM": {
+    "notes": [
+      {
+        "page": 49,
+        "lex": 11,
+        "excerpt": "ed funding resource from reliable high quality lenders. berikut ini adalah jatuh tempo kontraktual dari liabilitas keuangan pada tanggal 31 desember 2025 dan 2024: the following are the contractual maturities of financial liabilities as of 31 december 2025 a"
+      },
+      {
+        "page": 50,
+        "lex": 7,
+        "excerpt": "47 28. instrumen keuangan (lanjutan) 28. financial instruments (continued) risiko likuiditas (lanjutan) liquidity risk (continued) arus kas kurang dari nilai tercatat/ kontraktual/ 1 tahun/ carrying contractual less than 1-2 tahun/ 2-5 tahun/ dalam jut"
+      }
+    ],
+    "rates": [
+      {
+        "page": 50,
+        "signal": "Floating",
+        "excerpt": " dari simpanan di bank dan fasilitas pinjaman yang didasarkan pada tingkat bunga mengambang. the interest rate risk of the company and subsidiaries was arised from deposits with banks and credit facilities, which are based on floating interest rates. "
+      },
+      {
+        "page": 50,
+        "signal": "Fixed",
+        "excerpt": "kat bunga pasar. perseroan mengelola risiko ini dengan menggunakan tingkat bunga tetap untuk tiap pinjaman yang disepakati pada tanggal penarikan atau perpanjangan. the company and subsidiaries minimize the interest rate risk from credit faciliti"
+      }
+    ],
+    "expenses": [],
+    "scores": [
+      0.69023,
+      0.61964
+    ],
+    "ms": 31
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "S01": {
+    "issuer": "Itama Ranoraya",
+    "date": "2025-12-31",
+    "edition": "FY",
+    "url": "https://iris.co.id/public/file_web_itama/Laporan-Keuangan-PT-IRRA-31-Desember-2025.pdf",
+    "sha256": "efef0829e5601015b5016a6f3f393f707fe38b0544cc3bda05f2648c555dc791",
+    "layout": "parallel",
+    "divider": 0.5,
+    "split": "development"
+  },
+  "S02": {
+    "issuer": "Itama Ranoraya",
+    "date": "2026-06-30",
+    "edition": "revised Q2",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/IRRA/Revisi%20Laporan%20Keuangan%20IRRA%20Kuartal%20II%202026.pdf",
+    "sha256": "299d43d6751c9354858466ca259795b2c9b2c34129d759c16bcb8f8260f8b704",
+    "layout": "parallel",
+    "divider": 0.5,
+    "split": "development"
+  },
+  "S04": {
+    "issuer": "Surya Pertiwi",
+    "date": "2025-12-31",
+    "edition": "FY",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/SPTO/SPTO-Financial-Report-FY25.pdf",
+    "sha256": "0cafe66271fc41a8cdbbb715ff874858d77b40984529c637d86c4b8a46f37bdf",
+    "layout": "parallel",
+    "divider": 0.5,
+    "split": "development"
+  },
+  "S05": {
+    "issuer": "Panca Budi Idaman",
+    "date": "2026-09-30",
+    "edition": "Q3",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/PBID/FinancialStatement-2026-III-PBID.pdf",
+    "sha256": "08269c330d86f5f46067d8160973de6a31163f8646210f7017e2d19142c69497",
+    "layout": "narrative",
+    "divider": 0.5,
+    "split": "development"
+  },
+  "S06": {
+    "issuer": "Jakarta Setiabudi Internasional",
+    "date": "2025-12-31",
+    "edition": "FY",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/JSPT/LK-JSPT-Dec%202025.pdf",
+    "sha256": "73e39c30c231bf8503bf31ac03ccd8e001d99c6684d12642af6462fe7b1ed0c1",
+    "layout": "table",
+    "divider": 0.5,
+    "split": "transfer"
+  },
+  "S07": {
+    "issuer": "Chitose Internasional",
+    "date": "2024-12-31",
+    "edition": "FY",
+    "url": "https://www.chitose-indonesia.com/downloads/2%29Informasi%20Investor/3.Laporan%20Keuangan/1.Laporan%20Keuangan%20Tahunan/Laporan%20Keuangan%2031%20Desember%202024.pdf",
+    "sha256": "7993b32a55f3201aa8d79444e6540c2ae841b0cdecf4a8b092ef4310bb91a748",
+    "layout": "parallel",
+    "divider": 0.53,
+    "split": "transfer"
+  }
+}

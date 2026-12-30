@@ -1,0 +1,12 @@
+{"id": "A", "mode": "E5", "response": "[\"S1\",\">=\",\"1.25\"]", "ms": 2227, "inputs": 133, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "B", "mode": "E5", "response": "[\"S1\",\">=\",\"1.25\"]", "ms": 2396, "inputs": 130, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "C", "mode": "E5", "response": "[\"S1\",\">=\",\"1.15\"]", "ms": 2487, "inputs": 134, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "D", "mode": "E5", "response": "[\"S1\",\">=\",\"1.00\"]", "ms": 2502, "inputs": 130, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "E", "mode": "E5", "response": "[\"S1\",\"<=\", \"2.50\"]", "ms": 2429, "inputs": 128, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "F", "mode": "E5", "response": "[\"S1\",\">\", \"1.2\"]", "ms": 2346, "inputs": 128, "outputs": 11, "device": "cpu", "load_ms": 1088}
+{"id": "G", "mode": "E5", "response": "[\"S2\",\">=\",\"1.30\"]", "ms": 2461, "inputs": 127, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "H", "mode": "E5", "response": "[\"S2\",\">=\",\"1.4\"]", "ms": 2393, "inputs": 126, "outputs": 12, "device": "cpu", "load_ms": 1088}
+{"id": "I", "mode": "E5", "response": "[\"S1\",\">=\",\"2.0\"]", "ms": 2403, "inputs": 131, "outputs": 12, "device": "cpu", "load_ms": 1088}
+{"id": "J", "mode": "E5", "response": "[\"S1\",\">=\",\"1.25\"]", "ms": 2396, "inputs": 127, "outputs": 13, "device": "cpu", "load_ms": 1088}
+{"id": "K", "mode": "E5", "response": "[\"S1\",\">=\",\"1.1\"]", "ms": 2349, "inputs": 127, "outputs": 12, "device": "cpu", "load_ms": 1088}
+{"id": "L", "mode": "E5", "response": "[\"S1\",\"<=\",\"2.10\"]", "ms": 2449, "inputs": 129, "outputs": 13, "device": "cpu", "load_ms": 1088}

@@ -1,0 +1,18 @@
+[
+  {
+    "test": "S01 OCBC DSCR",
+    "visible_ms": 3610
+  },
+  {
+    "test": "S01 CTBC DER rejection",
+    "visible_ms": 2394
+  },
+  {
+    "test": "S01 CTBC DER recovery",
+    "visible_ms": 2909
+  },
+  {
+    "test": "S06 Wynncor DSCR",
+    "visible_ms": 3928
+  }
+]

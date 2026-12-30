@@ -1,0 +1,7 @@
+code,page,columns,rows,native_ms,ocr_ms,vision_ms,vision_init_ms,vision_peak_mib
+PPRE,10,5,54,25,1458,310,131,1156
+PPRE,11,5,57,10,1417,259,131,1156
+OILS,8,5,44,4,539,296,124,1162
+OILS,9,4,48,4,743,259,124,1162
+OMRE,9,6,54,7,1038,276,126,1136
+OMRE,10,6,68,11,1836,254,126,1136

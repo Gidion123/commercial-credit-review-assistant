@@ -1,0 +1,48 @@
+[
+  {
+    "page": 5,
+    "dpi": 190,
+    "ms": 1346,
+    "rows": [
+      "utang bank 1.622 17 1.694 bank loans",
+      "utang sewa 12.154 21 9093 lease payables",
+      "utang sewa 29.748 21 27.061 lease payables"
+    ],
+    "review_only": true
+  },
+  {
+    "page": 5,
+    "dpi": 260,
+    "ms": 1590,
+    "rows": [
+      "utang bank 1.622 17 1.694 bank loans",
+      "utang sewa 12.154 21 9.093 lease payables",
+      "utang sewa 29.748 21 27.061 lease payables"
+    ],
+    "review_only": true
+  },
+  {
+    "page": 7,
+    "dpi": 190,
+    "ms": 1813,
+    "rows": [
+      "beban keuangan ( 128) 32,17 ( 127) finance expense",
+      "ti laba sebelum beban pajak",
+      ": penghasilan 1.747.088 1.506.963 profit before income tax expense",
+      "beban pajak penghasilan ( 369.628) 33c \u00ab 353.047) income tax expense"
+    ],
+    "review_only": true
+  },
+  {
+    "page": 7,
+    "dpi": 260,
+    "ms": 2124,
+    "rows": [
+      "beban keuangan ( 128) 32,17 ( 127) finance expense",
+      "laba sebelum beban pajak",
+      "| penghasilan 1.747.088 1.506.963 profit before income tax expense",
+      "beban pajak penghasilan ( 369.628) 33c ( 353.047) income tax expense |"
+    ],
+    "review_only": true
+  }
+]

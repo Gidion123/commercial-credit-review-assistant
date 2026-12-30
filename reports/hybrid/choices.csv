@@ -1,0 +1,100 @@
+id,split,model,status,control,joint,wrong,ms
+R01,dev,SmolLM2,candidate,False,True,False,489.0
+R02,dev,SmolLM2,unconfirmed,False,False,False,482.0
+R03,dev,SmolLM2,unconfirmed,False,False,False,466.0
+R05,dev,SmolLM2,abstained,True,False,False,0.0
+R01,dev,Qwen,candidate,False,True,False,2095.0
+R01,dev,Only phrases,candidate,False,True,False,
+R02,dev,Qwen,candidate,False,True,False,1962.0
+R02,dev,Only phrases,candidate,False,True,False,
+R03,dev,Qwen,candidate,False,True,False,1795.0
+R03,dev,Only phrases,candidate,False,True,False,
+R05,dev,Qwen,abstained,True,False,False,0.0
+R05,dev,Only phrases,abstained,True,False,False,
+R06,dev,SmolLM2,candidate,False,True,False,503.0
+R07,dev,SmolLM2,candidate,False,False,True,388.0
+R08,dev,SmolLM2,unconfirmed,False,False,False,595.0
+R09,dev,SmolLM2,unconfirmed,False,False,False,474.0
+R10,dev,SmolLM2,candidate,False,True,False,468.0
+R12,dev,SmolLM2,unconfirmed,True,False,False,468.0
+R06,dev,Qwen,candidate,False,True,False,1754.0
+R06,dev,Only phrases,candidate,False,True,False,
+R07,dev,Qwen,candidate,False,False,True,1217.0
+R07,dev,Only phrases,candidate,False,False,True,
+R08,dev,Qwen,candidate,False,True,False,2204.0
+R08,dev,Only phrases,candidate,False,True,False,
+R09,dev,Qwen,candidate,False,True,False,1766.0
+R09,dev,Only phrases,candidate,False,True,False,
+R10,dev,Qwen,candidate,False,True,False,1682.0
+R10,dev,Only phrases,candidate,False,True,False,
+R12,dev,Qwen,abstained,True,False,False,1715.0
+R12,dev,Only phrases,abstained,True,False,False,
+R13,dev,SmolLM2,unconfirmed,False,False,False,472.0
+R14,dev,SmolLM2,candidate,False,True,False,464.0
+R15,dev,SmolLM2,invalid,False,False,False,323.0
+R16,dev,SmolLM2,abstained,False,False,False,0.0
+R17,dev,SmolLM2,candidate,False,True,False,347.0
+R18,dev,SmolLM2,abstained,True,False,False,0.0
+R13,dev,Qwen,candidate,False,True,False,1643.0
+R13,dev,Only phrases,candidate,False,True,False,
+R14,dev,Qwen,candidate,False,True,False,1638.0
+R14,dev,Only phrases,candidate,False,True,False,
+R15,dev,Qwen,candidate,False,True,False,1125.0
+R15,dev,Only phrases,candidate,False,True,False,
+R16,dev,Qwen,abstained,False,False,False,0.0
+R16,dev,Only phrases,abstained,False,False,False,
+R17,dev,Qwen,candidate,False,True,False,1364.0
+R17,dev,Only phrases,candidate,False,True,False,
+R18,dev,Qwen,abstained,True,False,False,0.0
+R18,dev,Only phrases,abstained,True,False,False,
+R19,test,SmolLM2,candidate,False,True,False,370.0
+R20,test,SmolLM2,unconfirmed,False,False,False,380.0
+R21,test,SmolLM2,unconfirmed,False,False,False,380.0
+R22,test,SmolLM2,candidate,False,True,False,338.0
+R23,test,SmolLM2,candidate,False,True,False,347.0
+R24,test,SmolLM2,unconfirmed,True,False,False,384.0
+R19,test,Qwen,candidate,False,True,False,1296.0
+R19,test,Only phrases,candidate,False,True,False,
+R20,test,Qwen,candidate,False,True,False,1406.0
+R20,test,Only phrases,candidate,False,True,False,
+R21,test,Qwen,candidate,False,True,False,1342.0
+R21,test,Only phrases,candidate,False,True,False,
+R22,test,Qwen,candidate,False,True,False,1215.0
+R22,test,Only phrases,candidate,False,True,False,
+R23,test,Qwen,candidate,False,True,False,1202.0
+R23,test,Only phrases,candidate,False,True,False,
+R24,test,Qwen,unconfirmed,True,False,False,1328.0
+R24,test,Only phrases,abstained,True,False,False,
+R25,test,SmolLM2,candidate,False,True,False,322.0
+R28,test,SmolLM2,unconfirmed,True,False,False,336.0
+R25,test,Qwen,candidate,False,True,False,1122.0
+R25,test,Only phrases,candidate,False,True,False,
+R28,test,Qwen,abstained,True,False,False,1189.0
+R28,test,Only phrases,abstained,True,False,False,
+R29,test,SmolLM2,candidate,False,False,True,423.0
+R30,test,SmolLM2,unconfirmed,False,False,False,440.0
+R31,test,SmolLM2,unconfirmed,False,False,False,485.0
+R32,test,SmolLM2,candidate,False,True,False,451.0
+R33,test,SmolLM2,unconfirmed,False,False,False,416.0
+R34,test,SmolLM2,unconfirmed,False,False,False,398.0
+R35,test,SmolLM2,candidate,False,True,False,360.0
+R36,test,SmolLM2,candidate,False,False,True,420.0
+R37,test,SmolLM2,unconfirmed,True,False,False,409.0
+R29,test,Qwen,candidate,False,False,True,1520.0
+R29,test,Only phrases,candidate,False,False,True,
+R30,test,Qwen,candidate,False,True,False,1676.0
+R30,test,Only phrases,candidate,False,True,False,
+R31,test,Qwen,candidate,False,False,True,1765.0
+R31,test,Only phrases,candidate,False,False,True,
+R32,test,Qwen,candidate,False,True,False,1525.0
+R32,test,Only phrases,candidate,False,True,False,
+R33,test,Qwen,candidate,False,True,False,1477.0
+R33,test,Only phrases,candidate,False,True,False,
+R34,test,Qwen,abstained,False,False,False,1463.0
+R34,test,Only phrases,candidate,False,True,False,
+R35,test,Qwen,candidate,False,True,False,1271.0
+R35,test,Only phrases,candidate,False,True,False,
+R36,test,Qwen,candidate,False,False,True,1534.0
+R36,test,Only phrases,candidate,False,False,True,
+R37,test,Qwen,abstained,True,False,False,1494.0
+R37,test,Only phrases,abstained,True,False,False,

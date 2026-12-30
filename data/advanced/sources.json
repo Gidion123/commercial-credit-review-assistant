@@ -1,0 +1,65 @@
+{
+  "ERAA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW1/ERAA/FinancialStatement-2026-I-ERAA.pdf",
+    "folder": "advanced",
+    "sha256": "9a956c808802ba9986146147936fcce3dd72d3d13da9b256f7572c6d54dd5e64",
+    "pages": 122,
+    "split": "blind"
+  },
+  "JARR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/JARR/Laporan%20Keuangan%20Triwulan%203%202026%20PT%20JAR.pdf",
+    "folder": "advanced",
+    "sha256": "2138c6b3186c471849936cdb757e828ce78da7e5efca713eace4ebec9ac51795",
+    "pages": 62,
+    "split": "development"
+  },
+  "JATI": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/JATI/FS%20JATI%2030%20Juni%202026.pdf",
+    "folder": "advanced",
+    "sha256": "36aa9e42404537f8062fc492157ee43310ea639522b24023fad3c787e51316d1",
+    "pages": 58,
+    "split": "development"
+  },
+  "KAEF": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/KAEF/LK%20KAEF%20SEPTEMBER%202026.pdf",
+    "folder": "advanced",
+    "sha256": "30d16f679345e02dbba94a23539c406cb48243dcbdfac4227efbca6635820faa",
+    "pages": 192,
+    "split": "blind"
+  },
+  "MAPI": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/MAPI/Final%20Report%20PT%20Mitra%20Adiperkasa%20Tbk%2031%20Des%202025.pdf",
+    "folder": "advanced",
+    "sha256": "c9b5ab7c2129614d09088a5757a2602c1b6de3581f43efe471ce1d273494e1ad",
+    "pages": 141,
+    "split": "blind"
+  },
+  "MERK": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202020/Audit/MERK/Laporan%20Keuangan_31%20Des%202020rev_MERK_06052021.pdf",
+    "folder": "advanced",
+    "sha256": "27bcd05623d25d6830cb328aba5991073bef28009d08d236bc8a8676f6a58909",
+    "pages": 66,
+    "split": "blind"
+  },
+  "SPK": {
+    "url": "https://sungaipenuhkota.go.id/storage/upload/dokumen/DFAIdinDyDsaH7A5DP8ymp4ujd9t4VFa6B0nwG3r.pdf",
+    "folder": "advanced",
+    "sha256": "12e49606c116e2bfae63ef7edb5048775f92faaf40c8a4020a1f2662ab029130",
+    "pages": 16,
+    "split": "development"
+  },
+  "TEBO": {
+    "url": "https://www.tebokab.go.id/storage/files/Laporan%20Keuangan%20Daerah%20Tahun%202023/26.%20Laporan%20Keuangan%20BUMD_Perusahaan%20Daerah.pdf",
+    "folder": "advanced",
+    "sha256": "1bf75a43591b90078f296f2a758fa8cb2af88c5aca5e36e101452c9ff76ae262",
+    "pages": 21,
+    "split": "development"
+  },
+  "TSPC": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/q4_2023/TSPC_Q4_2023.pdf",
+    "folder": "advanced",
+    "sha256": "58451cae701cc225c700025e50403184eca2437fa073344a7c1522b5c7ff7f04",
+    "pages": 101,
+    "split": "blind"
+  }
+}

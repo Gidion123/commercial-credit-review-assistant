@@ -1,0 +1,47 @@
+{
+  "old": {
+    "target": 39,
+    "returned": 25,
+    "page_terms": 25,
+    "exact": 25,
+    "unsupported": 0,
+    "wrong": 0,
+    "miss": 14,
+    "cross": 16,
+    "cross_exact": 2,
+    "controls": 11,
+    "calls": 26,
+    "p50": 1620,
+    "p95": 2043
+  },
+  "rules": {
+    "target": 39,
+    "returned": 38,
+    "page_terms": 38,
+    "exact": 38,
+    "unsupported": 0,
+    "wrong": 0,
+    "miss": 1,
+    "cross": 16,
+    "cross_exact": 16,
+    "controls": 11,
+    "calls": 0,
+    "p50": null,
+    "p95": null
+  },
+  "layout": {
+    "target": 39,
+    "returned": 38,
+    "page_terms": 38,
+    "exact": 38,
+    "unsupported": 0,
+    "wrong": 0,
+    "miss": 1,
+    "cross": 16,
+    "cross_exact": 16,
+    "controls": 11,
+    "calls": 38,
+    "p50": 1559,
+    "p95": 1944
+  }
+}

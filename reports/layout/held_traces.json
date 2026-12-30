@@ -1,0 +1,983 @@
+[
+  {
+    "id": "B01",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "pos": 2563,
+      "bank_page": 105
+    },
+    "old_ms": 1825,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        91,
+        629,
+        487,
+        640
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "layout": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        91,
+        629,
+        487,
+        640
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1755,
+    "choices": 3
+  },
+  {
+    "id": "B02",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": {
+      "page": 105,
+      "op": "<=",
+      "value": "3",
+      "pos": 2591,
+      "bank_page": 105
+    },
+    "old_ms": 1659,
+    "old_status": "review candidate",
+    "old_raw": "2",
+    "rules": {
+      "page": 105,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        91,
+        629,
+        487,
+        654
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "layout": {
+      "page": 105,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        91,
+        629,
+        487,
+        654
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1828,
+    "choices": 3
+  },
+  {
+    "id": "B03",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "pos": 2634,
+      "bank_page": 105
+    },
+    "old_ms": 1806,
+    "old_status": "review candidate",
+    "old_raw": "3",
+    "rules": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        91,
+        643,
+        487,
+        667
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "layout": {
+      "page": 105,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        91,
+        643,
+        487,
+        667
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 105,
+      "subject_page": 105
+    },
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1863,
+    "choices": 3
+  },
+  {
+    "id": "B04",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": {
+      "page": 135,
+      "op": ">=",
+      "value": "1",
+      "pos": 2541,
+      "bank_page": 135
+    },
+    "old_ms": 1780,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": {
+      "page": 135,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        97,
+        558,
+        404,
+        568
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 135,
+      "subject_page": 135
+    },
+    "layout": {
+      "page": 135,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        97,
+        558,
+        404,
+        568
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 135,
+      "subject_page": 135
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1747,
+    "choices": 3
+  },
+  {
+    "id": "B05",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": null,
+    "old_ms": 1651,
+    "old_status": "model disagreement",
+    "old_raw": "3",
+    "rules": {
+      "page": 135,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        98,
+        572,
+        436,
+        583
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 135,
+      "subject_page": 135
+    },
+    "layout": null,
+    "status": "reader mismatch",
+    "raw": "3",
+    "ms": 1696,
+    "choices": 3
+  },
+  {
+    "id": "B06",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": {
+      "page": 135,
+      "op": ">=",
+      "value": "1.1",
+      "pos": 2623,
+      "bank_page": 135
+    },
+    "old_ms": 1709,
+    "old_status": "review candidate",
+    "old_raw": "3",
+    "rules": {
+      "page": 135,
+      "op": ">=",
+      "value": "1.1",
+      "bounds": [
+        97,
+        586,
+        458,
+        597
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 135,
+      "subject_page": 135
+    },
+    "layout": {
+      "page": 135,
+      "op": ">=",
+      "value": "1.1",
+      "bounds": [
+        97,
+        586,
+        458,
+        597
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 135,
+      "subject_page": 135
+    },
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1653,
+    "choices": 3
+  },
+  {
+    "id": "B07",
+    "doc": "WIKA",
+    "parse_ms": 1463,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B08",
+    "doc": "UVCR",
+    "parse_ms": 509,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B09",
+    "doc": "VISI",
+    "parse_ms": 714,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 69,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        125,
+        761,
+        501,
+        770
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 69
+    },
+    "layout": {
+      "page": 69,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        125,
+        761,
+        501,
+        770
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 69
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1721,
+    "choices": 3
+  },
+  {
+    "id": "B10",
+    "doc": "VISI",
+    "parse_ms": 714,
+    "old": {
+      "page": 69,
+      "op": ">=",
+      "value": "1",
+      "pos": 2925,
+      "bank_page": 69
+    },
+    "old_ms": 1852,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": {
+      "page": 70,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        125,
+        285,
+        501,
+        294
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "layout": {
+      "page": 70,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        125,
+        285,
+        501,
+        294
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1798,
+    "choices": 3
+  },
+  {
+    "id": "B11",
+    "doc": "VISI",
+    "parse_ms": 714,
+    "old": {
+      "page": 69,
+      "op": ">=",
+      "value": "1.25",
+      "pos": 3254,
+      "bank_page": 69
+    },
+    "old_ms": 1774,
+    "old_status": "review candidate",
+    "old_raw": "2",
+    "rules": {
+      "page": 70,
+      "op": ">=",
+      "value": "1.25",
+      "bounds": [
+        125,
+        353,
+        501,
+        364
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "layout": {
+      "page": 70,
+      "op": ">=",
+      "value": "1.25",
+      "bounds": [
+        125,
+        353,
+        501,
+        364
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1786,
+    "choices": 3
+  },
+  {
+    "id": "B12",
+    "doc": "VISI",
+    "parse_ms": 714,
+    "old": {
+      "page": 69,
+      "op": "<=",
+      "value": "1.5",
+      "pos": 3348,
+      "bank_page": 69
+    },
+    "old_ms": 1832,
+    "old_status": "review candidate",
+    "old_raw": "3",
+    "rules": {
+      "page": 70,
+      "op": "<=",
+      "value": "1.5",
+      "bounds": [
+        125,
+        367,
+        501,
+        377
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "layout": {
+      "page": 70,
+      "op": "<=",
+      "value": "1.5",
+      "bounds": [
+        125,
+        367,
+        501,
+        377
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 69,
+      "subject_page": 70
+    },
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1804,
+    "choices": 3
+  },
+  {
+    "id": "B13",
+    "doc": "VISI",
+    "parse_ms": 714,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B14",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "competing limits",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B15",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": {
+      "page": 63,
+      "op": ">=",
+      "value": "1",
+      "pos": 1107,
+      "bank_page": 63
+    },
+    "old_ms": 1606,
+    "old_status": "review candidate",
+    "old_raw": "2",
+    "rules": null,
+    "layout": null,
+    "status": "multiple facilities",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B16",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B17",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B18",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": {
+      "page": 67,
+      "op": "<=",
+      "value": "1.5",
+      "pos": 667,
+      "bank_page": 67
+    },
+    "old_ms": 1401,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": {
+      "page": 67,
+      "op": "<=",
+      "value": "1.5",
+      "bounds": [
+        140,
+        179,
+        492,
+        198
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 67,
+      "subject_page": 67
+    },
+    "layout": {
+      "page": 67,
+      "op": "<=",
+      "value": "1.5",
+      "bounds": [
+        140,
+        179,
+        492,
+        198
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 67,
+      "subject_page": 67
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1390,
+    "choices": 2
+  },
+  {
+    "id": "B19",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": {
+      "page": 67,
+      "op": ">=",
+      "value": "1",
+      "pos": 755,
+      "bank_page": 67
+    },
+    "old_ms": 1377,
+    "old_status": "review candidate",
+    "old_raw": "2",
+    "rules": {
+      "page": 67,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        140,
+        201,
+        493,
+        209
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 67,
+      "subject_page": 67
+    },
+    "layout": {
+      "page": 67,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        140,
+        201,
+        493,
+        209
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 67,
+      "subject_page": 67
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1350,
+    "choices": 2
+  },
+  {
+    "id": "B20",
+    "doc": "ZONE",
+    "parse_ms": 686,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B21",
+    "doc": "SGER",
+    "parse_ms": 844,
+    "old": {
+      "page": 65,
+      "op": "<=",
+      "value": "3",
+      "pos": 738,
+      "bank_page": 65
+    },
+    "old_ms": 1695,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": {
+      "page": 65,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        166,
+        245,
+        411,
+        255
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 65,
+      "subject_page": 65
+    },
+    "layout": {
+      "page": 65,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        166,
+        245,
+        411,
+        255
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 65,
+      "subject_page": 65
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1717,
+    "choices": 4
+  },
+  {
+    "id": "B22",
+    "doc": "SGER",
+    "parse_ms": 844,
+    "old": {
+      "page": 65,
+      "op": ">=",
+      "value": "1",
+      "pos": 1281,
+      "bank_page": 65
+    },
+    "old_ms": 1678,
+    "old_status": "review candidate",
+    "old_raw": "4",
+    "rules": {
+      "page": 65,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        167,
+        319,
+        354,
+        327
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 65,
+      "subject_page": 65
+    },
+    "layout": {
+      "page": 65,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        167,
+        319,
+        354,
+        327
+      ],
+      "lane": "left",
+      "table": false,
+      "bank_page": 65,
+      "subject_page": 65
+    },
+    "status": "candidate",
+    "raw": "4",
+    "ms": 1724,
+    "choices": 4
+  },
+  {
+    "id": "B23",
+    "doc": "SGER",
+    "parse_ms": 844,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "competing limits",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B24",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": {
+      "page": 93,
+      "op": ">=",
+      "value": "1",
+      "pos": 873,
+      "bank_page": 93
+    },
+    "old_ms": 1231,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B25",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": {
+      "page": 93,
+      "op": ">=",
+      "value": "1.25",
+      "pos": 1407,
+      "bank_page": 93
+    },
+    "old_ms": 1455,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B26",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": {
+      "page": 93,
+      "op": ">=",
+      "value": "1",
+      "pos": 1497,
+      "bank_page": 93
+    },
+    "old_ms": 1394,
+    "old_status": "review candidate",
+    "old_raw": "2",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B27",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B28",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B29",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B30",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": {
+      "page": 93,
+      "op": ">=",
+      "value": "1",
+      "pos": 3110,
+      "bank_page": 93
+    },
+    "old_ms": 1816,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B31",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": {
+      "page": 99,
+      "op": ">=",
+      "value": "1",
+      "pos": 842,
+      "bank_page": 99
+    },
+    "old_ms": 1608,
+    "old_status": "review candidate",
+    "old_raw": "1",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B32",
+    "doc": "ATIC",
+    "parse_ms": 415,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B33",
+    "doc": "GIAA",
+    "parse_ms": 894,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tests": {
+    "local_with_assets": 269,
+    "clean_pass": 202,
+    "clean_optional_skips": 67,
+    "warning": "Starlette TestClient httpx deprecation"
+  },
+  "recorded_notebooks_replayed": 73,
+  "chrome": {
+    "issuers": 12,
+    "live_memos": [
+      "LPPF",
+      "ACES"
+    ],
+    "mobile_width": 390,
+    "prior_statement_runs": 15,
+    "scenarios": [
+      "unknown",
+      "invalid exposure",
+      "100 bp",
+      "state across views"
+    ],
+    "median_extract_ms": 789.5,
+    "median_render_ms": 1121.5
+  },
+  "health": {
+    "streamlit": "ok",
+    "api": "rules only"
+  },
+  "scope": "Review demonstration. Blind results are separate from release replay."
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "PWK-01",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "1.948.115.437|916.133.522",
+    "ms": 31.84
+  },
+  {
+    "id": "PWK-01",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "1.948.115.437|916.133.522",
+    "ms": 21.35
+  },
+  {
+    "id": "PWK-02",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "12.556.312.350|10.109.668.740",
+    "ms": 35.15
+  },
+  {
+    "id": "PWK-02",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "142.556.312.350|10.109.668.740",
+    "ms": 19.96
+  },
+  {
+    "id": "PWK-03",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "(975.630.527)|_(838.732.405)",
+    "ms": 31.51
+  },
+  {
+    "id": "PWK-03",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "(975.630.527)|(838.732.4085)",
+    "ms": 15.17
+  },
+  {
+    "id": "PWK-04",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "11.580.681.823|9.270.936.335",
+    "ms": 31.17
+  },
+  {
+    "id": "PWK-04",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "171.580.681.823|9.270.938.335",
+    "ms": 18.25
+  },
+  {
+    "id": "PWK-05",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "244.589.200|247.701.200",
+    "ms": 31.51
+  },
+  {
+    "id": "PWK-05",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "244.589.2000|247.701.200",
+    "ms": 15.5
+  },
+  {
+    "id": "PWK-06",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "2.100.655.244|1.526.292.033",
+    "ms": 31.06
+  },
+  {
+    "id": "PWK-06",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "2.100.655.244|1.526.292.033",
+    "ms": 17.27
+  },
+  {
+    "id": "PWK-07",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "17.367.546.477|14.957.349.304",
+    "ms": 29.46
+  },
+  {
+    "id": "PWK-07",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "17.367.546.477|14.957.349.304",
+    "ms": 15.49
+  },
+  {
+    "id": "PWK-08",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "|",
+    "ms": 27.05
+  },
+  {
+    "id": "PWK-08",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "|-",
+    "ms": 2.51
+  },
+  {
+    "id": "LAM-01",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "30.554.940.825|27.242.581.986",
+    "ms": 33.83
+  },
+  {
+    "id": "LAM-01",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "30.554.940.825|227.242.581.986",
+    "ms": 20.76
+  },
+  {
+    "id": "LAM-02",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "6.963.225.664|6.242.711.323",
+    "ms": 34.98
+  },
+  {
+    "id": "LAM-02",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "6.963.225.664|6.242.711.323",
+    "ms": 18.34
+  },
+  {
+    "id": "LAM-03",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "3.336.268.834|3.273.317.543",
+    "ms": 32.23
+  },
+  {
+    "id": "LAM-03",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "3.336.268.834|3.273.317.543",
+    "ms": 18.82
+  },
+  {
+    "id": "LAM-04",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "2.941.795.338|1.959.404.806",
+    "ms": 34.33
+  },
+  {
+    "id": "LAM-04",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "2.941.795.338|1.959.404.806",
+    "ms": 19.25
+  },
+  {
+    "id": "LAM-05",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "232.287.628|18.333.340",
+    "ms": 34.18
+  },
+  {
+    "id": "LAM-05",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "232.287.628|18.333.340",
+    "ms": 16.11
+  },
+  {
+    "id": "LAM-06",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "674.930.311|728.791.468",
+    "ms": 33.77
+  },
+  {
+    "id": "LAM-06",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "674.930.311|728.791.468",
+    "ms": 16.32
+  },
+  {
+    "id": "LAM-07",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "44.703.448.600|39.465.140.466",
+    "ms": 32.18
+  },
+  {
+    "id": "LAM-07",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "44,703.448.600|339.465.140.466",
+    "ms": 20.14
+  },
+  {
+    "id": "LAM-08",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "68.999.729.590|63.550.110.378",
+    "ms": 29.65
+  },
+  {
+    "id": "LAM-08",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "68.999.729.590|63.550.110.378",
+    "ms": 20.3
+  },
+  {
+    "id": "BOM-01",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "1.052.148.905,00|2.188.797.301,00",
+    "ms": 26.67
+  },
+  {
+    "id": "BOM-01",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "1.052.148.905,00|2.188.797.301,00",
+    "ms": 20.96
+  },
+  {
+    "id": "BOM-02",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "5.745.018.780,00|5.444.131.342,00",
+    "ms": 28.08
+  },
+  {
+    "id": "BOM-02",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "5.745.018.780,00|5.444.131.342,00",
+    "ms": 20.54
+  },
+  {
+    "id": "BOM-03",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "(4.229.511.815,33)|(2.642.144.810,28)",
+    "ms": 27.47
+  },
+  {
+    "id": "BOM-03",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "(4.229.511.815,33)|(2.642.144.810,28)",
+    "ms": 22.04
+  },
+  {
+    "id": "BOM-04",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "16.818.977,00|8.588.683,00",
+    "ms": 27.21
+  },
+  {
+    "id": "BOM-04",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "16.818.977,00|8.588.683,00",
+    "ms": 16.21
+  },
+  {
+    "id": "BOM-05",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "189.711.352,00|189.711.352,00",
+    "ms": 27.48
+  },
+  {
+    "id": "BOM-05",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "189.711.352,00|189.711.352,00",
+    "ms": 18.62
+  },
+  {
+    "id": "BOM-06",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "146.734.329,00|230.094.121,00",
+    "ms": 27.3
+  },
+  {
+    "id": "BOM-06",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "146.734.329,00|230.094.121,00",
+    "ms": 18.8
+  },
+  {
+    "id": "BOM-07",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "64.030.000,00|64.030.000,00",
+    "ms": 27.34
+  },
+  {
+    "id": "BOM-07",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "64.030.000,00|64.030.000,00",
+    "ms": 17.03
+  },
+  {
+    "id": "BOM-08",
+    "reader": "PaddleOCR",
+    "mode": "plain",
+    "raw": "2.984.950.527,67|5.483.207.988,72",
+    "ms": 27.33
+  },
+  {
+    "id": "BOM-08",
+    "reader": "Tesseract",
+    "mode": "trim",
+    "raw": "2.984.950.527,67|5.483.207.988,72",
+    "ms": 20.52
+  }
+]

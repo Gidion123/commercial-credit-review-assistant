@@ -1,0 +1,30 @@
+[
+  {
+    "case": "BZM",
+    "ms": 2384
+  },
+  {
+    "case": "BZM OCR",
+    "ms": 3923
+  },
+  {
+    "case": "BDM",
+    "ms": 1870
+  },
+  {
+    "case": "Conflict",
+    "ms": 2401
+  },
+  {
+    "case": "Syndication",
+    "ms": 2890
+  },
+  {
+    "case": "Subsidiary",
+    "ms": 2886
+  },
+  {
+    "case": "Missing metric",
+    "ms": 140
+  }
+]

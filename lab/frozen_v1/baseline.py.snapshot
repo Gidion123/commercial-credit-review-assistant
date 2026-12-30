@@ -1,0 +1,50 @@
+"""Bounded phrase grammar for authored covenant packets."""
+
+import re
+
+from .finance import number
+
+OPS = {
+    ">=": [
+        "at least",
+        "no less than",
+        "minimum",
+        "not below",
+        "minimum of",
+        "floor of",
+        "minimal",
+        ">=",
+        "≥",
+    ],
+    "<=": ["at most", "no more than", "maximum", "maximum of", "not above", "maksimal", "<=", "≤"],
+    ">": ["strictly above", "greater than", "exceed", "above", ">"],
+    "<": ["strictly below", "less than", "below", "<"],
+}
+LEX = {k: v for v, words in OPS.items() for k in words}
+TERM = re.compile(
+    r"(?<!\w)("
+    + "|".join(map(re.escape, sorted(LEX, key=len, reverse=True)))
+    + r")\s*(\d+(?:[.,]\d+)?)\s*(times|x|×|%)(?!\w)",
+    re.I,
+)
+
+
+def parse(text):
+    hits = TERM.findall(text)
+    if len(hits) != 1:
+        return None
+    key, n, unit = hits[0]
+    return LEX[key.lower()], number(n.replace(",", ".")) / (100 if unit == "%" else 1)
+
+
+def applicable(d):
+    matches = [
+        s
+        for s in d["clauses"]
+        if all(d[k] == s[k] for k in ("facility", "lender", "borrower"))
+        and s["signed"] is True
+        and s["effective"] <= d["test"]
+        and s["available"] <= d["review"]
+    ]
+    last = max((s["effective"] for s in matches), default=None)
+    return [s for s in matches if s["effective"] == last]

@@ -1,0 +1,1011 @@
+{
+  "GOOD": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1,
+      "fields": {
+        "short": {
+          "page": 10,
+          "label": "pinjaman bank jangka pendek",
+          "value": 7137811048,
+          "printed": "7.137.811.048",
+          "boxes": [
+            [
+              401,
+              595,
+              480,
+              601
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              207,
+              434,
+              214
+            ],
+            [
+              618,
+              207,
+              646,
+              214
+            ]
+          ]
+        },
+        "cost": {
+          "page": 12,
+          "label": "biaya keuangan",
+          "value": -155756654656,
+          "printed": "(155.756.654.656)",
+          "boxes": [
+            [
+              383,
+              406,
+              484,
+              415
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              220,
+              434,
+              226
+            ],
+            [
+              618,
+              220,
+              646,
+              226
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 12,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 953740591346,
+          "printed": "953.740.591.346",
+          "boxes": [
+            [
+              387,
+              447,
+              480,
+              454
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              220,
+              434,
+              226
+            ],
+            [
+              618,
+              220,
+              646,
+              226
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          10,
+          11
+        ],
+        "income": [
+          12
+        ],
+        "cash": [
+          15
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1,
+      "fields": {
+        "short": {
+          "page": 10,
+          "label": "pinjaman bank jangka pendek",
+          "value": 7137811048,
+          "printed": "7.137.811.048",
+          "boxes": [
+            [
+              401,
+              595,
+              480,
+              601
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              207,
+              434,
+              214
+            ],
+            [
+              618,
+              207,
+              646,
+              214
+            ]
+          ]
+        },
+        "cost": {
+          "page": 12,
+          "label": "biaya keuangan",
+          "value": -155756654656,
+          "printed": "(155.756.654.656)",
+          "boxes": [
+            [
+              383,
+              406,
+              484,
+              415
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              220,
+              434,
+              226
+            ],
+            [
+              618,
+              220,
+              646,
+              226
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 12,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 953740591346,
+          "printed": "953.740.591.346",
+          "boxes": [
+            [
+              387,
+              447,
+              480,
+              454
+            ]
+          ],
+          "anchors": [
+            [
+              407,
+              220,
+              434,
+              226
+            ],
+            [
+              618,
+              220,
+              646,
+              226
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          10,
+          11
+        ],
+        "income": [
+          12
+        ],
+        "cash": [
+          15
+        ]
+      }
+    },
+    "ms": 567
+  },
+  "CPIN": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 14,
+          "label": "utang bank jangka pendek",
+          "value": 3480000,
+          "printed": "3.480.000",
+          "boxes": [
+            [
+              393,
+              292,
+              452,
+              299
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "lease_cur": {
+          "page": 14,
+          "label": "liabilitas sewa",
+          "value": 96499,
+          "printed": "96.499",
+          "boxes": [
+            [
+              412,
+              412,
+              451,
+              419
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "lease_long": {
+          "page": 14,
+          "label": "liabilitas sewa",
+          "value": 261527,
+          "printed": "261.527",
+          "boxes": [
+            [
+              404,
+              489,
+              451,
+              496
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "long": {
+          "page": 14,
+          "label": "utang bank jangka panjang",
+          "value": 2824115,
+          "printed": "2.824.115",
+          "boxes": [
+            [
+              393,
+              500,
+              452,
+              507
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "cost": {
+          "page": 15,
+          "label": "beban keuangan",
+          "value": -559840,
+          "printed": "(559.840)",
+          "boxes": [
+            [
+              392,
+              415,
+              448,
+              424
+            ]
+          ],
+          "anchors": [
+            [
+              373,
+              237,
+              402,
+              244
+            ],
+            [
+              589,
+              237,
+              618,
+              244
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 15,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 7712863,
+          "printed": "7.712.863",
+          "boxes": [
+            [
+              385,
+              457,
+              444,
+              464
+            ]
+          ],
+          "anchors": [
+            [
+              373,
+              237,
+              402,
+              244
+            ],
+            [
+              589,
+              237,
+              618,
+              244
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          13,
+          14
+        ],
+        "income": [
+          15
+        ],
+        "cash": [
+          17,
+          18
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 14,
+          "label": "utang bank jangka pendek",
+          "value": 3480000,
+          "printed": "3.480.000",
+          "boxes": [
+            [
+              393,
+              292,
+              452,
+              299
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "lease_cur": {
+          "page": 14,
+          "label": "liabilitas sewa",
+          "value": 96499,
+          "printed": "96.499",
+          "boxes": [
+            [
+              412,
+              412,
+              451,
+              419
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "lease_long": {
+          "page": 14,
+          "label": "liabilitas sewa",
+          "value": 261527,
+          "printed": "261.527",
+          "boxes": [
+            [
+              404,
+              489,
+              451,
+              496
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "long": {
+          "page": 14,
+          "label": "utang bank jangka panjang",
+          "value": 2824115,
+          "printed": "2.824.115",
+          "boxes": [
+            [
+              393,
+              500,
+              452,
+              507
+            ]
+          ],
+          "anchors": [
+            [
+              332,
+              205,
+              453,
+              213
+            ],
+            [
+              559,
+              205,
+              679,
+              213
+            ]
+          ]
+        },
+        "cost": {
+          "page": 15,
+          "label": "beban keuangan",
+          "value": -559840,
+          "printed": "(559.840)",
+          "boxes": [
+            [
+              392,
+              415,
+              448,
+              424
+            ]
+          ],
+          "anchors": [
+            [
+              373,
+              237,
+              402,
+              244
+            ],
+            [
+              589,
+              237,
+              618,
+              244
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 15,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 7712863,
+          "printed": "7.712.863",
+          "boxes": [
+            [
+              385,
+              457,
+              444,
+              464
+            ]
+          ],
+          "anchors": [
+            [
+              373,
+              237,
+              402,
+              244
+            ],
+            [
+              589,
+              237,
+              618,
+              244
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          13,
+          14
+        ],
+        "income": [
+          15
+        ],
+        "cash": [
+          17,
+          18
+        ]
+      }
+    },
+    "ms": 455
+  },
+  "PWON": {
+    "base": {
+      "fields": {},
+      "issue": "Unknown or inconsistent units"
+    },
+    "context": {
+      "fields": {},
+      "issue": "Unknown or inconsistent units"
+    },
+    "ms": 520
+  },
+  "SMSM": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 11,
+          "label": "utang bank jangka pendek",
+          "value": 27341,
+          "printed": "27,341",
+          "boxes": [
+            [
+              428,
+              284,
+              471,
+              293
+            ]
+          ],
+          "anchors": [
+            [
+              396,
+              222,
+              429,
+              230
+            ],
+            [
+              623,
+              222,
+              656,
+              230
+            ]
+          ]
+        },
+        "cost": {
+          "page": 13,
+          "label": "biaya keuangan",
+          "value": -16440,
+          "printed": "(16,440)",
+          "boxes": [
+            [
+              423,
+              443,
+              478,
+              453
+            ]
+          ],
+          "anchors": [
+            [
+              396,
+              234,
+              429,
+              242
+            ],
+            [
+              623,
+              234,
+              656,
+              242
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          10,
+          11,
+          12
+        ],
+        "income": [
+          13,
+          14
+        ],
+        "cash": [
+          17,
+          18
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 11,
+          "label": "utang bank jangka pendek",
+          "value": 27341,
+          "printed": "27,341",
+          "boxes": [
+            [
+              428,
+              284,
+              471,
+              293
+            ]
+          ],
+          "anchors": [
+            [
+              396,
+              222,
+              429,
+              230
+            ],
+            [
+              623,
+              222,
+              656,
+              230
+            ]
+          ]
+        },
+        "cost": {
+          "page": 13,
+          "label": "biaya keuangan",
+          "value": -16440,
+          "printed": "(16,440)",
+          "boxes": [
+            [
+              423,
+              443,
+              478,
+              453
+            ]
+          ],
+          "anchors": [
+            [
+              396,
+              234,
+              429,
+              242
+            ],
+            [
+              623,
+              234,
+              656,
+              242
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          10,
+          11,
+          12
+        ],
+        "income": [
+          13,
+          14
+        ],
+        "cash": [
+          17,
+          18
+        ]
+      }
+    },
+    "ms": 608
+  },
+  "WOOD": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1,
+      "fields": {
+        "lease_cur": {
+          "page": 10,
+          "label": "liabilitas sewa",
+          "value": 1591862705,
+          "printed": "1,591,862,705",
+          "boxes": [
+            [
+              386,
+              425,
+              470,
+              434
+            ]
+          ],
+          "anchors": [
+            [
+              392,
+              185,
+              422,
+              192
+            ],
+            [
+              621,
+              185,
+              650,
+              192
+            ]
+          ]
+        },
+        "lease_long": {
+          "page": 10,
+          "label": "liabilitas sewa",
+          "value": 258221320,
+          "printed": "258,221,320",
+          "boxes": [
+            [
+              396,
+              557,
+              470,
+              565
+            ]
+          ],
+          "anchors": [
+            [
+              392,
+              185,
+              422,
+              192
+            ],
+            [
+              621,
+              185,
+              650,
+              192
+            ]
+          ]
+        },
+        "paid": {
+          "page": 16,
+          "label": "pembayaran bunga",
+          "value": -228735305868,
+          "printed": "(228,735,305,868)",
+          "boxes": [
+            [
+              351,
+              331,
+              464,
+              340
+            ]
+          ],
+          "anchors": [
+            [
+              378,
+              178,
+              408,
+              185
+            ],
+            [
+              605,
+              178,
+              634,
+              185
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          9,
+          10,
+          11
+        ],
+        "income": [
+          12,
+          13
+        ],
+        "cash": [
+          16,
+          17
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1,
+      "fields": {
+        "lease_cur": {
+          "page": 10,
+          "label": "liabilitas sewa",
+          "value": 1591862705,
+          "printed": "1,591,862,705",
+          "boxes": [
+            [
+              386,
+              425,
+              470,
+              434
+            ]
+          ],
+          "anchors": [
+            [
+              392,
+              185,
+              422,
+              192
+            ],
+            [
+              621,
+              185,
+              650,
+              192
+            ]
+          ]
+        },
+        "lease_long": {
+          "page": 10,
+          "label": "liabilitas sewa",
+          "value": 258221320,
+          "printed": "258,221,320",
+          "boxes": [
+            [
+              396,
+              557,
+              470,
+              565
+            ]
+          ],
+          "anchors": [
+            [
+              392,
+              185,
+              422,
+              192
+            ],
+            [
+              621,
+              185,
+              650,
+              192
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 12,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 104641649619,
+          "printed": "104,641,649,619",
+          "boxes": [
+            [
+              374,
+              517,
+              473,
+              526
+            ]
+          ],
+          "anchors": [
+            [
+              397,
+              175,
+              426,
+              182
+            ],
+            [
+              622,
+              175,
+              651,
+              182
+            ]
+          ]
+        },
+        "paid": {
+          "page": 16,
+          "label": "pembayaran bunga",
+          "value": -228735305868,
+          "printed": "(228,735,305,868)",
+          "boxes": [
+            [
+              351,
+              331,
+              464,
+              340
+            ]
+          ],
+          "anchors": [
+            [
+              378,
+              178,
+              408,
+              185
+            ],
+            [
+              605,
+              178,
+              634,
+              185
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          9,
+          10,
+          11
+        ],
+        "income": [
+          12,
+          13
+        ],
+        "cash": [
+          16,
+          17
+        ]
+      }
+    },
+    "ms": 1085
+  }
+}

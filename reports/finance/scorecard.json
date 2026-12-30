@@ -1,0 +1,74 @@
+[
+  {
+    "split": "dev",
+    "run": "extraction",
+    "block": "core",
+    "exact": 20,
+    "wrong": 0,
+    "held": 0,
+    "total": 20
+  },
+  {
+    "split": "dev",
+    "run": "extraction",
+    "block": "balance_cash",
+    "exact": 4,
+    "wrong": 0,
+    "held": 0,
+    "total": 4
+  },
+  {
+    "split": "blind",
+    "run": "extraction",
+    "block": "core",
+    "exact": 21,
+    "wrong": 0,
+    "held": 4,
+    "total": 25
+  },
+  {
+    "split": "blind",
+    "run": "extraction",
+    "block": "balance_cash",
+    "exact": 3,
+    "wrong": 0,
+    "held": 2,
+    "total": 5
+  },
+  {
+    "split": "blind",
+    "run": "repair",
+    "block": "core",
+    "exact": 25,
+    "wrong": 0,
+    "held": 0,
+    "total": 25
+  },
+  {
+    "split": "blind",
+    "run": "repair",
+    "block": "balance_cash",
+    "exact": 5,
+    "wrong": 0,
+    "held": 0,
+    "total": 5
+  },
+  {
+    "split": "transfer",
+    "run": "extraction",
+    "block": "core",
+    "exact": 12,
+    "wrong": 0,
+    "held": 3,
+    "total": 15
+  },
+  {
+    "split": "transfer",
+    "run": "extraction",
+    "block": "balance_cash",
+    "exact": 3,
+    "wrong": 0,
+    "held": 0,
+    "total": 3
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "ULTJ": {
+    "split": "final",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ULTJ_Q4_2025.pdf",
+    "sha256": "3013e36e22601f31f2ea1299747b07e5c0dfa2a41f64cc4e532ada857244e4c3",
+    "pages": 96
+  },
+  "LSIP": {
+    "split": "final",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/LSIP_Q4_2025.pdf",
+    "sha256": "ef2b593cacc00fe314b4d9ef51a6e97c18e1e2e6ba97bd1285bcf97db2fcf075",
+    "pages": 122
+  },
+  "GGRM": {
+    "split": "final",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/GGRM_Q4_2025.pdf",
+    "sha256": "b72646f7f59564f63ef99d57407957066cc5015400bd6186bd83113b2e8e9207",
+    "pages": 62
+  }
+}

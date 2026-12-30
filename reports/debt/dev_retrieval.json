@@ -1,0 +1,204 @@
+{
+  "AKRA": {
+    "notes": [
+      {
+        "page": 146,
+        "lex": 11,
+        "excerpt": "s is obtained from sales activities to customers. tabel di bawah merupakan profil jatuh tempo liabilitas keuangan kelompok usaha pada jumlah kontraktual yang belum didiskonto pada tanggal 31 desember 2025 dan 2024: the table below summarizes the maturit"
+      },
+      {
+        "page": 147,
+        "lex": 11,
+        "excerpt": "kuiditas (lanjutan) c. liquidity risk (continued) tabel di bawah merupakan profil jatuh tempo liabilitas keuangan kelompok usaha pada jumlah kontraktual yang belum didiskonto pada tanggal 31 desember 2025 dan 2024: (lanjutan) the table below summarizes "
+      },
+      {
+        "page": 92,
+        "lex": 5,
+        "excerpt": "utflows komponen bunga/ interest component nilai kini/ present value dalam 1 tahun 112.766.657 41.364.358 71.402.299 within 1 year dalam 1-5 tahun 400.909.910 149.353.687 251.556.223 within 1-5 years lebih dari 5 tahun 326.519.078 59.586.887 "
+      },
+      {
+        "page": 94,
+        "lex": 5,
+        "excerpt": " 4.885.526.572 4.785.884.953 total dikurangi bagian yang jatuh tempo dalam satu tahun 1.182.438.653 1.140.851.204 less current maturities bagian jangka panjang 3.703.087.919 3.645.033.749 long-term portion"
+      },
+      {
+        "page": 95,
+        "lex": 5,
+        "excerpt": "akan untuk membiayai kembali obligasi berkelanjutan i akr corporindo tahap 1 tahun 2017 seri a. periode ketersediaan dari fasilitas ini sampai dengan juli 2020 dan telah ditarik sepenuhnya. ii) tranche b amounting to rp750,000,000 to be used "
+      },
+      {
+        "page": 118,
+        "lex": 4,
+        "excerpt": "30 - 15.59 years. jadwal jatuh tempo dari program imbalan pasca kerja yang tidak didiskontokan pada tanggal 31 desember 2025 dan 2024 adalah sebagai berikut: the undiscounted maturity profile of post\u0002employment benefit obligation as of december 31, 20"
+      },
+      {
+        "page": 141,
+        "lex": 4,
+        "excerpt": " bunga, risiko nilai tukar mata uang asing dan risiko harga komoditas) dan risiko likuiditas. fungsi utama dari manajemen risiko kelompok usaha adalah untuk mengidentifikasi seluruh risiko kunci, mengukur risiko-risiko ini dan mengelola posisi risiko s"
+      },
+      {
+        "page": 148,
+        "lex": 4,
+        "excerpt": "utan) 34. financial risk management objectives and policies (continued) c. risiko likuiditas (lanjutan) c. liquidity risk (continued) perubahan pada liabilitas yang timbul dari aktivitas pendanaan (lanjutan) changes in liabilities arising from financin"
+      }
+    ],
+    "rates": [
+      {
+        "page": 76,
+        "signal": "Fixed",
+        "excerpt": "cerminkan nilai wajarnya. hutang obligasi merupakan pinjaman yang memiliki suku bunga tetap, namun nilai wajarnya tidak berubah secara signifikan dibandingkan dengan nilai tercatatnya. the long-term bank loans and others are liabilities with floating "
+      },
+      {
+        "page": 143,
+        "signal": "Floating",
+        "excerpt": "ngan pinjaman jangka pendek dan panjang dari kelompok usaha yang dikenakan suku bunga mengambang. the interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rat"
+      }
+    ],
+    "expenses": [],
+    "scores": [
+      0.6249,
+      0.69405,
+      0.52282,
+      0.49603,
+      0.44983,
+      0.55131,
+      0.26261,
+      0.5515
+    ],
+    "ms": 226
+  },
+  "CMRY": {
+    "notes": [
+      {
+        "page": 102,
+        "lex": 11,
+        "excerpt": "kuiditas (lanjutan) c. liquidity risk (continued) tabel di bawah merangkum profil jatuh tempo liabilitas keuangan grup berdasarkan pembayaran kontraktual yang tidak didiskontokan. the table below summarizes the maturity profile of the group\u2019s financial "
+      },
+      {
+        "page": 103,
+        "lex": 4,
+        "excerpt": "ko utama yang timbul dari instrumen keuangan grup adalah risiko kredit dan risiko likuiditas. manajemen menelaah dan menyetujui kebijakan untuk mengelola masing-masing risiko ini yang dijelaskan lebih lanjut sebagai berikut: (lanjutan) the main risks a"
+      }
+    ],
+    "rates": [
+      {
+        "page": 96,
+        "signal": "Floating",
+        "excerpt": "ities seluruh liabilitas keuangan di atas merupakan pinjaman yang memiliki suku bunga variabel dan tetap yang disesuaikan dengan pergerakan suku bunga pasar sehingga nilai tercatat liabilitas keuangan tersebut telah mencerminkan nilai wajar. all of the a"
+      }
+    ],
+    "expenses": [],
+    "scores": [
+      0.68565,
+      0.40248
+    ],
+    "ms": 33
+  },
+  "DSNG": {
+    "notes": [
+      {
+        "page": 91,
+        "lex": 11,
+        "excerpt": "ed) risiko likuiditas (lanjutan) liquidity risk (continued) berikut adalah jatuh tempo kontraktual dari liabilitas keuangan, termasuk estimasi pembayaran bunga: the following are the contractual maturities of financial liabilities, including estimated intere"
+      },
+      {
+        "page": 5,
+        "lex": 5,
+        "excerpt": "k 27a 339.488 232.014 taxes payable liabilitas sewa yang jatuh tempo dalam satu tahun 3p,3g,17 12.198 16.118 current maturities of lease liabilities utang bank jangka panjang yang jatuh tempo dalam satu tahun 3g,20 889.316 597.660 current maturi"
+      },
+      {
+        "page": 68,
+        "lex": 5,
+        "excerpt": " december 2024: 15 december 2029) dikurangi bagian jatuh tempo dalam waktu satu tahun (889.316) (597.660) current portion utang bank jangka panjang, setelah dikurangi bagian yang jatuh tempo dalam satu tahun 2.668.612 3.971.671) non-current port"
+      },
+      {
+        "page": 70,
+        "lex": 5,
+        "excerpt": "expense - 181.924) bagian dari utang obligasi yang jatuh tempo dalam waktu satu tahun - (181.924) current portion of bonds payable utang obligasi setelah dikurangi bagian yang jatuh tempo dalam waktu satu tahun - -) non-current portion of bonds "
+      },
+      {
+        "page": 88,
+        "lex": 3,
+        "excerpt": "isiko utama yang timbul dari instrumen keuangan grup adalah risiko kredit, risiko likuiditas, risiko suku bunga, dan risiko nilai tukar mata uang asing. the main risks arising from the group\u2019s financial instruments are credit risk, liquidity risk, inte"
+      },
+      {
+        "page": 90,
+        "lex": 3,
+        "excerpt": "ubject to tight regulations, therefore, the exposure to loss is minimized. risiko likuiditas liquidity risk risiko likuiditas adalah risiko bila grup mengalami kesulitan untuk memenuhi kewajibannya sehubungan dengan liabilitas keuangan yang diselesaika"
+      }
+    ],
+    "rates": [
+      {
+        "page": 94,
+        "signal": "Floating",
+        "excerpt": "ent) risiko tingkat bunga interest rate risk grup memiliki pinjaman dengan suku bunga variabel. pinjaman dengan suku bunga variabel grup terekspos terhadap fluktuasi arus kas akibat perubahan suku bunga. the group has variable-rate loans and borrowings. "
+      }
+    ],
+    "expenses": [
+      39,
+      52,
+      55,
+      87
+    ],
+    "scores": [
+      0.65387,
+      0.55054,
+      0.57245,
+      0.54176,
+      0.35642,
+      0.49779
+    ],
+    "ms": 65
+  },
+  "INTP": {
+    "notes": [
+      {
+        "page": 103,
+        "lex": 11,
+        "excerpt": "tas keuangan kelompok usaha berdasarkan pembayaran kontraktual semula yang tidak didiskontokan. the table below summarises the maturity profile of the group\u2019s financial liabilities based on original contractual undiscounted payments. nilai tercatat pa"
+      },
+      {
+        "page": 81,
+        "lex": 7,
+        "excerpt": "ri manfaat pensiun yang tidak terdiskonto adalah sebagai berikut: expected maturity analysis of undiscounted retirement benefit is as follow: kurang dari 1 sampai 2 sampai 1 tahun/ 2 tahun/ 5 tahun/ lebih dari less than between between 5 tahun/ jumlah/"
+      },
+      {
+        "page": 104,
+        "lex": 6,
+        "excerpt": " financial risk management objectives and policies (continued) b. aset dan liabilitas keuangan b. financial assets and liabilities tabel berikut menyajikan nilai tercatat, yang mendekati estimasi nilai wajar, dari instrumen keuangan kelompok usaha: the f"
+      },
+      {
+        "page": 12,
+        "lex": 5,
+        "excerpt": "t liabilities liabilitas sewa yang jatuh current maturities of tempo dalam satu tahun 421.400 13 333.032 lease liabilities jumlah liabilitas jangka pendek 6.104.197 7.175.129 total current liabilities liabilitas jangka panjang non-current liabil"
+      },
+      {
+        "page": 78,
+        "lex": 5,
+        "excerpt": "ents as of 31 december 2025 and 2024 are as follows: 2025 2024 kurang dari 1 tahun 456.275 345.204 below 1 year antara 1 - 5 tahun 330.809 108.086 between 1 - 5 years lebih dari 5 tahun 1.714 1.188 over 5 years jumlah 788.798 454.478 total ba"
+      },
+      {
+        "page": 97,
+        "lex": 2,
+        "excerpt": "sar (risiko mata uang asing dan risiko harga komoditas), risiko kredit dan risiko likuiditas. direksi perusahaan menelaah dan menyetujui kebijakan untuk mengelola risiko-risiko tersebut yang dirangkum sebagai berikut: the main risks arising from the gr"
+      },
+      {
+        "page": 102,
+        "lex": 2,
+        "excerpt": " account any customers\u2019 deposits, bank guarantees and skbdn from customers risiko likuiditas liquidity risk kelompok usaha mengelola profil likuiditasnya untuk dapat membiayai pengeluaran modalnya dan membayar utang yang jatuh tempo dengan menjaga kecu"
+      }
+    ],
+    "rates": [],
+    "expenses": [],
+    "scores": [
+      0.69746,
+      0.49564,
+      0.51379,
+      0.57277,
+      0.42688,
+      0.30746,
+      0.53061
+    ],
+    "ms": 77
+  }
+}

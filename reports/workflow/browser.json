@@ -1,0 +1,36 @@
+{
+  "timings": [
+    {
+      "step": "ND-1 local Qwen",
+      "ms": 6884
+    },
+    {
+      "step": "CTRA both readers",
+      "ms": 2053
+    },
+    {
+      "step": "CTRA Qwen",
+      "ms": 7450
+    },
+    {
+      "step": "CTRA hybrid",
+      "ms": 5376
+    },
+    {
+      "step": "TLKM debt only",
+      "ms": 3082
+    },
+    {
+      "step": "ULTJ no native rows",
+      "ms": 2574
+    },
+    {
+      "step": "ULTJ OCR page 5",
+      "ms": 1401
+    }
+  ],
+  "files": 7,
+  "tools": 11,
+  "mobile_width": 390,
+  "errors": []
+}

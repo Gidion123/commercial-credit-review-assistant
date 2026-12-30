@@ -1,0 +1,14 @@
+[
+ ["BAJA",38,"Debt service coverage ratio minimal 1,25 kali"],
+ ["BAJA",38,"Current ratio minimal 1,1 kali"],
+ ["IDPR",64,"Rasio lancar yang disesuaikan minimal 1,10 kali"],
+ ["IDPR",66,"Rasio utang terhadap ekuitas maksimal 2,50 kali"],
+ ["ELPI",85,"kurang dari 230%"],
+ ["ELPI",86,"lebih dari 100%"],
+ ["SMIL",101,"Debt service coverage ratio minimum 1,25 kali"],
+ ["SMIL",60,"Current ratio minimum 1,25 kali"],
+ ["KINO",75,"current ratio minimum sebesar 1x"],
+ ["ZATA",49,"Minimum Current Ratio 1,0x"],
+ ["ZATA",51,"Maximum Debt to Equity Ratio (DER) 1,5x"],
+ ["ZATA",56,"Maximum Debt to Equity Ratio (DER) 2,5x"]
+]

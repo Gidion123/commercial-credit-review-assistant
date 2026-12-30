@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="117" height="24" viewBox="0 0 117 24" role="img" aria-label="Qwen3-VL 2B evaluation">
+  <title>Qwen3-VL 2B evaluation</title>
+  <clipPath id="edge"><rect width="117" height="24" rx="5"/></clipPath>
+  <g clip-path="url(#edge)">
+    <rect width="117" height="24" fill="#153446"/>
+    <rect x="88" width="29" height="24" fill="#6551AD"/>
+  </g>
+  <path d="M8 1.5 14.5 8 8 14.5 1.5 8zM8 5.5v5m-2.5-2.5h5" transform="translate(5 4)" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="56" y="16">Qwen3-VL</text>
+    <text x="102.5" y="16">2B</text>
+  </g>
+</svg>

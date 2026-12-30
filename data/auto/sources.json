@@ -1,0 +1,82 @@
+{
+  "ICBP": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ICBP_Q4_2025.pdf",
+    "sha256": "07233f11ca99a3c5b834891e3a8307976531f8e351f6eb72b9eb20d443fb82aa",
+    "folder": "auto",
+    "pages": 123,
+    "sector": "Packaged food",
+    "split": "dev"
+  },
+  "BSDE": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/BSDE_Q4_2025.pdf",
+    "sha256": "125fceff6a7abef5b91350708e4b0ccd4696124eafdf514650ca6e8d80795ae8",
+    "folder": "auto",
+    "pages": 223,
+    "sector": "Property",
+    "split": "dev"
+  },
+  "ITMG": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/ITMG_Q4_2024.pdf",
+    "sha256": "438302459aaffca9cf295e06ec283cd2114a5f1e20f8b05310f57a481fa81516",
+    "folder": "auto",
+    "pages": 159,
+    "sector": "Coal mining",
+    "split": "dev"
+  },
+  "UNTR": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/UNTR_Q4_2025.pdf",
+    "sha256": "81e08da2f68713de4d83fa196d90209f0ada2b85d7ca720920cd8b7e18072959",
+    "folder": "auto",
+    "pages": 171,
+    "sector": "Heavy equipment",
+    "split": "dev"
+  },
+  "KLBF": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q3/KLBF_Q3_2025.pdf",
+    "sha256": "0f5e8b7b50733e84d8453f6244092e33c61a6b85c4cd8d8a7e5e51cfd4676390",
+    "folder": "auto",
+    "pages": 141,
+    "sector": "Pharmaceuticals",
+    "split": "blind"
+  },
+  "BIRD": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/BIRD_Q4_2025.pdf",
+    "sha256": "72644ca45979da4987e08f862f9562524c12b5646d493eb76bc447b3739eef27",
+    "folder": "auto",
+    "pages": 107,
+    "sector": "Transport",
+    "split": "blind"
+  },
+  "SMGR": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SMGR_Q4_2025.pdf",
+    "sha256": "730a1331f25cd182ba2a0a9e0caab10e1608aecbf7a7e8f70dcfa37423e84a24",
+    "folder": "auto",
+    "pages": 134,
+    "sector": "Building materials",
+    "split": "blind"
+  },
+  "MIKA": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MIKA_Q4_2025.pdf",
+    "sha256": "c5090c1806c146985e76ee848c4930820f27bbcc79f985c853ceb57800a5414f",
+    "folder": "auto",
+    "pages": 89,
+    "sector": "Hospitals",
+    "split": "blind"
+  },
+  "UNVR": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/UNVR_Q4_2025.pdf",
+    "sha256": "3ba9bc40b9150908affcfbcecfc87d8c4f1f6bd307a26acf6eeacf36dd693e79",
+    "folder": "auto",
+    "pages": 97,
+    "sector": "Consumer goods",
+    "split": "blind"
+  },
+  "AALI": {
+    "url": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AALI_Q4_2025.pdf",
+    "sha256": "acabb46e24f7fae9b53bee91ba29e15d7607078a7467658fb632c70ace1f6dbc",
+    "folder": "auto",
+    "pages": 77,
+    "sector": "Plantations",
+    "split": "blind"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "dev": {
+    "statement": {
+      "TATR": {
+        "positive": 20,
+        "exact": 18,
+        "wrong": 0,
+        "held": 2,
+        "unsupported": 0,
+        "controls": 16,
+        "cells": 36
+      },
+      "native": {
+        "positive": 20,
+        "exact": 16,
+        "wrong": 0,
+        "held": 4,
+        "unsupported": 0,
+        "controls": 16,
+        "cells": 32
+      },
+      "ocr": {
+        "positive": 20,
+        "exact": 12,
+        "wrong": 1,
+        "held": 7,
+        "unsupported": 0,
+        "controls": 16,
+        "cells": 25
+      },
+      "routed": {
+        "positive": 20,
+        "exact": 20,
+        "wrong": 0,
+        "held": 0,
+        "unsupported": 0,
+        "controls": 16,
+        "cells": 40
+      },
+      "second": {
+        "positive": 20,
+        "exact": 20,
+        "wrong": 0,
+        "held": 0,
+        "unsupported": 0,
+        "controls": 16,
+        "cells": 40
+      }
+    },
+    "loans": {
+      "legacy": {
+        "positive": 7,
+        "exact": 0,
+        "wrong": 0,
+        "held": 7,
+        "unsupported": 0,
+        "controls": 3
+      },
+      "scoped": {
+        "positive": 7,
+        "exact": 7,
+        "wrong": 0,
+        "held": 0,
+        "unsupported": 0,
+        "controls": 3
+      }
+    }
+  },
+  "blind": {
+    "statement": {
+      "TATR": {
+        "positive": 25,
+        "exact": 15,
+        "wrong": 2,
+        "held": 8,
+        "unsupported": 1,
+        "controls": 59,
+        "cells": 31
+      },
+      "native": {
+        "positive": 25,
+        "exact": 16,
+        "wrong": 0,
+        "held": 9,
+        "unsupported": 1,
+        "controls": 59,
+        "cells": 32
+      },
+      "ocr": {
+        "positive": 25,
+        "exact": 14,
+        "wrong": 5,
+        "held": 6,
+        "unsupported": 1,
+        "controls": 59,
+        "cells": 30
+      },
+      "routed": {
+        "positive": 25,
+        "exact": 17,
+        "wrong": 1,
+        "held": 7,
+        "unsupported": 1,
+        "controls": 59,
+        "cells": 34
+      },
+      "second": {
+        "positive": 25,
+        "exact": 18,
+        "wrong": 2,
+        "held": 5,
+        "unsupported": 1,
+        "controls": 59,
+        "cells": 37
+      }
+    },
+    "loans": {
+      "legacy": {
+        "positive": 12,
+        "exact": 11,
+        "wrong": 0,
+        "held": 1,
+        "unsupported": 0,
+        "controls": 5
+      },
+      "scoped": {
+        "positive": 12,
+        "exact": 11,
+        "wrong": 0,
+        "held": 1,
+        "unsupported": 0,
+        "controls": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "BOGOR": {
+    "url": "https://bapperida.kotabogor.go.id/po-content/uploads/26-_Laporan_Keuangan_BUMD_Perusahaan_Daerah_2020.pdf",
+    "folder": "scan",
+    "pages": 157,
+    "sha256": "1409c05b721ca958877fd97d3daa969e061fd3465a59eb51c16eb5174a44d87b",
+    "split": "dev"
+  },
+  "TBN": {
+    "url": "https://tubankab.go.id/files/Transparansi%20Anggaran/Tahun%202023/26-informasi-laporan-keuangan-bumd-perusahaan-daerah-tahun-2023.pdf",
+    "folder": "scan",
+    "pages": 83,
+    "sha256": "1f6bb0320536ebb84c7a35b2a455c51158681dcfe2e650efc6a820f254184295",
+    "split": "dev"
+  },
+  "PWK": {
+    "url": "https://purwakartakab.go.id/uploads/download/4__LK_PDAM_AUDITED_2024.pdf",
+    "folder": "scan",
+    "pages": 27,
+    "sha256": "c26a77c07fdac7889b4e69230705fec50488b8078c03e8a083f9eed45e368acb",
+    "split": "blind"
+  },
+  "LAM": {
+    "url": "https://lamongankab.go.id/beranda/arsip-tahunan/portal/LAPORAN_KEUANGAN_BUMD_TAHUN_2023_66d968fe0ae16.pdf",
+    "folder": "scan",
+    "pages": 153,
+    "sha256": "f3e63d2a80fde158eaf99155cc65539989baac7b11300eb7ac7064079208fac3",
+    "split": "blind"
+  },
+  "BOM": {
+    "url": "https://bombanakab.go.id/storage/upload/ipkd/260824_070200_26.%20INFORMASI%20LAPORAN%20KEUANGAN%20BUMDPERUSAHAAN%20DAERAH.pdf",
+    "folder": "scan",
+    "pages": 24,
+    "sha256": "db432b61d3d60dd48db43baf5031ea232ecffef062708715518209d425463fe2",
+    "split": "blind"
+  }
+}

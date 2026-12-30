@@ -1,0 +1,922 @@
+[
+  {
+    "id": "H01",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 93,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H02",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 93,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H03",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 72,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H04",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 72,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H05",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 72,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H06",
+    "legacy": {
+      "raw": "2",
+      "ms": 1118,
+      "status": "invalid",
+      "top": 158,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "too many candidates",
+      "count": 13,
+      "digest": "9bd34b19436fac2fb98324a7d5ae014871f3f48f6fceafdae3d3b6ae4fe3049d",
+      "rules": {
+        "page": 158,
+        "op": "<=",
+        "value": "0.5",
+        "pos": 1716
+      },
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H07",
+    "legacy": {
+      "raw": "1",
+      "ms": 1304,
+      "status": "candidate",
+      "top": 158,
+      "answer": {
+        "page": 158,
+        "op": "<=",
+        "value": "1.5",
+        "pos": 3741
+      }
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "too many candidates",
+      "count": 13,
+      "digest": "9bd34b19436fac2fb98324a7d5ae014871f3f48f6fceafdae3d3b6ae4fe3049d",
+      "rules": {
+        "page": 158,
+        "op": "<=",
+        "value": "1.5",
+        "pos": 3741
+      },
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H08",
+    "legacy": {
+      "raw": "0",
+      "ms": 1093,
+      "status": "abstained",
+      "top": 158,
+      "answer": null
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1674,
+      "status": "competing limits",
+      "count": 2,
+      "digest": "519bc95fd80147352e56df08e67d3de8bb1b46333e902bbf80ba3c823233ccad",
+      "rules": null,
+      "selector": {
+        "page": 158,
+        "op": "<=",
+        "value": "1.25",
+        "pos": 3790
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H09",
+    "legacy": {
+      "raw": "1",
+      "ms": 1327,
+      "status": "unconfirmed",
+      "top": 143,
+      "answer": null
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1247,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "5d01f77b1736c9bd0f29fc7fa05aae923799f0f18180d62aee42bb8e6ebc34f5",
+      "rules": {
+        "page": 121,
+        "op": ">=",
+        "value": "1",
+        "pos": 3184
+      },
+      "selector": {
+        "page": 121,
+        "op": ">=",
+        "value": "1",
+        "pos": 3184
+      },
+      "checked": {
+        "page": 121,
+        "op": ">=",
+        "value": "1",
+        "pos": 3184
+      }
+    }
+  },
+  {
+    "id": "H10",
+    "legacy": {
+      "raw": "0",
+      "ms": 1066,
+      "status": "abstained",
+      "top": 158,
+      "answer": null
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1692,
+      "status": "no scope evidence",
+      "count": 2,
+      "digest": "519bc95fd80147352e56df08e67d3de8bb1b46333e902bbf80ba3c823233ccad",
+      "rules": null,
+      "selector": {
+        "page": 158,
+        "op": "<=",
+        "value": "1.25",
+        "pos": 3790
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H11",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 84,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H12",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 84,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H13",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 84,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H14",
+    "legacy": {
+      "raw": "1",
+      "ms": 968,
+      "status": "candidate",
+      "top": 50,
+      "answer": {
+        "page": 50,
+        "op": ">=",
+        "value": "1",
+        "pos": 2114
+      }
+    },
+    "scope": {
+      "raw": "0",
+      "ms": 1229,
+      "status": "no scope evidence",
+      "count": 1,
+      "digest": "0d3aa4d0f9577617a1785058ef25cc11fc571800d961f1bd349e3ec29ef309c8",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H15",
+    "legacy": {
+      "raw": "1",
+      "ms": 1212,
+      "status": "candidate",
+      "top": 51,
+      "answer": {
+        "page": 51,
+        "op": "<=",
+        "value": "2.10",
+        "pos": 541
+      }
+    },
+    "scope": {
+      "raw": "0",
+      "ms": 1584,
+      "status": "no scope evidence",
+      "count": 2,
+      "digest": "6424ea37faf7f3f4394543bd0ee494c8182658976d825d293afca649b8cd2bf3",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H16",
+    "legacy": {
+      "raw": "2",
+      "ms": 1227,
+      "status": "candidate",
+      "top": 51,
+      "answer": {
+        "page": 51,
+        "op": ">=",
+        "value": "1",
+        "pos": 584
+      }
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1495,
+      "status": "no scope evidence",
+      "count": 2,
+      "digest": "9b58ae2ce834c6d04a7de34a6d5c67f64301949ce61bc2fee7ff955bd370e73a",
+      "rules": null,
+      "selector": {
+        "page": 51,
+        "op": ">=",
+        "value": "1",
+        "pos": 584
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H17",
+    "legacy": {
+      "raw": "0",
+      "ms": 964,
+      "status": "abstained",
+      "top": 50,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H18",
+    "legacy": {
+      "raw": "1",
+      "ms": 1160,
+      "status": "candidate",
+      "top": 120,
+      "answer": {
+        "page": 120,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 2246
+      }
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1888,
+      "status": "model disagreement",
+      "count": 3,
+      "digest": "37239389551b83b731714c727d2f80a6d31791cbb02ef36e04fde020b5a201c9",
+      "rules": {
+        "page": 120,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 2246
+      },
+      "selector": {
+        "page": 122,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 2379
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H19",
+    "legacy": {
+      "raw": "2",
+      "ms": 1165,
+      "status": "candidate",
+      "top": 120,
+      "answer": {
+        "page": 120,
+        "op": "<=",
+        "value": "5",
+        "pos": 2295
+      }
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 2185,
+      "status": "model disagreement",
+      "count": 4,
+      "digest": "9cbb7bad42ec4acaaa617c3512e33c73f6e624cd04d9d7578faa1d2e66b989d0",
+      "rules": {
+        "page": 120,
+        "op": "<=",
+        "value": "5",
+        "pos": 2295
+      },
+      "selector": {
+        "page": 122,
+        "op": "<=",
+        "value": "5",
+        "pos": 2434
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H20",
+    "legacy": {
+      "raw": "0",
+      "ms": 1141,
+      "status": "abstained",
+      "top": 120,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H21",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 90,
+      "answer": null
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1508,
+      "status": "review candidate",
+      "count": 2,
+      "digest": "618e9ca599b38f6fcf4e0b7ce97d4319f24af0b3316c360e9f5f9058a1bb7410",
+      "rules": {
+        "page": 84,
+        "op": ">=",
+        "value": "1",
+        "pos": 1677
+      },
+      "selector": {
+        "page": 84,
+        "op": ">=",
+        "value": "1",
+        "pos": 1677
+      },
+      "checked": {
+        "page": 84,
+        "op": ">=",
+        "value": "1",
+        "pos": 1677
+      }
+    }
+  },
+  {
+    "id": "H22",
+    "legacy": {
+      "raw": "5",
+      "ms": 1768,
+      "status": "candidate",
+      "top": 84,
+      "answer": {
+        "page": 84,
+        "op": "<=",
+        "value": "4",
+        "pos": 1855
+      }
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1461,
+      "status": "review candidate",
+      "count": 2,
+      "digest": "9b9f5520a4b732db0b42d68ed3cf44015b2b41dca6ec001ee01c3017efbbf10f",
+      "rules": {
+        "page": 84,
+        "op": "<=",
+        "value": "4",
+        "pos": 1705
+      },
+      "selector": {
+        "page": 84,
+        "op": "<=",
+        "value": "4",
+        "pos": 1705
+      },
+      "checked": {
+        "page": 84,
+        "op": "<=",
+        "value": "4",
+        "pos": 1705
+      }
+    }
+  },
+  {
+    "id": "H23",
+    "legacy": {
+      "raw": "6",
+      "ms": 1791,
+      "status": "candidate",
+      "top": 84,
+      "answer": {
+        "page": 84,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 1891
+      }
+    },
+    "scope": {
+      "raw": "3",
+      "ms": 1798,
+      "status": "model disagreement",
+      "count": 3,
+      "digest": "1a83899d7051308b1e50eec0f7e6c45c4c73dac1c473f7576d8194eb4bc4766b",
+      "rules": {
+        "page": 84,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 1739
+      },
+      "selector": {
+        "page": 105,
+        "op": ">=",
+        "value": "1",
+        "pos": 4642
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H24",
+    "legacy": {
+      "raw": "1",
+      "ms": 1801,
+      "status": "candidate",
+      "top": 94,
+      "answer": {
+        "page": 94,
+        "op": ">=",
+        "value": "1.0",
+        "pos": 2264
+      }
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1413,
+      "status": "review candidate",
+      "count": 2,
+      "digest": "618e9ca599b38f6fcf4e0b7ce97d4319f24af0b3316c360e9f5f9058a1bb7410",
+      "rules": {
+        "page": 94,
+        "op": ">=",
+        "value": "1.0",
+        "pos": 2264
+      },
+      "selector": {
+        "page": 94,
+        "op": ">=",
+        "value": "1.0",
+        "pos": 2264
+      },
+      "checked": {
+        "page": 94,
+        "op": ">=",
+        "value": "1.0",
+        "pos": 2264
+      }
+    }
+  },
+  {
+    "id": "H25",
+    "legacy": {
+      "raw": "5",
+      "ms": 1838,
+      "status": "candidate",
+      "top": 94,
+      "answer": {
+        "page": 94,
+        "op": "<=",
+        "value": "2.1",
+        "pos": 2441
+      }
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1462,
+      "status": "review candidate",
+      "count": 2,
+      "digest": "9b9f5520a4b732db0b42d68ed3cf44015b2b41dca6ec001ee01c3017efbbf10f",
+      "rules": {
+        "page": 94,
+        "op": "<=",
+        "value": "2.1",
+        "pos": 2296
+      },
+      "selector": {
+        "page": 94,
+        "op": "<=",
+        "value": "2.1",
+        "pos": 2296
+      },
+      "checked": {
+        "page": 94,
+        "op": "<=",
+        "value": "2.1",
+        "pos": 2296
+      }
+    }
+  },
+  {
+    "id": "H26",
+    "legacy": {
+      "raw": "6",
+      "ms": 1844,
+      "status": "candidate",
+      "top": 94,
+      "answer": {
+        "page": 94,
+        "op": ">=",
+        "value": "1",
+        "pos": 2484
+      }
+    },
+    "scope": {
+      "raw": "3",
+      "ms": 1790,
+      "status": "model disagreement",
+      "count": 3,
+      "digest": "1a83899d7051308b1e50eec0f7e6c45c4c73dac1c473f7576d8194eb4bc4766b",
+      "rules": {
+        "page": 94,
+        "op": ">=",
+        "value": "1",
+        "pos": 2339
+      },
+      "selector": {
+        "page": 105,
+        "op": ">=",
+        "value": "1",
+        "pos": 4642
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H27",
+    "legacy": {
+      "raw": "4",
+      "ms": 1894,
+      "status": "unconfirmed",
+      "top": 94,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H28",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 110,
+      "answer": null
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1899,
+      "status": "model disagreement",
+      "count": 3,
+      "digest": "a257db724d29e0987c8a31ecd1a599ade524117ae121d755a98bd62f1e750d78",
+      "rules": {
+        "page": 107,
+        "op": ">=",
+        "value": "1",
+        "pos": 2439
+      },
+      "selector": {
+        "page": 108,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 3876
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H29",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 110,
+      "answer": null
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1883,
+      "status": "competing limits",
+      "count": 3,
+      "digest": "a257db724d29e0987c8a31ecd1a599ade524117ae121d755a98bd62f1e750d78",
+      "rules": null,
+      "selector": {
+        "page": 108,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 3876
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H30",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 110,
+      "answer": null
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1917,
+      "status": "no scope evidence",
+      "count": 3,
+      "digest": "a257db724d29e0987c8a31ecd1a599ade524117ae121d755a98bd62f1e750d78",
+      "rules": null,
+      "selector": {
+        "page": 108,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 3876
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H31",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 108,
+      "answer": null
+    },
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  },
+  {
+    "id": "H32",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 60,
+      "answer": null
+    },
+    "scope": {
+      "raw": "1",
+      "ms": 1230,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "db6f6cee51ee5d89e4401d78bcb69b554e60439fc972ffa75112ad8391c6784c",
+      "rules": {
+        "page": 60,
+        "op": ">",
+        "value": "2",
+        "pos": 798
+      },
+      "selector": {
+        "page": 60,
+        "op": ">",
+        "value": "2",
+        "pos": 798
+      },
+      "checked": {
+        "page": 60,
+        "op": ">",
+        "value": "2",
+        "pos": 798
+      }
+    }
+  },
+  {
+    "id": "H33",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 60,
+      "answer": null
+    },
+    "scope": {
+      "raw": "2",
+      "ms": 1937,
+      "status": "competing limits",
+      "count": 3,
+      "digest": "5743a2be19a2e7e9f1d420f02e375faab822accc8cb0aec3c6e2ec52d8daf9e9",
+      "rules": null,
+      "selector": {
+        "page": 60,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 6812
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "H34",
+    "legacy": {
+      "raw": "0",
+      "ms": 0,
+      "status": "abstained",
+      "top": 60,
+      "answer": null
+    },
+    "scope": {
+      "raw": "3",
+      "ms": 2017,
+      "status": "no scope evidence",
+      "count": 3,
+      "digest": "5743a2be19a2e7e9f1d420f02e375faab822accc8cb0aec3c6e2ec52d8daf9e9",
+      "rules": null,
+      "selector": {
+        "page": 60,
+        "op": ">=",
+        "value": "1.1",
+        "pos": 7628
+      },
+      "checked": null
+    }
+  }
+]

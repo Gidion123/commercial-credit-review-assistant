@@ -1,0 +1,675 @@
+{
+  "KLBF": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [],
+    "hybrid": [
+      5,
+      6,
+      7
+    ],
+    "ranking": [
+      {
+        "page": 5,
+        "lex": 5,
+        "score": 8.917,
+        "margin": -0.02079,
+        "source": "native"
+      },
+      {
+        "page": 6,
+        "lex": 5,
+        "score": 8.777,
+        "margin": -0.05585,
+        "source": "native"
+      },
+      {
+        "page": 7,
+        "lex": 5,
+        "score": 8.72,
+        "margin": -0.07011,
+        "source": "native"
+      },
+      {
+        "page": 10,
+        "lex": 1,
+        "score": 4.565,
+        "margin": -0.10885,
+        "source": "native"
+      },
+      {
+        "page": 16,
+        "lex": 0,
+        "score": 3.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 17,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 18,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 19,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 20,
+        "lex": 0,
+        "score": 3.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 21,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 22,
+        "lex": 0,
+        "score": 3.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 24,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 72,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 73,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 78,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 81,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 114,
+        "lex": 1,
+        "score": 4.585,
+        "margin": -0.10367,
+        "source": "native"
+      },
+      {
+        "page": 116,
+        "lex": 1,
+        "score": 4.593,
+        "margin": -0.10179,
+        "source": "native"
+      },
+      {
+        "page": 117,
+        "lex": 1,
+        "score": 4.593,
+        "margin": -0.10179,
+        "source": "native"
+      },
+      {
+        "page": 139,
+        "lex": 1,
+        "score": 4.593,
+        "margin": -0.10179,
+        "source": "native"
+      },
+      {
+        "page": 140,
+        "lex": 1,
+        "score": 4.593,
+        "margin": -0.10179,
+        "source": "native"
+      }
+    ],
+    "pages": 141,
+    "semantic_ms": 401,
+    "search_ms": 5753
+  },
+  "BIRD": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [],
+    "hybrid": [
+      10,
+      11,
+      12
+    ],
+    "ranking": [
+      {
+        "page": 10,
+        "lex": 5,
+        "score": 9.055,
+        "margin": 0.01364,
+        "source": "native"
+      },
+      {
+        "page": 11,
+        "lex": 5,
+        "score": 8.987,
+        "margin": -0.00327,
+        "source": "native"
+      },
+      {
+        "page": 12,
+        "lex": 5,
+        "score": 9.123,
+        "margin": 0.03086,
+        "source": "native"
+      },
+      {
+        "page": 15,
+        "lex": 1,
+        "score": 4.517,
+        "margin": -0.12072,
+        "source": "native"
+      },
+      {
+        "page": 19,
+        "lex": 0,
+        "score": 3.448,
+        "margin": -0.13806,
+        "source": "native"
+      },
+      {
+        "page": 20,
+        "lex": 1,
+        "score": 4.448,
+        "margin": -0.13806,
+        "source": "native"
+      },
+      {
+        "page": 79,
+        "lex": 2,
+        "score": 5.867,
+        "margin": -0.03316,
+        "source": "native"
+      },
+      {
+        "page": 84,
+        "lex": 1,
+        "score": 4.445,
+        "margin": -0.13876,
+        "source": "native"
+      },
+      {
+        "page": 85,
+        "lex": 1,
+        "score": 4.455,
+        "margin": -0.13629,
+        "source": "native"
+      },
+      {
+        "page": 103,
+        "lex": 4,
+        "score": 2.208,
+        "margin": 0.05211,
+        "source": "native"
+      },
+      {
+        "page": 104,
+        "lex": 4,
+        "score": 2.231,
+        "margin": 0.0578,
+        "source": "native"
+      }
+    ],
+    "pages": 107,
+    "semantic_ms": 152,
+    "search_ms": 552
+  },
+  "SMGR": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [],
+    "hybrid": [
+      11,
+      12,
+      13
+    ],
+    "ranking": [
+      {
+        "page": 5,
+        "lex": 4,
+        "score": 3.536,
+        "margin": -0.11603,
+        "source": "native"
+      },
+      {
+        "page": 11,
+        "lex": 5,
+        "score": 8.735,
+        "margin": -0.06633,
+        "source": "native"
+      },
+      {
+        "page": 12,
+        "lex": 5,
+        "score": 8.678,
+        "margin": -0.0806,
+        "source": "native"
+      },
+      {
+        "page": 13,
+        "lex": 5,
+        "score": 8.771,
+        "margin": -0.05723,
+        "source": "native"
+      },
+      {
+        "page": 19,
+        "lex": 1,
+        "score": 4.66,
+        "margin": -0.08499,
+        "source": "native"
+      },
+      {
+        "page": 20,
+        "lex": 1,
+        "score": 4.761,
+        "margin": -0.05979,
+        "source": "native"
+      },
+      {
+        "page": 58,
+        "lex": 3,
+        "score": 6.76,
+        "margin": -0.06,
+        "source": "native"
+      },
+      {
+        "page": 66,
+        "lex": 1,
+        "score": 4.631,
+        "margin": -0.09232,
+        "source": "native"
+      },
+      {
+        "page": 67,
+        "lex": 1,
+        "score": 4.543,
+        "margin": -0.11431,
+        "source": "native"
+      },
+      {
+        "page": 70,
+        "lex": 1,
+        "score": 4.761,
+        "margin": -0.05977,
+        "source": "native"
+      },
+      {
+        "page": 93,
+        "lex": 1,
+        "score": 4.597,
+        "margin": -0.10074,
+        "source": "native"
+      },
+      {
+        "page": 113,
+        "lex": 1,
+        "score": 4.699,
+        "margin": -0.0753,
+        "source": "native"
+      },
+      {
+        "page": 114,
+        "lex": 1,
+        "score": 4.699,
+        "margin": -0.0753,
+        "source": "native"
+      },
+      {
+        "page": 115,
+        "lex": 1,
+        "score": 4.699,
+        "margin": -0.0753,
+        "source": "native"
+      },
+      {
+        "page": 116,
+        "lex": 1,
+        "score": 4.699,
+        "margin": -0.0753,
+        "source": "native"
+      },
+      {
+        "page": 117,
+        "lex": 1,
+        "score": 4.623,
+        "margin": -0.09425,
+        "source": "native"
+      },
+      {
+        "page": 118,
+        "lex": 1,
+        "score": 4.694,
+        "margin": -0.07647,
+        "source": "native"
+      },
+      {
+        "page": 121,
+        "lex": 1,
+        "score": 4.634,
+        "margin": -0.09148,
+        "source": "native"
+      },
+      {
+        "page": 122,
+        "lex": 1,
+        "score": 4.543,
+        "margin": -0.11414,
+        "source": "native"
+      },
+      {
+        "page": 123,
+        "lex": 1,
+        "score": 4.588,
+        "margin": -0.10303,
+        "source": "native"
+      },
+      {
+        "page": 127,
+        "lex": 1,
+        "score": 4.588,
+        "margin": -0.10303,
+        "source": "native"
+      },
+      {
+        "page": 128,
+        "lex": 1,
+        "score": 4.588,
+        "margin": -0.10303,
+        "source": "native"
+      }
+    ],
+    "pages": 134,
+    "semantic_ms": 251,
+    "search_ms": 643
+  },
+  "MIKA": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [
+      10,
+      11
+    ],
+    "hybrid": [
+      10,
+      11
+    ],
+    "ranking": [
+      {
+        "page": 10,
+        "lex": 9,
+        "score": 8.969,
+        "margin": -0.00768,
+        "source": "native"
+      },
+      {
+        "page": 11,
+        "lex": 9,
+        "score": 8.955,
+        "margin": -0.01135,
+        "source": "native"
+      },
+      {
+        "page": 13,
+        "lex": 5,
+        "score": 4.756,
+        "margin": -0.06112,
+        "source": "native"
+      },
+      {
+        "page": 17,
+        "lex": 5,
+        "score": 4.374,
+        "margin": -0.15647,
+        "source": "native"
+      },
+      {
+        "page": 69,
+        "lex": 5,
+        "score": 4.321,
+        "margin": -0.16983,
+        "source": "native"
+      },
+      {
+        "page": 80,
+        "lex": 4,
+        "score": 3.514,
+        "margin": -0.12159,
+        "source": "native"
+      },
+      {
+        "page": 81,
+        "lex": 5,
+        "score": 4.402,
+        "margin": -0.14939,
+        "source": "native"
+      },
+      {
+        "page": 86,
+        "lex": 5,
+        "score": 4.375,
+        "margin": -0.1562,
+        "source": "native"
+      },
+      {
+        "page": 88,
+        "lex": 5,
+        "score": 4.358,
+        "margin": -0.16053,
+        "source": "native"
+      }
+    ],
+    "pages": 89,
+    "semantic_ms": 122,
+    "search_ms": 366
+  },
+  "UNVR": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [
+      4,
+      5,
+      6
+    ],
+    "hybrid": [
+      4,
+      5,
+      6
+    ],
+    "ranking": [
+      {
+        "page": 4,
+        "lex": 8,
+        "score": 7.876,
+        "margin": -0.03094,
+        "source": "native"
+      },
+      {
+        "page": 5,
+        "lex": 8,
+        "score": 7.876,
+        "margin": -0.03094,
+        "source": "native"
+      },
+      {
+        "page": 6,
+        "lex": 8,
+        "score": 7.876,
+        "margin": -0.03094,
+        "source": "native"
+      },
+      {
+        "page": 42,
+        "lex": 4,
+        "score": 3.454,
+        "margin": -0.13641,
+        "source": "native"
+      },
+      {
+        "page": 60,
+        "lex": 6,
+        "score": 6.058,
+        "margin": 0.01443,
+        "source": "native"
+      },
+      {
+        "page": 79,
+        "lex": 4,
+        "score": 3.508,
+        "margin": -0.12301,
+        "source": "native"
+      },
+      {
+        "page": 80,
+        "lex": 4,
+        "score": 3.484,
+        "margin": -0.12906,
+        "source": "native"
+      }
+    ],
+    "pages": 97,
+    "semantic_ms": 118,
+    "search_ms": 422
+  },
+  "AALI": {
+    "front": [
+      1,
+      2,
+      3
+    ],
+    "lexical": [],
+    "hybrid": [
+      9,
+      10
+    ],
+    "ranking": [
+      {
+        "page": 9,
+        "lex": 5,
+        "score": 8.732,
+        "margin": -0.06695,
+        "source": "native"
+      },
+      {
+        "page": 10,
+        "lex": 5,
+        "score": 8.625,
+        "margin": -0.09385,
+        "source": "native"
+      },
+      {
+        "page": 16,
+        "lex": 1,
+        "score": 4.475,
+        "margin": -0.13128,
+        "source": "native"
+      },
+      {
+        "page": 17,
+        "lex": 1,
+        "score": 4.61,
+        "margin": -0.0976,
+        "source": "native"
+      },
+      {
+        "page": 27,
+        "lex": 1,
+        "score": 4.895,
+        "margin": -0.02621,
+        "source": "native"
+      },
+      {
+        "page": 40,
+        "lex": 1,
+        "score": 4.452,
+        "margin": -0.13693,
+        "source": "native"
+      },
+      {
+        "page": 42,
+        "lex": 1,
+        "score": 4.408,
+        "margin": -0.14804,
+        "source": "native"
+      },
+      {
+        "page": 56,
+        "lex": 1,
+        "score": 4.388,
+        "margin": -0.15301,
+        "source": "native"
+      },
+      {
+        "page": 69,
+        "lex": 1,
+        "score": 4.598,
+        "margin": -0.10049,
+        "source": "native"
+      },
+      {
+        "page": 75,
+        "lex": 5,
+        "score": 9.429,
+        "margin": 0.10718,
+        "source": "native"
+      }
+    ],
+    "pages": 77,
+    "semantic_ms": 136,
+    "search_ms": 373
+  }
+}

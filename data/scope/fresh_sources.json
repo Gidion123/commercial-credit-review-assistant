@@ -1,0 +1,51 @@
+{
+  "TBIG": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/TBIG/TBI%20Q32026%20Financial%20Report.pdf",
+    "sha256": "9dcb2fa6cfd87edc686fc8f33d50971592d52e2493ec2938d3c25c5f70178ffb",
+    "pages": 175,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "GJTL": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/GJTL/GJTL%2030Sep26.pdf",
+    "sha256": "94e7269de5c586fcc707647428c758b2d1f5c7b2aede23bc5cea6d5fe2c7e238",
+    "pages": 98,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "PZZA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/PZZA/FS%20Report%20PZZA%20Q2%202026.pdf",
+    "sha256": "b882cf1bb230b9928d1ebfa822b63d2eb08806013d6952831e3be89be7a4e25a",
+    "pages": 91,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "LPKR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/LPKR/LPKR%20Interim%2030%20Juni%202026.pdf",
+    "sha256": "5b87d50bbeb8637eecc3bf31c1a87fe1ff8fc16ecdb64f129573e384af041b12",
+    "pages": 140,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "AKSI": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/AKSI/Final%20Report%20PT%20MSM%20Tbk%20Des%202025-.pdf",
+    "sha256": "d82ec4d48eca1b6d42a8f2174fdde573ef18797d863bd031f7691f02743470f9",
+    "pages": 87,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "FAST": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/FAST/Fast%20Food%20Indonesia%20Tbk_Consolidation_31_Des_2025.pdf",
+    "sha256": "ba488319f204013a1e5af0328b3ba72adae52750830ed3115793d8c8eb6feab1",
+    "pages": 119,
+    "split": "fresh",
+    "folder": "scope"
+  },
+  "WIFI": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/WIFI/SSD%20Group%2030%20Juni%202026%20Final.pdf",
+    "sha256": "80b923562f45a857dc0b240d2c1a31b1c42e1bc657e1521fa56916b24c1585c3",
+    "pages": 190,
+    "split": "fresh",
+    "folder": "scope"
+  }
+}

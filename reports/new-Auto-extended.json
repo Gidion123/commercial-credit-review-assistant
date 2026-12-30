@@ -1,0 +1,77 @@
+{
+  "paths": {
+    "E5": 28,
+    "E5 \u2192 E6": 2
+  },
+  "worker_p50": 2449,
+  "worker_p95": 5965,
+  "worker_cold": 7987,
+  "retry_ms": [
+    5965,
+    5251
+  ],
+  "model": "Auto",
+  "verifier": "extended",
+  "responses_sha256": "cdce052cfc9dfd6ce4745dd7b583cbeaeb13527dfff8cb6293e6797400cbad80",
+  "counts": {
+    "attempts": 30,
+    "schema": 30,
+    "ref": 30,
+    "op": 30,
+    "value": 30,
+    "exact": 30,
+    "accepted": 30,
+    "correct": 30,
+    "unsafe_clear": 0,
+    "wrong_verified": 0,
+    "rejected": 0,
+    "critical": 10,
+    "critical_rejected": 0,
+    "rules_correct": 30,
+    "rules_matched": 30,
+    "recovered": 0,
+    "wrong_fallback": 0
+  },
+  "rejection_breakdown": {},
+  "actions": {
+    "continue": {
+      "support": 13,
+      "tp": 13,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "escalate": {
+      "support": 12,
+      "tp": 12,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "request": {
+      "support": 5,
+      "tp": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "macro_f1": 1.0,
+  "confusion": {
+    "escalate -> escalate": 12,
+    "continue -> continue": 13,
+    "request -> request": 5
+  },
+  "p50_ms": 2429,
+  "p95_ms": 5251,
+  "input_tokens": 4314,
+  "output_tokens": 444,
+  "load_ms": 1033,
+  "lock": {
+    "packets.json": "38489570dfc06e2c8bb0854077913a5eae3d4c262d109781d4aebbca8f713451",
+    "key.json": "f3815ff772f73c0461db88e10a91c0e5283739d7d76e6898b1194bdd8381ed01",
+    "compact.py": "c12e8e3f3cf3b055d8585ad0479a69d3be3bf09faacdad49b37f25801e8cafce",
+    "model.py": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d",
+    "baseline.py": "94334239e397fd621301491ccb2b691d110c73044d9fb9067178b2e74d34cf59"
+  }
+}

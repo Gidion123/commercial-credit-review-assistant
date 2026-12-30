@@ -1,0 +1,493 @@
+{
+  "ULTJ": {
+    "base": {
+      "fields": {},
+      "issue": "Unknown or inconsistent units"
+    },
+    "context": {
+      "fields": {},
+      "issue": "Unknown or inconsistent units"
+    },
+    "ms": 503
+  },
+  "LSIP": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "lease_cur": {
+          "page": 15,
+          "label": "bagian lancar atas liabilitas sewa",
+          "value": 329,
+          "printed": "329",
+          "boxes": [
+            [
+              430,
+              415,
+              452,
+              422
+            ]
+          ],
+          "anchors": [
+            [
+              384,
+              221,
+              413,
+              228
+            ],
+            [
+              603,
+              221,
+              633,
+              228
+            ]
+          ]
+        },
+        "cost": {
+          "page": 16,
+          "label": "beban keuangan",
+          "value": -1176,
+          "printed": "(1.176)",
+          "boxes": [
+            [
+              407,
+              444,
+              448,
+              453
+            ]
+          ],
+          "anchors": [
+            [
+              375,
+              258,
+              404,
+              265
+            ],
+            [
+              593,
+              258,
+              622,
+              265
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 16,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 2277542,
+          "printed": "2.277.542",
+          "boxes": [
+            [
+              385,
+              472,
+              444,
+              479
+            ]
+          ],
+          "anchors": [
+            [
+              375,
+              258,
+              404,
+              265
+            ],
+            [
+              593,
+              258,
+              622,
+              265
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          14,
+          15
+        ],
+        "income": [
+          16,
+          17
+        ],
+        "cash": [
+          19
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "lease_cur": {
+          "page": 15,
+          "label": "bagian lancar atas liabilitas sewa",
+          "value": 329,
+          "printed": "329",
+          "boxes": [
+            [
+              430,
+              415,
+              452,
+              422
+            ]
+          ],
+          "anchors": [
+            [
+              384,
+              221,
+              413,
+              228
+            ],
+            [
+              603,
+              221,
+              633,
+              228
+            ]
+          ]
+        },
+        "cost": {
+          "page": 16,
+          "label": "beban keuangan",
+          "value": -1176,
+          "printed": "(1.176)",
+          "boxes": [
+            [
+              407,
+              444,
+              448,
+              453
+            ]
+          ],
+          "anchors": [
+            [
+              375,
+              258,
+              404,
+              265
+            ],
+            [
+              593,
+              258,
+              622,
+              265
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 16,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 2277542,
+          "printed": "2.277.542",
+          "boxes": [
+            [
+              385,
+              472,
+              444,
+              479
+            ]
+          ],
+          "anchors": [
+            [
+              375,
+              258,
+              404,
+              265
+            ],
+            [
+              593,
+              258,
+              622,
+              265
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          14,
+          15
+        ],
+        "income": [
+          16,
+          17
+        ],
+        "cash": [
+          19
+        ]
+      }
+    },
+    "ms": 361
+  },
+  "GGRM": {
+    "base": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 5,
+          "label": "pinjaman bank jangka pendek",
+          "value": 761931,
+          "printed": "761,931",
+          "boxes": [
+            [
+              479,
+              289,
+              525,
+              297
+            ]
+          ],
+          "anchors": [
+            [
+              477,
+              219,
+              506,
+              226
+            ],
+            [
+              574,
+              219,
+              603,
+              226
+            ]
+          ]
+        },
+        "cost": {
+          "page": 6,
+          "label": "beban bunga",
+          "value": -278212,
+          "printed": "(278,212)",
+          "boxes": [
+            [
+              470,
+              396,
+              528,
+              405
+            ]
+          ],
+          "anchors": [
+            [
+              470,
+              232,
+              499,
+              239
+            ],
+            [
+              578,
+              232,
+              607,
+              239
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 6,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 2553545,
+          "printed": "2,553,545",
+          "boxes": [
+            [
+              464,
+              416,
+              523,
+              425
+            ]
+          ],
+          "anchors": [
+            [
+              470,
+              232,
+              499,
+              239
+            ],
+            [
+              578,
+              232,
+              607,
+              239
+            ]
+          ]
+        },
+        "paid": {
+          "page": 8,
+          "label": "pembayaran bunga",
+          "value": -290565,
+          "printed": "(290,565)",
+          "boxes": [
+            [
+              469,
+              374,
+              528,
+              384
+            ]
+          ],
+          "anchors": [
+            [
+              467,
+              244,
+              496,
+              251
+            ],
+            [
+              575,
+              244,
+              604,
+              251
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          4,
+          5
+        ],
+        "income": [
+          6
+        ],
+        "cash": [
+          8
+        ]
+      }
+    },
+    "context": {
+      "year": 2025,
+      "currency": "IDR",
+      "scale": 1000000,
+      "fields": {
+        "short": {
+          "page": 5,
+          "label": "pinjaman bank jangka pendek",
+          "value": 761931,
+          "printed": "761,931",
+          "boxes": [
+            [
+              479,
+              289,
+              525,
+              297
+            ]
+          ],
+          "anchors": [
+            [
+              477,
+              219,
+              506,
+              226
+            ],
+            [
+              574,
+              219,
+              603,
+              226
+            ]
+          ]
+        },
+        "cost": {
+          "page": 6,
+          "label": "beban bunga",
+          "value": -278212,
+          "printed": "(278,212)",
+          "boxes": [
+            [
+              470,
+              396,
+              528,
+              405
+            ]
+          ],
+          "anchors": [
+            [
+              470,
+              232,
+              499,
+              239
+            ],
+            [
+              578,
+              232,
+              607,
+              239
+            ]
+          ]
+        },
+        "pbt": {
+          "page": 6,
+          "label": "laba sebelum pajak penghasilan",
+          "value": 2553545,
+          "printed": "2,553,545",
+          "boxes": [
+            [
+              464,
+              416,
+              523,
+              425
+            ]
+          ],
+          "anchors": [
+            [
+              470,
+              232,
+              499,
+              239
+            ],
+            [
+              578,
+              232,
+              607,
+              239
+            ]
+          ]
+        },
+        "paid": {
+          "page": 8,
+          "label": "pembayaran bunga",
+          "value": -290565,
+          "printed": "(290,565)",
+          "boxes": [
+            [
+              469,
+              374,
+              528,
+              384
+            ]
+          ],
+          "anchors": [
+            [
+              467,
+              244,
+              496,
+              251
+            ],
+            [
+              575,
+              244,
+              604,
+              251
+            ]
+          ]
+        }
+      },
+      "ambiguous": [],
+      "pages": {
+        "balance": [
+          4,
+          5
+        ],
+        "income": [
+          6
+        ],
+        "cash": [
+          8
+        ]
+      }
+    },
+    "ms": 303
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "parser": "df405febe1b24ece51cc059736bd59cf47dc38ca7925ea6ce94f82f02ad8d7f8",
+  "predictions": {
+    "SRTG": {
+      "baseline": {},
+      "candidate": {},
+      "base_ms": 304,
+      "extra_ms": 11
+    },
+    "PTPP": {
+      "baseline": {},
+      "candidate": {},
+      "base_ms": 636,
+      "extra_ms": 32
+    },
+    "WTON": {
+      "baseline": {
+        "long": [
+          13,
+          1,
+          134320000000,
+          2025,
+          "IDR"
+        ]
+      },
+      "candidate": {
+        "long": [
+          13,
+          1,
+          134320000000,
+          2025,
+          "IDR"
+        ]
+      },
+      "base_ms": 394,
+      "extra_ms": 21
+    },
+    "SRAJ": {
+      "baseline": {
+        "lease_cur": [
+          15,
+          1000000,
+          2252,
+          2025,
+          "IDR"
+        ],
+        "long": [
+          15,
+          1000000,
+          208514,
+          2025,
+          "IDR"
+        ],
+        "lease_long": [
+          15,
+          1000000,
+          5425,
+          2025,
+          "IDR"
+        ]
+      },
+      "candidate": {
+        "lease_cur": [
+          15,
+          1000000,
+          2252,
+          2025,
+          "IDR"
+        ],
+        "long": [
+          15,
+          1000000,
+          208514,
+          2025,
+          "IDR"
+        ],
+        "lease_long": [
+          15,
+          1000000,
+          5425,
+          2025,
+          "IDR"
+        ],
+        "current": [
+          15,
+          1000000,
+          91017,
+          2025,
+          "IDR"
+        ]
+      },
+      "base_ms": 360,
+      "extra_ms": 25
+    },
+    "SMRA": {
+      "baseline": {
+        "short": [
+          16,
+          1000,
+          7701099820,
+          2025,
+          "IDR"
+        ],
+        "lease_cur": [
+          16,
+          1000,
+          2055232,
+          2025,
+          "IDR"
+        ],
+        "lease_long": [
+          16,
+          1000,
+          32497226,
+          2025,
+          "IDR"
+        ]
+      },
+      "candidate": {
+        "short": [
+          16,
+          1000,
+          7701099820,
+          2025,
+          "IDR"
+        ],
+        "lease_cur": [
+          16,
+          1000,
+          2055232,
+          2025,
+          "IDR"
+        ],
+        "lease_long": [
+          16,
+          1000,
+          32497226,
+          2025,
+          "IDR"
+        ]
+      },
+      "base_ms": 588,
+      "extra_ms": 23
+    }
+  }
+}

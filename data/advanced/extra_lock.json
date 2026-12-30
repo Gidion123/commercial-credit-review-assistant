@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-28T14:19:03.959454+00:00",
+  "files": {
+    "data/advanced/extra.json": "874eff82f7dc567f687fe159cf5ebc7c1d9c4e6209bd7208c77c3bdabc7acb8f",
+    "data/advanced/transfer.json": "63e690c576391c6ac6c3b805e2ce0eecf7b64cb9df8a6ad287406c8079df628b",
+    "data/advanced/transfer_gold.json": "78a9e19bf6fd7c2f448947804a5a72529269be275c737ed6b987ebe99fa92d7a",
+    "data/advanced/transfer_plan.json": "32ef76d78557df3ff523fad59198a908e3f418690926ad7ffb726636194da9e8"
+  }
+}

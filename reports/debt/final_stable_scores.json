@@ -1,0 +1,100 @@
+[
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "hold"
+  },
+  {
+    "code": "ULTJ",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "hold"
+  },
+  {
+    "code": "LSIP",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "LSIP",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "LSIP",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GGRM",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GGRM",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "GGRM",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GGRM",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  }
+]

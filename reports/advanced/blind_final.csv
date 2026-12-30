@@ -1,0 +1,421 @@
+code,page,metric,method,positive,exact,cells,wrong,held,unsupported,status,value
+MERK,4,CA,native,True,False,0,False,True,False,incomplete,
+MERK,4,TA,native,True,False,0,False,True,False,incomplete,
+MERK,4,CL,native,False,False,0,False,False,False,incomplete,
+MERK,4,TL,native,False,False,0,False,False,False,incomplete,
+MERK,4,EQ,native,False,False,0,False,False,False,incomplete,
+MERK,4,GP,native,False,False,0,False,False,False,incomplete,
+MERK,5,CA,native,False,False,0,False,False,False,incomplete,
+MERK,5,TA,native,False,False,0,False,False,False,incomplete,
+MERK,5,CL,native,True,False,0,False,True,False,incomplete,
+MERK,5,TL,native,True,False,0,False,True,False,incomplete,
+MERK,5,EQ,native,True,False,0,False,True,False,incomplete,
+MERK,5,GP,native,False,False,0,False,False,False,incomplete,
+MERK,4,CA,ocr,True,False,0,False,True,False,mismatch,
+MERK,4,TA,ocr,True,True,2,False,False,False,mismatch,929901046 / 901060986
+MERK,4,CL,ocr,False,False,0,False,False,False,mismatch,
+MERK,4,TL,ocr,False,False,0,False,False,False,mismatch,
+MERK,4,EQ,ocr,False,False,0,False,False,False,mismatch,
+MERK,4,GP,ocr,False,False,0,False,False,False,mismatch,
+MERK,5,CA,ocr,False,False,0,False,False,False,mismatch,
+MERK,5,TA,ocr,False,False,0,False,False,False,mismatch,
+MERK,5,CL,ocr,True,False,0,False,True,False,mismatch,
+MERK,5,TL,ocr,True,True,2,False,False,False,mismatch,317218021 / 307049328
+MERK,5,EQ,ocr,True,False,0,True,False,False,mismatch,312083025 / 394011638
+MERK,5,GP,ocr,False,False,0,False,False,False,mismatch,
+MERK,4,CA,second,True,False,0,False,True,False,mismatch,
+MERK,4,TA,second,True,True,2,False,False,False,mismatch,929901046 / 901060986
+MERK,4,CL,second,False,False,0,False,False,False,mismatch,
+MERK,4,TL,second,False,False,0,False,False,False,mismatch,
+MERK,4,EQ,second,False,False,0,False,False,False,mismatch,
+MERK,4,GP,second,False,False,0,False,False,False,mismatch,
+MERK,5,CA,second,False,False,0,False,False,False,mismatch,
+MERK,5,TA,second,False,False,0,False,False,False,mismatch,
+MERK,5,CL,second,True,False,0,False,True,False,mismatch,
+MERK,5,TL,second,True,True,2,False,False,False,mismatch,317218021 / 307049328
+MERK,5,EQ,second,True,False,0,True,False,False,mismatch,312083025 / 394011638
+MERK,5,GP,second,False,False,0,False,False,False,mismatch,
+MERK,4,CA,TATR,True,False,0,False,True,False,incomplete,
+MERK,4,TA,TATR,True,False,0,False,True,False,incomplete,
+MERK,4,CL,TATR,False,False,0,False,False,False,incomplete,
+MERK,4,TL,TATR,False,False,0,False,False,False,incomplete,
+MERK,4,EQ,TATR,False,False,0,False,False,False,incomplete,
+MERK,4,GP,TATR,False,False,0,False,False,False,incomplete,
+MERK,5,CA,TATR,False,False,0,False,False,False,incomplete,
+MERK,5,TA,TATR,False,False,0,False,False,False,incomplete,
+MERK,5,CL,TATR,True,False,0,False,True,False,incomplete,
+MERK,5,TL,TATR,True,True,2,False,False,False,incomplete,317218021 / 307049328
+MERK,5,EQ,TATR,True,False,0,True,False,False,incomplete,312083025 / 394011638
+MERK,5,GP,TATR,False,False,0,False,False,False,incomplete,
+MERK,4,CA,routed,True,False,0,False,True,False,incomplete,
+MERK,4,TA,routed,True,False,0,False,True,False,incomplete,
+MERK,4,CL,routed,False,False,0,False,False,False,incomplete,
+MERK,4,TL,routed,False,False,0,False,False,False,incomplete,
+MERK,4,EQ,routed,False,False,0,False,False,False,incomplete,
+MERK,4,GP,routed,False,False,0,False,False,False,incomplete,
+MERK,5,CA,routed,False,False,0,False,False,False,incomplete,
+MERK,5,TA,routed,False,False,0,False,False,False,incomplete,
+MERK,5,CL,routed,True,False,0,False,True,False,incomplete,
+MERK,5,TL,routed,True,True,2,False,False,False,incomplete,317218021 / 307049328
+MERK,5,EQ,routed,True,False,0,True,False,False,incomplete,312083025 / 394011638
+MERK,5,GP,routed,False,False,0,False,False,False,incomplete,
+KAEF,4,CA,native,True,True,2,False,False,False,balanced,4787763458 / 3979718524
+KAEF,4,TA,native,True,True,2,False,False,False,balanced,14632869746 / 14183178390
+KAEF,4,CL,native,False,False,0,False,False,False,balanced,
+KAEF,4,TL,native,False,False,0,False,False,False,balanced,
+KAEF,4,EQ,native,False,False,0,False,False,False,balanced,
+KAEF,4,GP,native,False,False,0,False,False,False,balanced,
+KAEF,5,CA,native,False,False,0,False,False,False,balanced,
+KAEF,5,TA,native,False,False,0,False,False,False,balanced,
+KAEF,5,CL,native,True,True,2,False,False,False,balanced,4588504060 / 7060554489
+KAEF,5,TL,native,True,True,2,False,False,False,balanced,11901466396 / 11447529116
+KAEF,5,EQ,native,False,False,0,False,False,False,balanced,
+KAEF,5,GP,native,False,False,0,False,False,False,balanced,
+KAEF,6,CA,native,False,False,0,False,False,False,balanced,
+KAEF,6,TA,native,False,False,0,False,False,False,balanced,
+KAEF,6,CL,native,False,False,0,False,False,False,balanced,
+KAEF,6,TL,native,False,False,0,False,False,False,balanced,
+KAEF,6,EQ,native,True,True,2,False,False,False,balanced,2731403350 / 2735649274
+KAEF,6,GP,native,False,False,0,False,False,False,balanced,
+KAEF,4,CA,ocr,True,True,2,False,False,False,balanced,4787763458 / 3979718524
+KAEF,4,TA,ocr,True,True,2,False,False,False,balanced,14632869746 / 14183178390
+KAEF,4,CL,ocr,False,False,0,False,False,False,balanced,
+KAEF,4,TL,ocr,False,False,0,False,False,False,balanced,
+KAEF,4,EQ,ocr,False,False,0,False,False,False,balanced,
+KAEF,4,GP,ocr,False,False,0,False,False,False,balanced,
+KAEF,5,CA,ocr,False,False,0,False,False,False,balanced,
+KAEF,5,TA,ocr,False,False,0,False,False,False,balanced,
+KAEF,5,CL,ocr,True,False,0,True,False,False,balanced,4588504050 / 7080554489
+KAEF,5,TL,ocr,True,True,2,False,False,False,balanced,11901466396 / 11447529116
+KAEF,5,EQ,ocr,False,False,0,False,False,False,balanced,
+KAEF,5,GP,ocr,False,False,0,False,False,False,balanced,
+KAEF,6,CA,ocr,False,False,0,False,False,False,balanced,
+KAEF,6,TA,ocr,False,False,0,False,False,False,balanced,
+KAEF,6,CL,ocr,False,False,0,False,False,False,balanced,
+KAEF,6,TL,ocr,False,False,0,False,False,False,balanced,
+KAEF,6,EQ,ocr,True,True,2,False,False,False,balanced,2731403350 / 2735649274
+KAEF,6,GP,ocr,False,False,0,False,False,False,balanced,
+KAEF,4,CA,second,True,True,2,False,False,False,balanced,4787763458 / 3979718524
+KAEF,4,TA,second,True,True,2,False,False,False,balanced,14632869746 / 14183178390
+KAEF,4,CL,second,False,False,0,False,False,False,balanced,
+KAEF,4,TL,second,False,False,0,False,False,False,balanced,
+KAEF,4,EQ,second,False,False,0,False,False,False,balanced,
+KAEF,4,GP,second,False,False,0,False,False,False,balanced,
+KAEF,5,CA,second,False,False,0,False,False,False,balanced,
+KAEF,5,TA,second,False,False,0,False,False,False,balanced,
+KAEF,5,CL,second,True,True,2,False,False,False,balanced,4588504060 / 7060554489
+KAEF,5,TL,second,True,True,2,False,False,False,balanced,11901466396 / 11447529116
+KAEF,5,EQ,second,False,False,0,False,False,False,balanced,
+KAEF,5,GP,second,False,False,0,False,False,False,balanced,
+KAEF,6,CA,second,False,False,0,False,False,False,balanced,
+KAEF,6,TA,second,False,False,0,False,False,False,balanced,
+KAEF,6,CL,second,False,False,0,False,False,False,balanced,
+KAEF,6,TL,second,False,False,0,False,False,False,balanced,
+KAEF,6,EQ,second,True,True,2,False,False,False,balanced,2731403350 / 2735649274
+KAEF,6,GP,second,False,False,0,False,False,False,balanced,
+KAEF,4,CA,TATR,True,True,2,False,False,False,incomplete,4787763458 / 3979718524
+KAEF,4,TA,TATR,True,True,2,False,False,False,incomplete,14632869746 / 14183178390
+KAEF,4,CL,TATR,False,False,0,False,False,False,incomplete,
+KAEF,4,TL,TATR,False,False,0,False,False,False,incomplete,
+KAEF,4,EQ,TATR,False,False,0,False,False,False,incomplete,
+KAEF,4,GP,TATR,False,False,0,False,False,False,incomplete,
+KAEF,5,CA,TATR,False,False,0,False,False,False,incomplete,
+KAEF,5,TA,TATR,False,False,0,False,False,False,incomplete,
+KAEF,5,CL,TATR,True,True,2,False,False,False,incomplete,4588504060 / 7060554489
+KAEF,5,TL,TATR,True,True,2,False,False,False,incomplete,11901466396 / 11447529116
+KAEF,5,EQ,TATR,False,False,0,False,False,False,incomplete,
+KAEF,5,GP,TATR,False,False,0,False,False,False,incomplete,
+KAEF,6,CA,TATR,False,False,0,False,False,False,incomplete,
+KAEF,6,TA,TATR,False,False,0,False,False,False,incomplete,
+KAEF,6,CL,TATR,False,False,0,False,False,False,incomplete,
+KAEF,6,TL,TATR,False,False,0,False,False,False,incomplete,
+KAEF,6,EQ,TATR,True,False,0,False,True,False,incomplete,
+KAEF,6,GP,TATR,False,False,0,False,False,False,incomplete,
+KAEF,4,CA,routed,True,True,2,False,False,False,balanced,4787763458 / 3979718524
+KAEF,4,TA,routed,True,True,2,False,False,False,balanced,14632869746 / 14183178390
+KAEF,4,CL,routed,False,False,0,False,False,False,balanced,
+KAEF,4,TL,routed,False,False,0,False,False,False,balanced,
+KAEF,4,EQ,routed,False,False,0,False,False,False,balanced,
+KAEF,4,GP,routed,False,False,0,False,False,False,balanced,
+KAEF,5,CA,routed,False,False,0,False,False,False,balanced,
+KAEF,5,TA,routed,False,False,0,False,False,False,balanced,
+KAEF,5,CL,routed,True,True,2,False,False,False,balanced,4588504060 / 7060554489
+KAEF,5,TL,routed,True,True,2,False,False,False,balanced,11901466396 / 11447529116
+KAEF,5,EQ,routed,False,False,0,False,False,False,balanced,
+KAEF,5,GP,routed,False,False,0,False,False,False,balanced,
+KAEF,6,CA,routed,False,False,0,False,False,False,balanced,
+KAEF,6,TA,routed,False,False,0,False,False,False,balanced,
+KAEF,6,CL,routed,False,False,0,False,False,False,balanced,
+KAEF,6,TL,routed,False,False,0,False,False,False,balanced,
+KAEF,6,EQ,routed,True,True,2,False,False,False,balanced,2731403350 / 2735649274
+KAEF,6,GP,routed,False,False,0,False,False,False,balanced,
+MAPI,11,CA,native,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,native,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,native,False,False,0,False,False,False,balanced,
+MAPI,11,TL,native,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,native,False,False,0,False,False,False,balanced,
+MAPI,11,GP,native,False,False,0,False,False,False,balanced,
+MAPI,12,CA,native,False,False,0,False,False,False,balanced,
+MAPI,12,TA,native,False,False,0,False,False,False,balanced,
+MAPI,12,CL,native,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,native,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,native,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,native,False,False,0,False,False,False,balanced,
+MAPI,11,CA,ocr,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,ocr,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,ocr,False,False,0,False,False,False,balanced,
+MAPI,11,TL,ocr,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,ocr,False,False,0,False,False,False,balanced,
+MAPI,11,GP,ocr,False,False,0,False,False,False,balanced,
+MAPI,12,CA,ocr,False,False,0,False,False,False,balanced,
+MAPI,12,TA,ocr,False,False,0,False,False,False,balanced,
+MAPI,12,CL,ocr,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,ocr,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,ocr,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,ocr,False,False,0,False,False,False,balanced,
+MAPI,11,CA,second,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,second,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,second,False,False,0,False,False,False,balanced,
+MAPI,11,TL,second,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,second,False,False,0,False,False,False,balanced,
+MAPI,11,GP,second,False,False,0,False,False,False,balanced,
+MAPI,12,CA,second,False,False,0,False,False,False,balanced,
+MAPI,12,TA,second,False,False,0,False,False,False,balanced,
+MAPI,12,CL,second,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,second,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,second,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,second,False,False,0,False,False,False,balanced,
+MAPI,11,CA,TATR,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,TATR,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,TATR,False,False,0,False,False,False,balanced,
+MAPI,11,TL,TATR,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,TATR,False,False,0,False,False,False,balanced,
+MAPI,11,GP,TATR,False,False,0,False,False,False,balanced,
+MAPI,12,CA,TATR,False,False,0,False,False,False,balanced,
+MAPI,12,TA,TATR,False,False,0,False,False,False,balanced,
+MAPI,12,CL,TATR,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,TATR,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,TATR,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,TATR,False,False,0,False,False,False,balanced,
+MAPI,11,CA,routed,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,routed,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,routed,False,False,0,False,False,False,balanced,
+MAPI,11,TL,routed,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,routed,False,False,0,False,False,False,balanced,
+MAPI,11,GP,routed,False,False,0,False,False,False,balanced,
+MAPI,12,CA,routed,False,False,0,False,False,False,balanced,
+MAPI,12,TA,routed,False,False,0,False,False,False,balanced,
+MAPI,12,CL,routed,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,routed,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,routed,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,6,CA,native,True,True,2,False,False,False,incomplete,21112630014 / 19894202849
+ERAA,6,TA,native,False,False,0,False,False,False,incomplete,
+ERAA,6,CL,native,False,False,0,False,False,False,incomplete,
+ERAA,6,TL,native,False,False,0,False,False,False,incomplete,
+ERAA,6,EQ,native,False,False,0,False,False,False,incomplete,
+ERAA,6,GP,native,False,False,0,False,False,False,incomplete,
+ERAA,8,CA,native,False,False,0,False,False,False,incomplete,
+ERAA,8,TA,native,True,True,2,False,False,False,incomplete,31585761929 / 28856532135
+ERAA,8,CL,native,False,False,0,False,False,False,incomplete,
+ERAA,8,TL,native,False,False,0,False,False,False,incomplete,
+ERAA,8,EQ,native,False,False,0,False,False,False,incomplete,
+ERAA,8,GP,native,False,False,0,False,False,False,incomplete,
+ERAA,13,CA,native,False,False,0,False,False,False,incomplete,
+ERAA,13,TA,native,False,False,0,False,False,False,incomplete,
+ERAA,13,CL,native,True,False,0,False,True,False,incomplete,
+ERAA,13,TL,native,False,False,0,False,False,True,incomplete,17059032329 / 17156527639
+ERAA,13,EQ,native,False,False,0,False,False,False,incomplete,
+ERAA,13,GP,native,False,False,0,False,False,False,incomplete,
+ERAA,16,CA,native,False,False,0,False,False,False,incomplete,
+ERAA,16,TA,native,False,False,0,False,False,False,incomplete,
+ERAA,16,CL,native,False,False,0,False,False,False,incomplete,
+ERAA,16,TL,native,True,False,0,False,True,False,incomplete,
+ERAA,16,EQ,native,False,False,0,False,False,False,incomplete,
+ERAA,16,GP,native,False,False,0,False,False,False,incomplete,
+ERAA,17,CA,native,False,False,0,False,False,False,incomplete,
+ERAA,17,TA,native,False,False,0,False,False,False,incomplete,
+ERAA,17,CL,native,False,False,0,False,False,False,incomplete,
+ERAA,17,TL,native,False,False,0,False,False,False,incomplete,
+ERAA,17,EQ,native,True,False,0,False,True,False,incomplete,
+ERAA,17,GP,native,False,False,0,False,False,False,incomplete,
+ERAA,6,CA,ocr,True,False,0,False,True,False,incomplete,
+ERAA,6,TA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,6,CL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,6,TL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,6,EQ,ocr,False,False,0,False,False,False,incomplete,
+ERAA,6,GP,ocr,False,False,0,False,False,False,incomplete,
+ERAA,8,CA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,8,TA,ocr,True,False,0,False,True,False,incomplete,
+ERAA,8,CL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,8,TL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,8,EQ,ocr,False,False,0,False,False,False,incomplete,
+ERAA,8,GP,ocr,False,False,0,False,False,False,incomplete,
+ERAA,13,CA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,13,TA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,13,CL,ocr,True,False,0,False,True,False,incomplete,
+ERAA,13,TL,ocr,False,False,0,False,False,True,incomplete,17059032329 / 17156527639
+ERAA,13,EQ,ocr,False,False,0,False,False,False,incomplete,
+ERAA,13,GP,ocr,False,False,0,False,False,False,incomplete,
+ERAA,16,CA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,16,TA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,16,CL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,16,TL,ocr,True,False,0,True,False,False,incomplete,1522 / 707491
+ERAA,16,EQ,ocr,False,False,0,False,False,False,incomplete,
+ERAA,16,GP,ocr,False,False,0,False,False,False,incomplete,
+ERAA,17,CA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,17,TA,ocr,False,False,0,False,False,False,incomplete,
+ERAA,17,CL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,17,TL,ocr,False,False,0,False,False,False,incomplete,
+ERAA,17,EQ,ocr,True,False,0,False,True,False,incomplete,
+ERAA,17,GP,ocr,False,False,0,False,False,False,incomplete,
+ERAA,6,CA,second,True,True,2,False,False,False,incomplete,21112630014 / 19894202849
+ERAA,6,TA,second,False,False,0,False,False,False,incomplete,
+ERAA,6,CL,second,False,False,0,False,False,False,incomplete,
+ERAA,6,TL,second,False,False,0,False,False,False,incomplete,
+ERAA,6,EQ,second,False,False,0,False,False,False,incomplete,
+ERAA,6,GP,second,False,False,0,False,False,False,incomplete,
+ERAA,8,CA,second,False,False,0,False,False,False,incomplete,
+ERAA,8,TA,second,True,True,2,False,False,False,incomplete,31585761929 / 28856532135
+ERAA,8,CL,second,False,False,0,False,False,False,incomplete,
+ERAA,8,TL,second,False,False,0,False,False,False,incomplete,
+ERAA,8,EQ,second,False,False,0,False,False,False,incomplete,
+ERAA,8,GP,second,False,False,0,False,False,False,incomplete,
+ERAA,13,CA,second,False,False,0,False,False,False,incomplete,
+ERAA,13,TA,second,False,False,0,False,False,False,incomplete,
+ERAA,13,CL,second,True,False,0,False,True,False,incomplete,
+ERAA,13,TL,second,False,False,0,False,False,True,incomplete,17059032329 / 17156527639
+ERAA,13,EQ,second,False,False,0,False,False,False,incomplete,
+ERAA,13,GP,second,False,False,0,False,False,False,incomplete,
+ERAA,16,CA,second,False,False,0,False,False,False,incomplete,
+ERAA,16,TA,second,False,False,0,False,False,False,incomplete,
+ERAA,16,CL,second,False,False,0,False,False,False,incomplete,
+ERAA,16,TL,second,True,False,0,False,True,False,incomplete,
+ERAA,16,EQ,second,False,False,0,False,False,False,incomplete,
+ERAA,16,GP,second,False,False,0,False,False,False,incomplete,
+ERAA,17,CA,second,False,False,0,False,False,False,incomplete,
+ERAA,17,TA,second,False,False,0,False,False,False,incomplete,
+ERAA,17,CL,second,False,False,0,False,False,False,incomplete,
+ERAA,17,TL,second,False,False,0,False,False,False,incomplete,
+ERAA,17,EQ,second,True,False,0,False,True,False,incomplete,
+ERAA,17,GP,second,False,False,0,False,False,False,incomplete,
+ERAA,6,CA,TATR,True,True,2,False,False,False,incomplete,21112630014 / 19894202849
+ERAA,6,TA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,6,CL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,6,TL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,6,EQ,TATR,False,False,0,False,False,False,incomplete,
+ERAA,6,GP,TATR,False,False,0,False,False,False,incomplete,
+ERAA,8,CA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,8,TA,TATR,True,False,0,False,True,False,incomplete,
+ERAA,8,CL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,8,TL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,8,EQ,TATR,False,False,0,False,False,False,incomplete,
+ERAA,8,GP,TATR,False,False,0,False,False,False,incomplete,
+ERAA,13,CA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,13,TA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,13,CL,TATR,True,False,0,False,True,False,incomplete,
+ERAA,13,TL,TATR,False,False,0,False,False,True,incomplete,17059032329 / 17156527639
+ERAA,13,EQ,TATR,False,False,0,False,False,False,incomplete,
+ERAA,13,GP,TATR,False,False,0,False,False,False,incomplete,
+ERAA,16,CA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,16,TA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,16,CL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,16,TL,TATR,True,False,0,False,True,False,incomplete,
+ERAA,16,EQ,TATR,False,False,0,False,False,False,incomplete,
+ERAA,16,GP,TATR,False,False,0,False,False,False,incomplete,
+ERAA,17,CA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,17,TA,TATR,False,False,0,False,False,False,incomplete,
+ERAA,17,CL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,17,TL,TATR,False,False,0,False,False,False,incomplete,
+ERAA,17,EQ,TATR,True,False,0,False,True,False,incomplete,
+ERAA,17,GP,TATR,False,False,0,False,False,False,incomplete,
+ERAA,6,CA,routed,True,True,2,False,False,False,incomplete,21112630014 / 19894202849
+ERAA,6,TA,routed,False,False,0,False,False,False,incomplete,
+ERAA,6,CL,routed,False,False,0,False,False,False,incomplete,
+ERAA,6,TL,routed,False,False,0,False,False,False,incomplete,
+ERAA,6,EQ,routed,False,False,0,False,False,False,incomplete,
+ERAA,6,GP,routed,False,False,0,False,False,False,incomplete,
+ERAA,8,CA,routed,False,False,0,False,False,False,incomplete,
+ERAA,8,TA,routed,True,True,2,False,False,False,incomplete,31585761929 / 28856532135
+ERAA,8,CL,routed,False,False,0,False,False,False,incomplete,
+ERAA,8,TL,routed,False,False,0,False,False,False,incomplete,
+ERAA,8,EQ,routed,False,False,0,False,False,False,incomplete,
+ERAA,8,GP,routed,False,False,0,False,False,False,incomplete,
+ERAA,13,CA,routed,False,False,0,False,False,False,incomplete,
+ERAA,13,TA,routed,False,False,0,False,False,False,incomplete,
+ERAA,13,CL,routed,True,False,0,False,True,False,incomplete,
+ERAA,13,TL,routed,False,False,0,False,False,True,incomplete,17059032329 / 17156527639
+ERAA,13,EQ,routed,False,False,0,False,False,False,incomplete,
+ERAA,13,GP,routed,False,False,0,False,False,False,incomplete,
+ERAA,16,CA,routed,False,False,0,False,False,False,incomplete,
+ERAA,16,TA,routed,False,False,0,False,False,False,incomplete,
+ERAA,16,CL,routed,False,False,0,False,False,False,incomplete,
+ERAA,16,TL,routed,True,False,0,False,True,False,incomplete,
+ERAA,16,EQ,routed,False,False,0,False,False,False,incomplete,
+ERAA,16,GP,routed,False,False,0,False,False,False,incomplete,
+ERAA,17,CA,routed,False,False,0,False,False,False,incomplete,
+ERAA,17,TA,routed,False,False,0,False,False,False,incomplete,
+ERAA,17,CL,routed,False,False,0,False,False,False,incomplete,
+ERAA,17,TL,routed,False,False,0,False,False,False,incomplete,
+ERAA,17,EQ,routed,True,False,0,False,True,False,incomplete,
+ERAA,17,GP,routed,False,False,0,False,False,False,incomplete,
+TSPC,4,CA,native,True,True,2,False,False,False,incomplete,7591846728494 / 7684414116558
+TSPC,4,TA,native,True,False,0,False,True,False,incomplete,
+TSPC,4,CL,native,False,False,0,False,False,False,incomplete,
+TSPC,4,TL,native,False,False,0,False,False,False,incomplete,
+TSPC,4,EQ,native,False,False,0,False,False,False,incomplete,
+TSPC,4,GP,native,False,False,0,False,False,False,incomplete,
+TSPC,5,CA,native,False,False,0,False,False,False,incomplete,
+TSPC,5,TA,native,False,False,0,False,False,False,incomplete,
+TSPC,5,CL,native,True,True,2,False,False,False,incomplete,2817179527424 / 3094411014465
+TSPC,5,TL,native,True,True,2,False,False,False,incomplete,3250094041108 / 3778216973720
+TSPC,5,EQ,native,True,True,2,False,False,False,incomplete,8065636792302 / 7550757105430
+TSPC,5,GP,native,False,False,0,False,False,False,incomplete,
+TSPC,4,CA,ocr,True,False,1,True,False,False,balanced,7591 / 7684414116558
+TSPC,4,TA,ocr,True,True,2,False,False,False,balanced,11315730833410 / 11328974079150
+TSPC,4,CL,ocr,False,False,0,False,False,False,balanced,
+TSPC,4,TL,ocr,False,False,0,False,False,False,balanced,
+TSPC,4,EQ,ocr,False,False,0,False,False,False,balanced,
+TSPC,4,GP,ocr,False,False,0,False,False,False,balanced,
+TSPC,5,CA,ocr,False,False,0,False,False,False,balanced,
+TSPC,5,TA,ocr,False,False,0,False,False,False,balanced,
+TSPC,5,CL,ocr,True,False,1,True,False,False,balanced,2817179527424 / 411014465
+TSPC,5,TL,ocr,True,True,2,False,False,False,balanced,3250094041108 / 3778216973720
+TSPC,5,EQ,ocr,True,True,2,False,False,False,balanced,8065636792302 / 7550757105430
+TSPC,5,GP,ocr,False,False,0,False,False,False,balanced,
+TSPC,4,CA,second,True,False,1,True,False,False,balanced,7591 / 7684414116558
+TSPC,4,TA,second,True,True,2,False,False,False,balanced,11315730833410 / 11328974079150
+TSPC,4,CL,second,False,False,0,False,False,False,balanced,
+TSPC,4,TL,second,False,False,0,False,False,False,balanced,
+TSPC,4,EQ,second,False,False,0,False,False,False,balanced,
+TSPC,4,GP,second,False,False,0,False,False,False,balanced,
+TSPC,5,CA,second,False,False,0,False,False,False,balanced,
+TSPC,5,TA,second,False,False,0,False,False,False,balanced,
+TSPC,5,CL,second,True,True,2,False,False,False,balanced,2817179527424 / 3094411014465
+TSPC,5,TL,second,True,True,2,False,False,False,balanced,3250094041108 / 3778216973720
+TSPC,5,EQ,second,True,True,2,False,False,False,balanced,8065636792302 / 7550757105430
+TSPC,5,GP,second,False,False,0,False,False,False,balanced,
+TSPC,4,CA,TATR,True,False,1,True,False,False,balanced,7591 / 7684414116558
+TSPC,4,TA,TATR,True,True,2,False,False,False,balanced,11315730833410 / 11328974079150
+TSPC,4,CL,TATR,False,False,0,False,False,False,balanced,
+TSPC,4,TL,TATR,False,False,0,False,False,False,balanced,
+TSPC,4,EQ,TATR,False,False,0,False,False,False,balanced,
+TSPC,4,GP,TATR,False,False,0,False,False,False,balanced,
+TSPC,5,CA,TATR,False,False,0,False,False,False,balanced,
+TSPC,5,TA,TATR,False,False,0,False,False,False,balanced,
+TSPC,5,CL,TATR,True,True,2,False,False,False,balanced,2817179527424 / 3094411014465
+TSPC,5,TL,TATR,True,True,2,False,False,False,balanced,3250094041108 / 3778216973720
+TSPC,5,EQ,TATR,True,True,2,False,False,False,balanced,8065636792302 / 7550757105430
+TSPC,5,GP,TATR,False,False,0,False,False,False,balanced,
+TSPC,4,CA,routed,True,False,0,False,True,False,balanced,
+TSPC,4,TA,routed,True,True,2,False,False,False,balanced,11315730833410 / 11328974079150
+TSPC,4,CL,routed,False,False,0,False,False,False,balanced,
+TSPC,4,TL,routed,False,False,0,False,False,False,balanced,
+TSPC,4,EQ,routed,False,False,0,False,False,False,balanced,
+TSPC,4,GP,routed,False,False,0,False,False,False,balanced,
+TSPC,5,CA,routed,False,False,0,False,False,False,balanced,
+TSPC,5,TA,routed,False,False,0,False,False,False,balanced,
+TSPC,5,CL,routed,True,True,2,False,False,False,balanced,2817179527424 / 3094411014465
+TSPC,5,TL,routed,True,True,2,False,False,False,balanced,3250094041108 / 3778216973720
+TSPC,5,EQ,routed,True,True,2,False,False,False,balanced,8065636792302 / 7550757105430
+TSPC,5,GP,routed,False,False,0,False,False,False,balanced,

@@ -1,0 +1,306 @@
+[
+  {
+    "id": "D01",
+    "code": "JATI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 713,
+    "status": "multiple facilities",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D01",
+    "code": "JATI",
+    "method": "scoped",
+    "selected": {
+      "page": 38,
+      "bank_page": 37,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        140,
+        341,
+        509,
+        364
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 713,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1438,
+    "choices": 3
+  },
+  {
+    "id": "D02",
+    "code": "JATI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 713,
+    "status": "multiple facilities",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D02",
+    "code": "JATI",
+    "method": "scoped",
+    "selected": {
+      "page": 38,
+      "bank_page": 37,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        140,
+        329,
+        510,
+        351
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 713,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1142,
+    "choices": 3
+  },
+  {
+    "id": "D03",
+    "code": "JATI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 713,
+    "status": "multiple facilities",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D03",
+    "code": "JATI",
+    "method": "scoped",
+    "selected": {
+      "page": 38,
+      "bank_page": 37,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        140,
+        354,
+        509,
+        376
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 713,
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1212,
+    "choices": 3
+  },
+  {
+    "id": "D04",
+    "code": "JATI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 713,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D04",
+    "code": "JATI",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 713,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D05",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D05",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": {
+      "page": 41,
+      "bank_page": 41,
+      "op": ">=",
+      "value": "1.1",
+      "bounds": [
+        142,
+        761,
+        528,
+        780
+      ],
+      "agreement": "WCO.KP/2000/KI/2023"
+    },
+    "parse_both_ms": 829,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1150,
+    "choices": 2
+  },
+  {
+    "id": "D06",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D06",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": {
+      "page": 41,
+      "bank_page": 41,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        143,
+        750,
+        529,
+        769
+      ],
+      "agreement": "WCO.KP/2000/KI/2023"
+    },
+    "parse_both_ms": 829,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1138,
+    "choices": 2
+  },
+  {
+    "id": "D07",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D07",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": {
+      "page": 43,
+      "bank_page": 43,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        142,
+        204,
+        529,
+        223
+      ],
+      "agreement": "WCO.KP/2830/KI/2024"
+    },
+    "parse_both_ms": 829,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1285,
+    "choices": 3
+  },
+  {
+    "id": "D08",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D08",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": {
+      "page": 43,
+      "bank_page": 43,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        142,
+        215,
+        529,
+        234
+      ],
+      "agreement": "WCO.KP/2830/KI/2024"
+    },
+    "parse_both_ms": 829,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1274,
+    "choices": 3
+  },
+  {
+    "id": "D09",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D09",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "conflict",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D10",
+    "code": "JARR",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "D10",
+    "code": "JARR",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 829,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  }
+]

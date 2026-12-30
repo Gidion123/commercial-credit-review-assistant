@@ -1,0 +1,114 @@
+{
+  "T01": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "3.5",
+    "op": "<=",
+    "region": [
+      561,
+      566
+    ]
+  },
+  "T02": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "1",
+    "op": ">=",
+    "region": [
+      574,
+      579
+    ]
+  },
+  "T03": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "3",
+    "op": "<=",
+    "region": [
+      606,
+      611
+    ]
+  },
+  "T04": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "1",
+    "op": ">=",
+    "region": [
+      619,
+      624
+    ]
+  },
+  "T05": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "1",
+    "op": ">=",
+    "region": [
+      728,
+      733
+    ]
+  },
+  "T06": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "1",
+    "op": ">=",
+    "region": [
+      781,
+      786
+    ]
+  },
+  "T07": {
+    "page": 98,
+    "bank_page": 98,
+    "value": "2.5",
+    "op": "<=",
+    "region": [
+      793,
+      798
+    ]
+  },
+  "T08": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  },
+  "T09": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  },
+  "T10": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  },
+  "T11": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  },
+  "T12": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  },
+  "T13": {
+    "page": null,
+    "bank_page": null,
+    "value": null,
+    "op": null,
+    "region": null
+  }
+}

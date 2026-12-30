@@ -1,0 +1,194 @@
+[
+  {
+    "id": "D01",
+    "doc": "IDPR",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "OCBC perusahaan pembatasan rasio utang terhadap ekuitas"
+  },
+  {
+    "id": "D02",
+    "doc": "IDPR",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "DSR",
+    "query": "debt service ratio minimum covenant OCBC company"
+  },
+  {
+    "id": "D03",
+    "doc": "IDPR",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "Adjusted CR",
+    "query": "rasio lancar yang disesuaikan OCBC perusahaan"
+  },
+  {
+    "id": "D04",
+    "doc": "IDPR",
+    "entity": "Rekagunatek Persada",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "Rekagunatek Persada OCBC debt equity ratio maksimal"
+  },
+  {
+    "id": "D05",
+    "doc": "IDPR",
+    "entity": "Rekagunatek Persada",
+    "bank": "OCBC",
+    "metric": "DSR",
+    "query": "Rekagunatek Persada OCBC rasio debt service minimal"
+  },
+  {
+    "id": "D06",
+    "doc": "IDPR",
+    "entity": "Rekagunatek Persada",
+    "bank": "OCBC",
+    "metric": "Stock to sales",
+    "query": "Rekagunatek Persada OCBC stock to sales ratio"
+  },
+  {
+    "id": "D07",
+    "doc": "ZATA",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "The company OCBC minimum Debt Service Cover Ratio financial covenants"
+  },
+  {
+    "id": "D08",
+    "doc": "ZATA",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "CR",
+    "query": "OCBC minimum current ratio company September 2018"
+  },
+  {
+    "id": "D09",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "BZM OCBC maximum debt to equity ratio quarterly"
+  },
+  {
+    "id": "D10",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "BZM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "D11",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "CR",
+    "query": "BZM OCBC current ratio minimum quarterly"
+  },
+  {
+    "id": "D12",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "Stock to sales",
+    "query": "BZM maximum stock to sales ratio OCBC"
+  },
+  {
+    "id": "D13",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "BDM OCBC debt to equity ratio maximum"
+  },
+  {
+    "id": "D14",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "BDM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "D15",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "ICR",
+    "query": "BDM OCBC interest coverage ratio minimum"
+  },
+  {
+    "id": "D16",
+    "doc": "ARKO",
+    "entity": "AEB",
+    "bank": "IIF",
+    "metric": "DER",
+    "query": "AEB IIF DER financial ratio covenant"
+  },
+  {
+    "id": "D17",
+    "doc": "ARKO",
+    "entity": "AEB",
+    "bank": "IIF",
+    "metric": "DSCR",
+    "query": "AEB IIF DSCR financial ratio covenant"
+  },
+  {
+    "id": "D18",
+    "doc": "ARKO",
+    "entity": "AHM",
+    "bank": "SMI",
+    "metric": "DER",
+    "query": "AHM SMI DER financial ratio covenant"
+  },
+  {
+    "id": "D19",
+    "doc": "ARKO",
+    "entity": "AHM",
+    "bank": "SMI",
+    "metric": "DSCR",
+    "query": "AHM SMI DSCR financial ratio covenant"
+  },
+  {
+    "id": "D20",
+    "doc": "ARKO",
+    "entity": "AHM",
+    "bank": "IIF",
+    "metric": "DER",
+    "query": "AHM IIF DER financial ratio covenant"
+  },
+  {
+    "id": "D21",
+    "doc": "MTLA",
+    "entity": "Company",
+    "bank": "",
+    "metric": "DER",
+    "query": "Company  DER financial ratio covenant"
+  },
+  {
+    "id": "D22",
+    "doc": "MTLA",
+    "entity": "MKD",
+    "bank": "",
+    "metric": "DER",
+    "query": "MKD  DER financial ratio covenant"
+  },
+  {
+    "id": "D23",
+    "doc": "MTLA",
+    "entity": "MKD",
+    "bank": "",
+    "metric": "CR",
+    "query": "MKD  CR financial ratio covenant"
+  },
+  {
+    "id": "D24",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "Stock to sales",
+    "query": "BDM OCBC Stock to sales financial ratio covenant"
+  }
+]

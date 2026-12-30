@@ -1,0 +1,91 @@
+{
+  "AKRA": {},
+  "CMRY": {},
+  "DSNG": {
+    "loan_interest": {
+      "page": 87,
+      "label": "beban bunga dari pinjaman",
+      "value": 392562,
+      "printed": "392.562",
+      "boxes": [
+        [
+          451,
+          560,
+          494,
+          566
+        ]
+      ],
+      "anchors": [
+        [
+          410,
+          504,
+          495,
+          511
+        ],
+        [
+          523,
+          504,
+          608,
+          511
+        ]
+      ]
+    },
+    "bond_interest": {
+      "page": 87,
+      "label": "beban bunga dari obligasi catatan",
+      "value": 10048,
+      "printed": "10.048",
+      "boxes": [
+        [
+          459,
+          590,
+          494,
+          597
+        ]
+      ],
+      "anchors": [
+        [
+          410,
+          504,
+          495,
+          511
+        ],
+        [
+          523,
+          504,
+          608,
+          511
+        ]
+      ]
+    },
+    "lease_interest": {
+      "page": 87,
+      "label": "bunga atas liabilitas sewa catatan",
+      "value": 1876,
+      "printed": "1.876",
+      "boxes": [
+        [
+          466,
+          601,
+          494,
+          607
+        ]
+      ],
+      "anchors": [
+        [
+          410,
+          504,
+          495,
+          511
+        ],
+        [
+          523,
+          504,
+          608,
+          511
+        ]
+      ]
+    }
+  },
+  "INTP": {}
+}

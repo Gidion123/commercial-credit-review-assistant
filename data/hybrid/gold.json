@@ -1,0 +1,224 @@
+{
+  "R01": {
+    "page": 38,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "3"
+  },
+  "R02": {
+    "page": 38,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R03": {
+    "page": 38,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.1"
+  },
+  "R04": {
+    "page": 39,
+    "kind": "review",
+    "op": null,
+    "value": null
+  },
+  "R05": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  },
+  "R06": {
+    "page": 64,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "1.5"
+  },
+  "R07": {
+    "page": 64,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R08": {
+    "page": 64,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.1"
+  },
+  "R09": {
+    "page": 66,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "2.5"
+  },
+  "R10": {
+    "page": 66,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R11": {
+    "page": 66,
+    "kind": "review",
+    "op": null,
+    "value": null
+  },
+  "R12": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  },
+  "R13": {
+    "page": 85,
+    "kind": "ratio",
+    "op": "<",
+    "value": "2.3"
+  },
+  "R14": {
+    "page": 85,
+    "kind": "ratio",
+    "op": ">",
+    "value": "1"
+  },
+  "R15": {
+    "page": 86,
+    "kind": "ratio",
+    "op": ">",
+    "value": "1"
+  },
+  "R16": {
+    "page": 87,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "2"
+  },
+  "R17": {
+    "page": 87,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.1"
+  },
+  "R18": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  },
+  "R19": {
+    "page": 101,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1"
+  },
+  "R20": {
+    "page": 101,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R21": {
+    "page": 101,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "2.5"
+  },
+  "R22": {
+    "page": 60,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R23": {
+    "page": 60,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "2.5"
+  },
+  "R24": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  },
+  "R25": {
+    "page": 75,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1"
+  },
+  "R26": {
+    "page": 75,
+    "kind": "review",
+    "op": null,
+    "value": null
+  },
+  "R27": {
+    "page": 77,
+    "kind": "review",
+    "op": null,
+    "value": null
+  },
+  "R28": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  },
+  "R29": {
+    "page": 49,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R30": {
+    "page": 49,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1"
+  },
+  "R31": {
+    "page": 51,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "1.5"
+  },
+  "R32": {
+    "page": 52,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R33": {
+    "page": 52,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1"
+  },
+  "R34": {
+    "page": 52,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "6"
+  },
+  "R35": {
+    "page": 56,
+    "kind": "ratio",
+    "op": "<=",
+    "value": "2.5"
+  },
+  "R36": {
+    "page": 56,
+    "kind": "ratio",
+    "op": ">=",
+    "value": "1.25"
+  },
+  "R37": {
+    "page": null,
+    "kind": "absent",
+    "op": null,
+    "value": null
+  }
+}

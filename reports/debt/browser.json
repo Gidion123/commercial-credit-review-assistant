@@ -1,0 +1,78 @@
+[
+  {
+    "code": "TLKM",
+    "ms": 1374,
+    "extract_ms": 1106,
+    "model_ms": 144
+  },
+  {
+    "code": "AKRA",
+    "ms": 1353,
+    "extract_ms": 1104
+  },
+  {
+    "code": "CLEO",
+    "ms": 1855,
+    "extract_ms": 1412
+  },
+  {
+    "code": "CMRY",
+    "ms": 1357,
+    "extract_ms": 795
+  },
+  {
+    "code": "CPIN",
+    "ms": 1357,
+    "extract_ms": 1089
+  },
+  {
+    "code": "DSNG",
+    "ms": 1367,
+    "extract_ms": 1229
+  },
+  {
+    "code": "GGRM",
+    "ms": 845,
+    "extract_ms": 548
+  },
+  {
+    "code": "GOOD",
+    "ms": 1349,
+    "extract_ms": 939
+  },
+  {
+    "code": "INTP",
+    "ms": 1348,
+    "extract_ms": 1118
+  },
+  {
+    "code": "LSIP",
+    "ms": 841,
+    "extract_ms": 592
+  },
+  {
+    "code": "MAPA",
+    "ms": 1858,
+    "extract_ms": 1305
+  },
+  {
+    "code": "PWON",
+    "ms": 1350,
+    "extract_ms": 986
+  },
+  {
+    "code": "SMSM",
+    "ms": 1348,
+    "extract_ms": 1149
+  },
+  {
+    "code": "ULTJ",
+    "ms": 1867,
+    "extract_ms": 1482
+  },
+  {
+    "code": "WOOD",
+    "ms": 2878,
+    "extract_ms": 2382
+  }
+]

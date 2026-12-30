@@ -1,0 +1,34 @@
+{
+  "ISAT": {
+    "sector": "Telecommunications",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ISAT_Q4_2025.pdf",
+    "sha256": "a71f82fb0ff14020709cde5fd4992a9ce3a965e18bf6f0a4a1859e59e1d583b1",
+    "folder": "auto",
+    "pages": 152,
+    "split": "fresh"
+  },
+  "TOWR": {
+    "sector": "Tower infrastructure",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/TOWR_Q4_2025.pdf",
+    "sha256": "147fd8a4dfd1b92f5339bde957b38a6956b068f779a85f4e67fcec5b6712a78a",
+    "folder": "auto",
+    "pages": 209,
+    "split": "fresh"
+  },
+  "TPIA": {
+    "sector": "Petrochemicals",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/TPIA_Q4_2025.pdf",
+    "sha256": "9bd822a4367be29609e985a1a6ac26db1fe96fbbe0868c924869c9c45a700472",
+    "folder": "auto",
+    "pages": 191,
+    "split": "fresh"
+  },
+  "MYOR": {
+    "sector": "Food manufacturing",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MYOR_Q4_2025.pdf",
+    "sha256": "f29d426452b504a1de98286b5932ae314a23e3ab8c02730d2f61b6c530b70ac6",
+    "folder": "auto",
+    "pages": 107,
+    "split": "fresh"
+  }
+}

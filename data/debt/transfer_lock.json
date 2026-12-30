@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-29T05:46:13.799131+00:00",
+  "files": {
+    "data/debt/transfer_gold.json": "e2f81ea28430e63ca166d03892deb431347f6d6bc639885344893ad03f0f3723",
+    "data/debt/transfer_freeze.json": "67122e4769f00b7fa34879a375bd2fa39be11c6dee6df83ec3b5de7925038dde"
+  },
+  "reviewer": "One annotation pass. No second independent annotator."
+}

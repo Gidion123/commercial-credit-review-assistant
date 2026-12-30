@@ -1,0 +1,44 @@
+{
+  "BAJA": {
+    "issuer": "Saranacentral Bajatama",
+    "date": "2025-03-31",
+    "split": "dev",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW1/BAJA/LK%20Maret%202025.pdf",
+    "sha256": "027db395a36db69cda11e521b0abda6334deb8c3c4bff89ba8c83c35bc4a9b13"
+  },
+  "IDPR": {
+    "issuer": "Indonesia Pondasi Raya",
+    "date": "2025-06-30",
+    "split": "dev",
+    "url": "https://www.indopora.com/uploads/default/files/99cd35b5ded8f623af8251efcf4b1274.pdf",
+    "sha256": "00a3ea879ef80779f436f00abb92ea51dd4c6a8d65b7394c6d7601684040674f"
+  },
+  "ELPI": {
+    "issuer": "Pelayaran Nasional Ekalya Purnamasari",
+    "date": "2025-12-31",
+    "split": "dev",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/ELPI/00008_FS_ELPI_Audited_2025.pdf",
+    "sha256": "3dbff7d33bce760666eb47810fdb65fd764ed5fe57d388949aa334522b981df0"
+  },
+  "SMIL": {
+    "issuer": "Sarana Mitra Luas",
+    "date": "2026-09-30",
+    "split": "test",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/SMIL/FinancialStatement-2026-III-SMIL.pdf",
+    "sha256": "052081b504a6fc21171a91a3f0ca8f01fa7c1dbf991be158ae7f316f48a9f85d"
+  },
+  "KINO": {
+    "issuer": "Kino Indonesia",
+    "date": "2026-03-31",
+    "split": "test",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW1/KINO/Report%20Q1%202026.pdf",
+    "sha256": "115c143278405aef71c83a655c9d811e1e715fad5297478f996505c3e2e4c119"
+  },
+  "ZATA": {
+    "issuer": "Bersama Zatta Jaya",
+    "date": "2025-12-31",
+    "split": "test",
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/ZATA/Audit%20Report%20PT%20Bersama%20Zata%20Jaya_SPD_OPINI_2025_R.pdf",
+    "sha256": "ec34ffba2df1bfa408f84770075f70139b19d9e9890f6db958975368c3b1bdc5"
+  }
+}

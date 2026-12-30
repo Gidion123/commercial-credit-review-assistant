@@ -1,0 +1,626 @@
+[
+  {
+    "id": "PWK-01",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Cash and cash equivalents",
+    "boxes": [
+      [
+        920,
+        349,
+        1098,
+        375
+      ],
+      [
+        1170,
+        350,
+        1346,
+        376
+      ]
+    ]
+  },
+  {
+    "id": "PWK-02",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Trade receivables",
+    "boxes": [
+      [
+        920,
+        379,
+        1098,
+        401
+      ],
+      [
+        1170,
+        379,
+        1346,
+        401
+      ]
+    ]
+  },
+  {
+    "id": "PWK-03",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Allowance for receivables",
+    "boxes": [
+      [
+        920,
+        401,
+        1098,
+        425
+      ],
+      [
+        1170,
+        402,
+        1346,
+        426
+      ]
+    ]
+  },
+  {
+    "id": "PWK-04",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Net trade receivables",
+    "boxes": [
+      [
+        920,
+        432,
+        1098,
+        456
+      ],
+      [
+        1170,
+        433,
+        1346,
+        457
+      ]
+    ]
+  },
+  {
+    "id": "PWK-05",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Other receivables",
+    "boxes": [
+      [
+        920,
+        459,
+        1098,
+        483
+      ],
+      [
+        1170,
+        460,
+        1346,
+        484
+      ]
+    ]
+  },
+  {
+    "id": "PWK-06",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Inventory",
+    "boxes": [
+      [
+        920,
+        486,
+        1098,
+        510
+      ],
+      [
+        1170,
+        486,
+        1346,
+        510
+      ]
+    ]
+  },
+  {
+    "id": "PWK-07",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Current assets",
+    "boxes": [
+      [
+        920,
+        537,
+        1098,
+        561
+      ],
+      [
+        1170,
+        538,
+        1346,
+        562
+      ]
+    ]
+  },
+  {
+    "id": "PWK-08",
+    "doc": "PWK",
+    "page": 7,
+    "issuer": "Perumda Air Minum Gapura Tirta Rahayu, Purwakarta",
+    "periods": [
+      "2024",
+      "2023"
+    ],
+    "unit": "IDR",
+    "label": "Total intangible assets",
+    "boxes": [
+      [
+        920,
+        748,
+        1098,
+        776
+      ],
+      [
+        1170,
+        748,
+        1346,
+        776
+      ]
+    ]
+  },
+  {
+    "id": "LAM-01",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Cash and cash equivalents",
+    "boxes": [
+      [
+        974,
+        516,
+        1167,
+        540
+      ],
+      [
+        1180,
+        515,
+        1375,
+        539
+      ]
+    ]
+  },
+  {
+    "id": "LAM-02",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Net trade receivables",
+    "boxes": [
+      [
+        974,
+        542,
+        1167,
+        566
+      ],
+      [
+        1180,
+        541,
+        1375,
+        565
+      ]
+    ]
+  },
+  {
+    "id": "LAM-03",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Other receivables",
+    "boxes": [
+      [
+        974,
+        647,
+        1167,
+        671
+      ],
+      [
+        1180,
+        646,
+        1375,
+        670
+      ]
+    ]
+  },
+  {
+    "id": "LAM-04",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Inventory",
+    "boxes": [
+      [
+        974,
+        673,
+        1167,
+        697
+      ],
+      [
+        1180,
+        672,
+        1375,
+        696
+      ]
+    ]
+  },
+  {
+    "id": "LAM-05",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Prepaid expenses",
+    "boxes": [
+      [
+        974,
+        699,
+        1167,
+        723
+      ],
+      [
+        1180,
+        698,
+        1375,
+        722
+      ]
+    ]
+  },
+  {
+    "id": "LAM-06",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Prepaid tax",
+    "boxes": [
+      [
+        974,
+        724,
+        1167,
+        748
+      ],
+      [
+        1180,
+        723,
+        1375,
+        747
+      ]
+    ]
+  },
+  {
+    "id": "LAM-07",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Current assets",
+    "boxes": [
+      [
+        974,
+        761,
+        1167,
+        787
+      ],
+      [
+        1180,
+        760,
+        1375,
+        786
+      ]
+    ]
+  },
+  {
+    "id": "LAM-08",
+    "doc": "LAM",
+    "page": 11,
+    "issuer": "Perumda Air Minum Kabupaten Lamongan",
+    "periods": [
+      "2023",
+      "2022*"
+    ],
+    "unit": "IDR",
+    "label": "Fixed assets",
+    "boxes": [
+      [
+        974,
+        836,
+        1167,
+        864
+      ],
+      [
+        1180,
+        835,
+        1375,
+        863
+      ]
+    ]
+  },
+  {
+    "id": "BOM-01",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Cash and cash equivalents",
+    "boxes": [
+      [
+        1053,
+        512,
+        1290,
+        548
+      ],
+      [
+        1304,
+        512,
+        1542,
+        548
+      ]
+    ]
+  },
+  {
+    "id": "BOM-02",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Water receivables",
+    "boxes": [
+      [
+        1053,
+        554,
+        1290,
+        590
+      ],
+      [
+        1304,
+        554,
+        1542,
+        590
+      ]
+    ]
+  },
+  {
+    "id": "BOM-03",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Allowance for receivables",
+    "boxes": [
+      [
+        1053,
+        595,
+        1290,
+        631
+      ],
+      [
+        1304,
+        595,
+        1542,
+        631
+      ]
+    ]
+  },
+  {
+    "id": "BOM-04",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Non-trade receivables",
+    "boxes": [
+      [
+        1053,
+        636,
+        1290,
+        672
+      ],
+      [
+        1304,
+        636,
+        1542,
+        672
+      ]
+    ]
+  },
+  {
+    "id": "BOM-05",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Non-water receivables",
+    "boxes": [
+      [
+        1053,
+        677,
+        1290,
+        713
+      ],
+      [
+        1304,
+        677,
+        1542,
+        713
+      ]
+    ]
+  },
+  {
+    "id": "BOM-06",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Inventory",
+    "boxes": [
+      [
+        1053,
+        719,
+        1290,
+        755
+      ],
+      [
+        1304,
+        719,
+        1542,
+        755
+      ]
+    ]
+  },
+  {
+    "id": "BOM-07",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Prepayments",
+    "boxes": [
+      [
+        1053,
+        760,
+        1290,
+        796
+      ],
+      [
+        1304,
+        760,
+        1542,
+        796
+      ]
+    ]
+  },
+  {
+    "id": "BOM-08",
+    "doc": "BOM",
+    "page": 8,
+    "issuer": "Perumda Air Minum Tirta Moico, Bombana",
+    "periods": [
+      "2023",
+      "2022"
+    ],
+    "unit": "IDR",
+    "label": "Current assets",
+    "boxes": [
+      [
+        1053,
+        800,
+        1290,
+        836
+      ],
+      [
+        1304,
+        800,
+        1542,
+        836
+      ]
+    ]
+  }
+]

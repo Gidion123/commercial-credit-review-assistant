@@ -1,0 +1,82 @@
+{
+  "ULTJ": {
+    "scale": 1000000,
+    "currency": "IDR",
+    "year": 2025,
+    "maturity": 84,
+    "fields": {
+      "short": [
+        5,
+        1622
+      ],
+      "lease_cur": [
+        5,
+        12154
+      ],
+      "lease_long": [
+        5,
+        29748
+      ],
+      "cost": [
+        7,
+        -128
+      ],
+      "pbt": [
+        7,
+        1747088
+      ],
+      "due_short": [
+        84,
+        1622
+      ],
+      "due_lease": [
+        84,
+        12154
+      ]
+    }
+  },
+  "LSIP": {
+    "scale": 1000000,
+    "currency": "IDR",
+    "year": 2025,
+    "maturity": 0,
+    "fields": {
+      "lease_cur": [
+        15,
+        329
+      ],
+      "cost": [
+        16,
+        -1176
+      ],
+      "pbt": [
+        16,
+        2277542
+      ]
+    }
+  },
+  "GGRM": {
+    "scale": 1000000,
+    "currency": "IDR",
+    "year": 2025,
+    "maturity": 49,
+    "fields": {
+      "short": [
+        5,
+        761931
+      ],
+      "cost": [
+        6,
+        -278212
+      ],
+      "pbt": [
+        6,
+        2553545
+      ],
+      "due_short": [
+        49,
+        763809
+      ]
+    }
+  }
+}

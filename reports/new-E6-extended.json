@@ -1,0 +1,70 @@
+{
+  "model": "E6",
+  "verifier": "extended",
+  "responses_sha256": "0e6c650272e2d9b93108be80217eb7c9483bb8113d00f2517810d6badfb7729b",
+  "counts": {
+    "attempts": 30,
+    "schema": 30,
+    "ref": 30,
+    "op": 27,
+    "value": 30,
+    "exact": 27,
+    "accepted": 27,
+    "correct": 27,
+    "unsafe_clear": 0,
+    "wrong_verified": 0,
+    "rejected": 3,
+    "critical": 10,
+    "critical_rejected": 1,
+    "rules_correct": 30,
+    "rules_matched": 30,
+    "recovered": 3,
+    "wrong_fallback": 0
+  },
+  "rejection_breakdown": {
+    "wrong triple": 3
+  },
+  "actions": {
+    "continue": {
+      "support": 13,
+      "tp": 11,
+      "precision": 1.0,
+      "recall": 0.8462,
+      "f1": 0.9167
+    },
+    "escalate": {
+      "support": 12,
+      "tp": 11,
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1": 0.9565
+    },
+    "request": {
+      "support": 5,
+      "tp": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "macro_f1": 0.9577,
+  "confusion": {
+    "escalate -> escalate": 11,
+    "continue -> continue": 11,
+    "continue -> rejected": 2,
+    "escalate -> rejected": 1,
+    "request -> request": 5
+  },
+  "p50_ms": 2806,
+  "p95_ms": 3907,
+  "input_tokens": 4664,
+  "output_tokens": 422,
+  "load_ms": 2491,
+  "lock": {
+    "packets.json": "38489570dfc06e2c8bb0854077913a5eae3d4c262d109781d4aebbca8f713451",
+    "key.json": "f3815ff772f73c0461db88e10a91c0e5283739d7d76e6898b1194bdd8381ed01",
+    "compact.py": "c12e8e3f3cf3b055d8585ad0479a69d3be3bf09faacdad49b37f25801e8cafce",
+    "model.py": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d",
+    "baseline.py": "94334239e397fd621301491ccb2b691d110c73044d9fb9067178b2e74d34cf59"
+  }
+}

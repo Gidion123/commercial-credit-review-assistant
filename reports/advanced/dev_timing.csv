@@ -1,0 +1,7 @@
+code,page,columns,rows,native_ms,ocr_ms,vision_ms,vision_init_ms,vision_peak_mib
+JATI,2,5,20,7,618,280,116,1123
+JATI,3,5,39,9,1345,246,116,1123
+JARR,4,5,43,8,802,285,118,1178
+JARR,5,5,59,7,1055,292,118,1178
+SPK,7,4,43,5,770,414,145,1153
+TEBO,8,4,46,19,951,335,124,1132

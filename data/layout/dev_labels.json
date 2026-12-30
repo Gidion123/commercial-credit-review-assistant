@@ -1,0 +1,302 @@
+{
+  "D07": {
+    "page": 49,
+    "bank_page": 49,
+    "op": ">=",
+    "value": "1.25"
+  },
+  "D08": {
+    "page": 49,
+    "bank_page": 49,
+    "op": ">=",
+    "value": "1"
+  },
+  "D09": {
+    "page": 51,
+    "bank_page": 51,
+    "op": "<=",
+    "value": "1.5"
+  },
+  "D10": {
+    "page": 52,
+    "bank_page": 52,
+    "op": ">=",
+    "value": "1.25"
+  },
+  "D11": {
+    "page": 52,
+    "bank_page": 52,
+    "op": ">=",
+    "value": "1"
+  },
+  "D12": {
+    "page": 52,
+    "bank_page": 52,
+    "op": "<=",
+    "value": "6"
+  },
+  "D13": {
+    "page": 56,
+    "bank_page": 56,
+    "op": "<=",
+    "value": "2.5"
+  },
+  "D14": {
+    "page": 56,
+    "bank_page": 56,
+    "op": ">=",
+    "value": "1.25"
+  },
+  "D15": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "D24": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "H06": {
+    "page": 158,
+    "bank_page": 158,
+    "op": "<=",
+    "value": "0.5"
+  },
+  "H07": {
+    "page": 158,
+    "bank_page": 158,
+    "op": "<=",
+    "value": "1.5"
+  },
+  "H08": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "H09": {
+    "page": 121,
+    "bank_page": 121,
+    "op": ">=",
+    "value": "1"
+  },
+  "H10": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "H14": {
+    "page": 50,
+    "bank_page": 50,
+    "op": ">=",
+    "value": "1"
+  },
+  "H15": {
+    "page": 51,
+    "bank_page": 50,
+    "op": "<=",
+    "value": "2.1"
+  },
+  "H16": {
+    "page": 51,
+    "bank_page": 50,
+    "op": ">=",
+    "value": "1"
+  },
+  "H17": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "F04": {
+    "page": 61,
+    "bank_page": 60,
+    "op": "<",
+    "value": "2.5"
+  },
+  "F05": {
+    "page": 62,
+    "bank_page": 61,
+    "op": ">=",
+    "value": "1"
+  },
+  "F06": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "F07": {
+    "page": 57,
+    "bank_page": 57,
+    "op": ">=",
+    "value": "1.2"
+  },
+  "F08": {
+    "page": 59,
+    "bank_page": 58,
+    "op": "<=",
+    "value": "2"
+  },
+  "F09": {
+    "page": 59,
+    "bank_page": 58,
+    "op": ">=",
+    "value": "1.2"
+  },
+  "F10": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "F11": {
+    "page": 99,
+    "bank_page": 99,
+    "op": ">=",
+    "value": "1"
+  },
+  "F12": {
+    "page": 99,
+    "bank_page": 99,
+    "op": "<=",
+    "value": "3"
+  },
+  "F13": {
+    "page": 100,
+    "bank_page": 99,
+    "op": ">=",
+    "value": "1.5"
+  },
+  "F14": {
+    "page": 100,
+    "bank_page": 99,
+    "op": "<=",
+    "value": "2.7"
+  },
+  "F15": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "F16": {
+    "page": 63,
+    "bank_page": 62,
+    "op": ">=",
+    "value": "1"
+  },
+  "F17": {
+    "page": 63,
+    "bank_page": 62,
+    "op": "<=",
+    "value": "2.5"
+  },
+  "F18": {
+    "page": 63,
+    "bank_page": 62,
+    "op": ">=",
+    "value": "1"
+  },
+  "F19": {
+    "page": 63,
+    "bank_page": 63,
+    "op": ">=",
+    "value": "1.5"
+  },
+  "F20": {
+    "page": 63,
+    "bank_page": 63,
+    "op": "<=",
+    "value": "3"
+  },
+  "F21": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "F22": {
+    "page": 84,
+    "bank_page": 84,
+    "op": ">=",
+    "value": "1.5"
+  },
+  "F23": {
+    "page": 84,
+    "bank_page": 84,
+    "op": ">=",
+    "value": "1"
+  },
+  "F24": {
+    "page": 84,
+    "bank_page": 84,
+    "op": ">=",
+    "value": "1"
+  },
+  "F25": {
+    "page": 84,
+    "bank_page": 84,
+    "op": ">=",
+    "value": "1"
+  },
+  "F26": {
+    "page": 84,
+    "bank_page": 84,
+    "op": "<=",
+    "value": "4"
+  },
+  "F27": {
+    "page": 84,
+    "bank_page": 84,
+    "op": ">=",
+    "value": "1"
+  },
+  "F28": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  },
+  "L01": {
+    "page": 68,
+    "bank_page": 67,
+    "op": ">=",
+    "value": "1.5"
+  },
+  "L02": {
+    "page": 68,
+    "bank_page": 67,
+    "op": "<=",
+    "value": "2.7"
+  },
+  "L03": {
+    "page": 68,
+    "bank_page": 67,
+    "op": ">=",
+    "value": "1.5"
+  },
+  "L04": {
+    "page": 69,
+    "bank_page": 68,
+    "op": ">",
+    "value": "1"
+  },
+  "L05": {
+    "page": 69,
+    "bank_page": 68,
+    "op": "<=",
+    "value": "2.7"
+  },
+  "L06": {
+    "page": null,
+    "bank_page": null,
+    "op": null,
+    "value": null
+  }
+}

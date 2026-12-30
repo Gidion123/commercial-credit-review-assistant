@@ -1,0 +1,86 @@
+{
+  "ZATA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/ZATA/Audit%20Report%20PT%20Bersama%20Zata%20Jaya_SPD_OPINI_2025_R.pdf",
+    "sha256": "ec34ffba2df1bfa408f84770075f70139b19d9e9890f6db958975368c3b1bdc5",
+    "pages": 74,
+    "split": "dev",
+    "folder": "hybrid"
+  },
+  "IDPR": {
+    "url": "https://www.indopora.com/uploads/default/files/99cd35b5ded8f623af8251efcf4b1274.pdf",
+    "sha256": "00a3ea879ef80779f436f00abb92ea51dd4c6a8d65b7394c6d7601684040674f",
+    "pages": 95,
+    "split": "dev",
+    "folder": "hybrid"
+  },
+  "MTLA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/MTLA/Report%20PT%20MTLA%20Tbk%20Q3%202026.pdf",
+    "sha256": "455fac686ff6cf2ee2c36b113d8be9a4c8757ef208de5e0271c8744abef7ac73",
+    "pages": 87,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "ARKO": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/Audit/ARKO/Final%20Report%20PT%20Arkora%20Hydro%20Tbk%20-%2031%20Des%202025.pdf",
+    "sha256": "ba1ec255d4acdff612d030595a65b20d5baace57cb6de65f38735f7a350fd667",
+    "pages": 84,
+    "split": "dev",
+    "folder": "scope"
+  },
+  "KIJA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/KIJA/FinancialStatement-2026-III-KIJA.pdf",
+    "sha256": "8e5a4833b9d30f300a4294eeb82aae5695f306ee165399a1a47f4678dc9fde1e",
+    "pages": 102,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "BRPT": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/BRPT/BRPT%20Financial%20Statement%2030%20Sept.%202026.pdf",
+    "sha256": "c1383df3bacf130f1e18363cbc7a5044bc192ec7ffdbcfe87295ad073e7c4826",
+    "pages": 251,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "BHIT": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW2/BHIT/FS%20PT%20MNC%20Asia%20Holding%20Tbk%2030%20Jun%2025.pdf",
+    "sha256": "7b5be565c43780ee6594eed553cd92d9f5be658c9a6ff29d701851c978a4fda7",
+    "pages": 139,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "WGSH": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW2/WGSH/Report%2030%20Juni%202025.pdf",
+    "sha256": "8913d0f74dfb71ca3a8eae669d4029911334e04fa7b0df45123258bc50512936",
+    "pages": 82,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "JSMR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202025/TW1/JSMR/Laporan%20Keuangan%20JSMR%2031%20Maret%202025%20Unaudited.pdf",
+    "sha256": "8d3dec30e8d49db1d7c7613740bb3e2f5bb04ce6784afd8470840b27196c7f4d",
+    "pages": 183,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "BNBR": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/BNBR/BNBR%20Report%20Billingual%20SEPT%2030%202026_FINAL.pdf",
+    "sha256": "61dcaa6cb055e00f2d2fb964bd98b3dfea074a58c40e02e18fe8978bbb89051f",
+    "pages": 164,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "PEHA": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW3/PEHA/FS%20PT%20Phapros%20Tbk%2030%20Sep%202026.pdf",
+    "sha256": "56033e2f62d0c75cff93fbc77366604db0112224ed39c522cc99ce985600e76b",
+    "pages": 158,
+    "split": "blind",
+    "folder": "scope"
+  },
+  "PPRO": {
+    "url": "https://idx.id/Portals/0/StaticData/ListedCompanies/Corporate_Actions/New_Info_JSX/Jenis_Informasi/01_Laporan_Keuangan/02_Soft_Copy_Laporan_Keuangan/Laporan%20Keuangan%20Tahun%202026/TW2/PPRO/LK%20PPRO%2030%20Juni%202026.pdf",
+    "sha256": "1a7421871303e0a22ce902a2f7d3368905e957f63d55cd92dc7aeb121dc4ea7f",
+    "pages": 76,
+    "split": "blind",
+    "folder": "scope"
+  }
+}

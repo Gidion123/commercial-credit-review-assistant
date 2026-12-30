@@ -1,0 +1,10 @@
+{
+  "profile": "container",
+  "qwen": false,
+  "synthetic_cases": 4,
+  "public_cases": 0,
+  "paired_download": true,
+  "mobile_width": 390,
+  "elapsed_s": 11.82,
+  "errors": []
+}

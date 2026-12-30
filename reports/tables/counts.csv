@@ -1,0 +1,9 @@
+field,unavailable,eligible,present
+borrower,0,12,12
+lender,0,12,12
+period,0,12,12
+definition,0,12,12
+threshold,0,12,12
+actual,2,12,10
+reset,5,7,2
+units,1,12,11

@@ -1,0 +1,134 @@
+{
+  "AKRA": null,
+  "CMRY": null,
+  "DSNG": null,
+  "INTP": null,
+  "GOOD": null,
+  "CPIN": null,
+  "PWON": null,
+  "SMSM": null,
+  "WOOD": null,
+  "TLKM": {
+    "total": 74911,
+    "bank": 48078,
+    "evidence": {
+      "note_short": {
+        "page": 121,
+        "label": "utang bank jangka pendek",
+        "value": 6929,
+        "printed": "6.929",
+        "boxes": [
+          [
+            452,
+            476,
+            482,
+            483
+          ]
+        ],
+        "anchors": [
+          [
+            426,
+            394,
+            548,
+            400
+          ],
+          [
+            191,
+            415,
+            218,
+            421
+          ]
+        ]
+      },
+      "note_bonds": {
+        "page": 121,
+        "label": "obligasi",
+        "value": 2696,
+        "printed": "2.696",
+        "boxes": [
+          [
+            452,
+            487,
+            482,
+            493
+          ]
+        ],
+        "anchors": [
+          [
+            426,
+            394,
+            548,
+            400
+          ],
+          [
+            191,
+            415,
+            218,
+            421
+          ]
+        ]
+      },
+      "note_long": {
+        "page": 121,
+        "label": "utang bank jangka panjang",
+        "value": 41149,
+        "printed": "41.149",
+        "boxes": [
+          [
+            445,
+            497,
+            482,
+            503
+          ]
+        ],
+        "anchors": [
+          [
+            426,
+            394,
+            548,
+            400
+          ],
+          [
+            191,
+            415,
+            218,
+            421
+          ]
+        ]
+      },
+      "note_leases": {
+        "page": 121,
+        "label": "liabilitas sewa",
+        "value": 24137,
+        "printed": "24.137",
+        "boxes": [
+          [
+            445,
+            507,
+            482,
+            514
+          ]
+        ],
+        "anchors": [
+          [
+            426,
+            394,
+            548,
+            400
+          ],
+          [
+            191,
+            415,
+            218,
+            421
+          ]
+        ]
+      }
+    }
+  },
+  "CLEO": null,
+  "MAPA": null,
+  "ULTJ": null,
+  "LSIP": null,
+  "GGRM": null
+}

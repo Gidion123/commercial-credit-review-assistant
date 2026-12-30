@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-29T01:24:03.902968+00:00",
+  "files": {
+    "data/finance/transfer_gold.json": "15e8449a6d159cc4b076a764b8273f9405412f43fa6f90200c89d4e85595208f",
+    "data/finance/transfer_freeze.json": "3e9f796bcefa996503594a565e0ce3b4adc5c3306768dd60138846d2ab70adf2"
+  },
+  "reviewer": "One annotation pass with source images. No independent second annotator."
+}

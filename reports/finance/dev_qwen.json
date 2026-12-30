@@ -1,0 +1,53 @@
+{
+  "seconds": 39.91,
+  "records": [
+    {
+      "doc": "INDF",
+      "mode": "A",
+      "raw": "R,P,C,B",
+      "ms": 3609
+    },
+    {
+      "doc": "INDF",
+      "mode": "B",
+      "raw": "C,P,R,B",
+      "ms": 3832
+    },
+    {
+      "doc": "ASII",
+      "mode": "A",
+      "raw": "R,P,C,B",
+      "ms": 2748
+    },
+    {
+      "doc": "ASII",
+      "mode": "B",
+      "raw": "C,P,R,B",
+      "ms": 3223
+    },
+    {
+      "doc": "SCMA",
+      "mode": "A",
+      "raw": "R,P,C,B",
+      "ms": 3437
+    },
+    {
+      "doc": "SCMA",
+      "mode": "B",
+      "raw": "C,R,B,P",
+      "ms": 3939
+    },
+    {
+      "doc": "AMRT",
+      "mode": "A",
+      "raw": "R,P,C,B",
+      "ms": 3140
+    },
+    {
+      "doc": "AMRT",
+      "mode": "B",
+      "raw": "C,R,B,P",
+      "ms": 3707
+    }
+  ]
+}

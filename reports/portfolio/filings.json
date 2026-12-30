@@ -1,0 +1,126 @@
+{
+  "files": [
+    {
+      "code": "SSIA",
+      "select_to_overview_ms": 3143,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "CMNP",
+      "select_to_overview_ms": 3097,
+      "returned": 0,
+      "matched": true
+    },
+    {
+      "code": "WTON",
+      "select_to_overview_ms": 4070,
+      "returned": 2,
+      "matched": true
+    },
+    {
+      "code": "SRAJ",
+      "select_to_overview_ms": 2069,
+      "returned": 4,
+      "matched": true
+    },
+    {
+      "code": "PTPP",
+      "select_to_overview_ms": 3080,
+      "returned": 0,
+      "matched": true
+    },
+    {
+      "code": "TAPG",
+      "select_to_overview_ms": 2072,
+      "returned": 3,
+      "matched": true
+    },
+    {
+      "code": "HEAL",
+      "select_to_overview_ms": 2054,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "SIMP",
+      "select_to_overview_ms": 2072,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "CASS",
+      "select_to_overview_ms": 2086,
+      "returned": 2,
+      "matched": true
+    },
+    {
+      "code": "ELSA",
+      "select_to_overview_ms": 2071,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "AUTO",
+      "select_to_overview_ms": 2559,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "MTDL",
+      "select_to_overview_ms": 2073,
+      "returned": 2,
+      "matched": true
+    },
+    {
+      "code": "DMAS",
+      "select_to_overview_ms": 2075,
+      "returned": 0,
+      "matched": true
+    },
+    {
+      "code": "SRTG",
+      "select_to_overview_ms": 2088,
+      "returned": 0,
+      "matched": true
+    },
+    {
+      "code": "SMRA",
+      "select_to_overview_ms": 3092,
+      "returned": 3,
+      "matched": true
+    },
+    {
+      "code": "CSAP",
+      "select_to_overview_ms": 2093,
+      "returned": 2,
+      "matched": true
+    },
+    {
+      "code": "MAIN",
+      "select_to_overview_ms": 2071,
+      "returned": 5,
+      "matched": true
+    },
+    {
+      "code": "IMAS",
+      "select_to_overview_ms": 4598,
+      "returned": 4,
+      "matched": true
+    },
+    {
+      "code": "BISI",
+      "select_to_overview_ms": 2070,
+      "returned": 1,
+      "matched": true
+    }
+  ],
+  "timing": [
+    {
+      "step": "SSIA maturity rerank",
+      "ms": 3907
+    }
+  ],
+  "mobile_width": 390,
+  "errors": []
+}

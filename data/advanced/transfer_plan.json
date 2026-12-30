@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-28T14:18:15.611901+00:00",
+  "issuers": [
+    "PPRE",
+    "OILS",
+    "OMRE"
+  ],
+  "goal": "First three search results from one archive query, if verified. Score five totals on each primary statement. Evaluate normal PDFs separately from native text suppressed for a simulation of image-only input. No tuning after new test. PDF content and script digests before scoring.",
+  "scripts": {
+    "guarded.py": "3976eb8478bc151e7ee485a6251fce6d5bd3060cea28aa279aade6104c5f07a5",
+    "bands.py": "a4aab807387e0adf477c45e50b2a236e0f181f4f387160b6b2fe63038cf319b8",
+    "structure.py": "f92655ed3a874cdbf441b03a11b97e72c6ca78700f5bfee62f36697f4f60adcf",
+    "ocr.py": "43fcbd71cd4e078f59d2361b6a42cd986b567e0732fe92af65e267d1b93cdc54",
+    "pixels.py": "9e6cae0027af8bd2acbc8a7e1b73314676fe1c1e61c0129c5f041626c386a897",
+    "finalscore": "0bdb049b0618e6caed64a4fd2a681070f511a7338ae356dc1a92a8d47b2975c2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-28T13:32:16.703057+00:00",
+  "protocol": "Hold out 7 issuers before inspecting PDF text. Include only identifiable lender, obligor and numeric contractual limits in supported metric families. Exclude financial performance and single-lender controls when no source qualifies. Document every exclusion. For an eligible issuer include a missing metric or swapped scope. Compare page/operator/value plus lender evidence page separately. Flag conflicts and withhold. Preserve all scorecards after inference. No deployment or credit decisions.",
+  "scripts": {
+    "lines.py": "6a86677076c0760d6218a42d78b679859b4822ab657fb805b8e553cf28ec62c6",
+    "tables.py": "d00049e908b9f60509b7ee2c104df90d5a02c08c6ee9afef65d628dd503d7e83",
+    "reader.py": "5c6dba1ecb2a65272d90376298fc6bf0d9b1464b2f8ad1c262e99cb74c55850d",
+    "experiment": "37020232b4d7ad11b681e1d8ad0d4bad575638d6b2eac2af45c579d72be10fc3",
+    "scoring.py": "88966c61cf62e27d91a4200892f60b8f83dc64d744f78bf55a266f4455aa8490"
+  },
+  "files": {
+    "data/layout/sources.json": "e51292b0cc21f6c8ab73ad73f2e3af9236525699ae3a3228fec424e8c02108a9",
+    "lab/scope_worker.py": "1ebe91652e0a5066d234044753ae6dd606878c90337bbb5dcbe9ea02c36a8889",
+    "src/credit_review/scope/anchors.py": "5dd85fee83bcbb7cd12990589a9044687bb2fbe0e6d8f317858ad1a3ae849e55",
+    "src/credit_review/scope/reader.py": "e217d289bb29f3f1ccb140f3307dc41f1c76b54de614fe3df54409b29d2b01cc"
+  }
+}

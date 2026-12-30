@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-28T14:44:17.649979+00:00",
+  "note": "First comparative balance sheet in each of three held-out public water utilities. All pages are image only. One annotator, manually verified cell windows and printed amounts. No independent second labels. Retain the asterisk on Lamongan 2022. No extra amount column on these pages.",
+  "files": {
+    "data/scan/freeze.json": "0f2e8a0222a446bf11bcd79ccf604e426cada9f488ad53ac50cfc5377ad14558",
+    "data/scan/blind.json": "dccd500a0c9eb916464c03aeffe0df033d34a1914cd6120dc9227d7739eb1aca",
+    "data/scan/blind_gold.json": "d5a741ff77e0e34b91bc9d96490585734af7d664f7c86e399c3af7b4161e3c35"
+  }
+}

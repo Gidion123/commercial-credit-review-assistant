@@ -1,0 +1,183 @@
+:root {
+  --ink: #102e40;
+  --muted: #405869;
+  --accent: #066c62;
+  --tint: #dff3ee;
+  --positive: #075b50;
+  --warning: #764610;
+  --cream: #fff3d7;
+  --risk: #8e321f;
+  --blush: #ffede6;
+  --paper: #fff;
+  --rule: #cedbe0;
+  --mist: #eaf1f3;
+  --focus: #1559b5;
+  --ui: "Source Sans 3", "Source Sans Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+html, body { overflow-x: clip; }
+#MainMenu, footer { display: none; }
+header[data-testid=stHeader] { height: 0; background: transparent; }
+.block-container { max-width: 1216px; padding: 24px 36px 48px; }
+.block-container [data-testid=stCaptionContainer] p { color: var(--muted); line-height: 1.45; }
+h1, h2, h3 { text-wrap: balance; }
+h1 { font-size: 28px !important; padding: 4px 0 !important; }
+h3 { font-size: 22px !important; padding: 4px 0 !important; }
+:where(button, a, input, textarea, summary):focus-visible {
+  outline: 3px solid var(--focus) !important;
+  outline-offset: 2px;
+}
+button:active:not(:disabled) { filter: brightness(.92); }
+button:disabled { cursor: not-allowed; }
+[data-testid=stRadio] label { min-height: 32px; align-items: center; }
+[data-testid=stSidebar] [data-testid=stVerticalBlock] { gap: 0; }
+[data-testid=stSidebar] [data-testid=stSidebarHeader] { height: 40px; }
+[data-testid=stSidebar] [data-testid=stSidebarUserContent] { padding-top: 0; }
+[data-testid=stSidebar] [data-testid=stButton] button {
+  justify-content: flex-start;
+  padding: 4px 12px;
+  min-height: 36px;
+  border-radius: 6px;
+}
+[data-testid=stSidebar] [data-testid=stButton] button p { text-align: left; }
+[data-testid=stSidebar] .eyebrow { padding: 16px 12px 4px; color: var(--muted); }
+[data-testid=stSidebar] [data-testid=stCaptionContainer] { padding: 4px 8px; }
+.brand { font-size: 22px; font-weight: 700; color: var(--ink); margin: 0 12px; }
+.eyebrow { color: var(--accent); font-size: 14px; font-weight: 600; }
+.bar, .wfrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.cover {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 8px;
+  padding: 16px 24px;
+}
+.cover small, .cover .sub { color: var(--mist); font-size: 14px; }
+.cover h2 {
+  color: var(--paper);
+  font-size: 26px;
+  padding: 4px 0 !important;
+  margin: 0 !important;
+  line-height: 1.25;
+}
+.tag { display: inline-block; border-radius: 4px; padding: 4px 12px; font-weight: 600; font-size: 14px; }
+.continue, .verified { color: var(--positive); background: var(--tint); }
+.escalate { color: var(--risk); background: var(--blush); }
+.request { color: var(--warning); background: var(--cream); }
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 16px 0;
+  container-type: inline-size;
+}
+.metrics > div { padding: 0 16px; border-right: 1px solid var(--rule); overflow-wrap: anywhere; }
+.metrics > div:last-child { border: none; }
+.metrics small { color: var(--muted); font-size: 14px; }
+.metrics strong {
+  display: block;
+  font: 600 clamp(18px, 2.45cqi, 26px)/1.4 var(--ui);
+  font-variant-numeric: tabular-nums;
+  padding-top: 4px;
+}
+.advice, .scenario, .verified {
+  font-size: 15px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+.scenario strong { display: block; font-size: 17px; }
+.evidence {
+  display: grid;
+  grid-template-columns: 144px 1fr;
+  border-top: 1px solid var(--rule);
+  padding: 12px 0;
+  font-size: 15px;
+}
+.evidence b { color: var(--accent); }
+[data-testid=stText] { overflow-wrap: anywhere; }
+
+/* Markers are visual only. The native range input keeps focus and arrow keys. */
+[class*="st-key-rates_"] { font-variant-numeric: tabular-nums; }
+[class*="st-key-rates_"] [data-testid=stSlider] { padding-inline: 12px; }
+[data-testid=stSlider] [role=group] > [data-orientation=horizontal]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 0 -8px;
+  --dot: radial-gradient(circle, var(--accent) 5px, var(--paper) 5.5px 7px, transparent 7.5px);
+  background:
+    var(--dot) 0% center, var(--dot) 25% center, var(--dot) 50% center,
+    var(--dot) 75% center, var(--dot) 100% center;
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+}
+[data-testid=stSlider] [data-rac][style*="left:"] {
+  z-index: 1;
+  width: 24px;
+  height: 24px;
+  background: var(--accent);
+  border: 3px solid var(--paper);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+[data-testid=stSlider] [data-rac][style*="left:"]:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+}
+[data-testid=stSliderThumbValue] { font-weight: 600; }
+[class*="st-key-presets_"] button { min-height: 40px; font-variant-numeric: tabular-nums; }
+@media (max-width: 980px) {
+  .block-container { padding: 48px 16px; }
+  .metrics { grid-template-columns: 1fr; gap: 8px; padding: 12px 0; }
+  .metrics > div { display: flex; justify-content: space-between; gap: 8px; align-items: center; border: none; }
+  .metrics strong { font-size: 17px; padding-top: 0; text-align: right; }
+  .evidence { grid-template-columns: 1fr; }
+}
+@media (max-width: 740px) {
+  .cover { padding: 16px; }
+  .cover h2 { font-size: 22px; }
+  [data-testid=stButtonGroup] button { padding: 4px; min-width: 0; min-height: 44px; }
+  [data-testid=stButtonGroup] button p { font-size: 13px; }
+  [data-testid=stButton] button, [data-testid=stRadio] label { min-height: 44px; }
+  [class*="st-key-presets_"] button { padding: 4px 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+/* The labelled scale shares the track's 12px padding and native end stops. */
+.rate-scale {
+  margin: -24px 16px 0;
+  height: 20px;
+  position: relative;
+  pointer-events: none;
+  color: var(--muted);
+  font-size: 13px;
+}
+.rate-scale span { position: absolute; transform: translateX(-50%); }
+[data-testid=stSidebar] [data-testid=stButton] button > div {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+}
+[data-testid=stMain] [data-testid=stCaptionContainer],
+[data-testid=stMain] [data-testid=stCaptionContainer] p,
+[data-testid=stMain] .stCaption, [data-testid=stMain] .stCaption p {
+  color: var(--muted);
+  opacity: 1;
+}
+[data-testid=stSelectbox] .react-aria-ComboBox > div:has(input),
+[data-testid=stNumberInput] [data-baseweb=input],
+[data-testid=stTextInput] [data-baseweb=input],
+[data-testid=stTextArea] [data-baseweb=textarea] {
+  border-color: var(--muted);
+}
+[data-testid=stSelectbox] .react-aria-ComboBox > div:focus-within {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}

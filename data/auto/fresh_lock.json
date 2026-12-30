@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-29T00:49:55.194235+00:00",
+  "files": {
+    "data/auto/fresh_freeze.json": "8ed348ffe6dd224eb753fe5929e820e408c5afa3007c2f64a6ddc87989445781",
+    "data/auto/fresh_gold.json": "ca1059b47e9ff89f33c023e1ef2029f593c44bdc5a4c3856b9c3c84ebd3b6c26"
+  },
+  "note": "One annotator. PDF image and page text checked before running the frozen model. No independent second labels."
+}

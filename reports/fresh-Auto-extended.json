@@ -1,0 +1,86 @@
+{
+  "paths": {
+    "E5": 28,
+    "E5 \u2192 E6": 2
+  },
+  "worker_p50": 2522,
+  "worker_p95": 5411,
+  "worker_cold": 9275,
+  "retry_ms": [
+    4784,
+    5411
+  ],
+  "model": "Auto",
+  "verifier": "extended",
+  "responses_sha256": "2cc8a0a5f216771f28b3d6498f60a63719455bc2b28750eb629ce8733b066f82",
+  "counts": {
+    "attempts": 30,
+    "schema": 30,
+    "ref": 30,
+    "op": 28,
+    "value": 30,
+    "exact": 28,
+    "accepted": 25,
+    "correct": 25,
+    "unsafe_clear": 0,
+    "wrong_verified": 0,
+    "rejected": 5,
+    "critical": 10,
+    "critical_rejected": 2,
+    "rules_correct": 26,
+    "rules_matched": 26,
+    "recovered": 1,
+    "wrong_fallback": 4
+  },
+  "rejection_breakdown": {
+    "unsupported grammar": 4,
+    "wrong triple": 1
+  },
+  "actions": {
+    "continue": {
+      "support": 13,
+      "tp": 10,
+      "precision": 1.0,
+      "recall": 0.7692,
+      "f1": 0.8696
+    },
+    "escalate": {
+      "support": 12,
+      "tp": 10,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091
+    },
+    "request": {
+      "support": 5,
+      "tp": 5,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "macro_f1": 0.9262,
+  "confusion": {
+    "continue -> continue": 10,
+    "escalate -> escalate": 10,
+    "escalate -> rejected": 2,
+    "request -> request": 5,
+    "continue -> rejected": 3
+  },
+  "p50_ms": 2522,
+  "p95_ms": 4784,
+  "input_tokens": 4309,
+  "output_tokens": 444,
+  "load_ms": 2138,
+  "lock": {
+    "live_worker.py": "ebcb080db6f4f353aeba5f2ceba4aef2bdace6ce3db28f5fd7c84a7e20653a99",
+    "assistance.py": "53ab7390842913f88ec02de73df07d577621ca3fbceb110b3be55bbbc5c16a8b",
+    "policy.py": "68550bcf5cd7c15433aaf7bff403c72969ecec52572ef32f6d195f38a952d868",
+    "finance.py": "22f1f7d04d7882f4edd7a99e78ff42c6ad4c208039a2cc319534f44d424ccf9c",
+    "packets.json": "bad7edecbfb84fac722027ad2cba2f742e4c89cef4c177941bb6da90cef1d530",
+    "key.json": "28fc2406e6bc2ae938be357dfc451e0da8dd137d62a5402a0510ddebc97e5bc0",
+    "compact.py": "c12e8e3f3cf3b055d8585ad0479a69d3be3bf09faacdad49b37f25801e8cafce",
+    "model.py": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d",
+    "baseline.py": "94334239e397fd621301491ccb2b691d110c73044d9fb9067178b2e74d34cf59"
+  }
+}

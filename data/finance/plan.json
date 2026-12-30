@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-29T01:17:06.315653+00:00",
+  "dev": [
+    "INDF",
+    "SCMA",
+    "AMRT",
+    "ASII"
+  ],
+  "blind": [
+    "SIDO",
+    "LPPF",
+    "ASRI",
+    "PTBA",
+    "JPFA"
+  ],
+  "transfer": [
+    "CTRA",
+    "ROTI",
+    "ACES"
+  ],
+  "urls": {
+    "INDF": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/INDF_Q4_2025.pdf",
+    "ASII": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ASII_Q4_2025.pdf",
+    "SCMA": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SCMA_Q4_2025.pdf",
+    "AMRT": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AMRT_Q4_2025.pdf",
+    "SIDO": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SIDO_Q4_2025.pdf",
+    "LPPF": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/LPPF_Q4_2025.pdf",
+    "ASRI": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ASRI_Q4_2025.pdf",
+    "PTBA": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/PTBA_Q4_2025.pdf",
+    "JPFA": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/JPFA_Q4_2025.pdf",
+    "CTRA": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CTRA_Q4_2025.pdf",
+    "ROTI": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ROTI_Q4_2025.pdf",
+    "ACES": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ACES_Q4_2025.pdf"
+  },
+  "protocol": "Start with complete FY2025 reports. Select income and cash flow pages automatically. Score both amounts, signs, cited PDF page, column years, scale and currency for revenue, pretax profit, net profit, operating cash flow and closing cash. Test current-year cross-check against cash on balance sheet. Manual reference before inference. Do not treat unavailable ratios as zero. Lock model and scoring before first holdout. Keep final set untouched until after error analysis."
+}

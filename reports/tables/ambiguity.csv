@@ -1,0 +1,13 @@
+id,borrower,lender,term,effective,unsigned,first_wrong
+A,1,1,1,1,0,False
+B,1,2,2,1,0,False
+C,1,1,2,1,1,False
+D,1,1,1,1,0,False
+E,1,1,1,1,0,False
+F,1,1,1,1,0,False
+G,2,1,2,1,0,True
+H,1,1,2,2,0,True
+I,1,1,1,1,0,False
+J,1,1,1,1,0,False
+K,1,1,1,1,0,False
+L,1,1,1,1,0,False

@@ -1,0 +1,233 @@
+[
+  {
+    "doc": "WIKA",
+    "id": "B01",
+    "entity": "WIKA Gedung",
+    "bank": "Syariah Indonesia",
+    "metric": "CR"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B02",
+    "entity": "WIKA Gedung",
+    "bank": "Syariah Indonesia",
+    "metric": "DER"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B03",
+    "entity": "WIKA Gedung",
+    "bank": "Syariah Indonesia",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B04",
+    "entity": "WIKA Beton",
+    "bank": "Mandiri",
+    "metric": "CR"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B05",
+    "entity": "WIKA Beton",
+    "bank": "Mandiri",
+    "metric": "DER"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B06",
+    "entity": "WIKA Beton",
+    "bank": "Mandiri",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "WIKA",
+    "id": "B07",
+    "entity": "WIKA IKON",
+    "bank": "CIMB",
+    "metric": "Quick ratio"
+  },
+  {
+    "doc": "UVCR",
+    "id": "B08",
+    "entity": "Company",
+    "bank": "BCA",
+    "metric": "Quick ratio"
+  },
+  {
+    "doc": "VISI",
+    "id": "B09",
+    "entity": "Entitas",
+    "bank": "BCA",
+    "metric": "CR"
+  },
+  {
+    "doc": "VISI",
+    "id": "B10",
+    "entity": "Entitas Anak",
+    "bank": "BCA",
+    "metric": "CR"
+  },
+  {
+    "doc": "VISI",
+    "id": "B11",
+    "entity": "Entitas Anak",
+    "bank": "BCA",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "VISI",
+    "id": "B12",
+    "entity": "Entitas Anak",
+    "bank": "BCA",
+    "metric": "DER"
+  },
+  {
+    "doc": "VISI",
+    "id": "B13",
+    "entity": "Entitas Anak",
+    "bank": "BCA",
+    "metric": "Quick ratio"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B14",
+    "entity": "Company",
+    "bank": "BCA",
+    "metric": "DER"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B15",
+    "entity": "Company",
+    "bank": "BCA",
+    "metric": "CR"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B16",
+    "entity": "MPG",
+    "bank": "BCA",
+    "metric": "DER"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B17",
+    "entity": "MPG",
+    "bank": "BCA",
+    "metric": "CR"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B18",
+    "entity": "MG",
+    "bank": "BCA",
+    "metric": "DER"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B19",
+    "entity": "MG",
+    "bank": "BCA",
+    "metric": "CR"
+  },
+  {
+    "doc": "ZONE",
+    "id": "B20",
+    "entity": "MPG",
+    "bank": "BCA",
+    "metric": "Quick ratio"
+  },
+  {
+    "doc": "SGER",
+    "id": "B21",
+    "entity": "Company",
+    "bank": "Neo Commerce",
+    "metric": "DER"
+  },
+  {
+    "doc": "SGER",
+    "id": "B22",
+    "entity": "Company",
+    "bank": "Neo Commerce",
+    "metric": "CR"
+  },
+  {
+    "doc": "SGER",
+    "id": "B23",
+    "entity": "Company",
+    "bank": "Neo Commerce",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B24",
+    "entity": "CTI",
+    "bank": "HSBC",
+    "metric": "CR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B25",
+    "entity": "CTI",
+    "bank": "UOB",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B26",
+    "entity": "CTI",
+    "bank": "UOB",
+    "metric": "CR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B27",
+    "entity": "KPSG",
+    "bank": "UOB",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B28",
+    "entity": "KPSG",
+    "bank": "UOB",
+    "metric": "CR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B29",
+    "entity": "KPSG",
+    "bank": "Permata",
+    "metric": "DER"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B30",
+    "entity": "CTI",
+    "bank": "Danamon",
+    "metric": "CR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B31",
+    "entity": "KPSG",
+    "bank": "Danamon",
+    "metric": "DSCR"
+  },
+  {
+    "doc": "ATIC",
+    "id": "B32",
+    "entity": "KPSG",
+    "bank": "UOB",
+    "metric": "Quick ratio"
+  },
+  {
+    "doc": "GIAA",
+    "id": "B33",
+    "entity": "CI",
+    "bank": "Amar Indonesia",
+    "metric": "DSCR"
+  }
+]

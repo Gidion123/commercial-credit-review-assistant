@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "facility.py": "e2bb48a5378c9695fdb0fce4f503e508465146c85dd8a85a1757a6b4cde3c376",
+    "compare.py": "2c471030e4c2f871b1594fe42d57a3d5ec00e58ee5ad1df983d6fd546c2e8409",
+    "paired.py": "e0497e0080a131697acab88b7ff1f1f616ae08887dfd81639d54a588baeb1980",
+    "pixels.py": "9e6cae0027af8bd2acbc8a7e1b73314676fe1c1e61c0129c5f041626c386a897",
+    "structure.py": "f92655ed3a874cdbf441b03a11b97e72c6ca78700f5bfee62f36697f4f60adcf",
+    "ocr.py": "43fcbd71cd4e078f59d2361b6a42cd986b567e0732fe92af65e267d1b93cdc54",
+    "observe": "399b063d10e046e820d353f947c61fabd00246b778e213ee81034e8a0fa7a8e4",
+    "second": "14a204838bbbdf4b70d8189837f3ecb635cf62343bc6d7d0c85626b84aeb9b80",
+    "finalscore": "0bdb049b0618e6caed64a4fd2a681070f511a7338ae356dc1a92a8d47b2975c2",
+    "risk": "4224f8732f4c01baf89965122f2516ad01a83ad9f719c2e0ad5ed9c344ad1126"
+  },
+  "files": {
+    "data/advanced/plan.json": "61179c274f57ba1b624e614cf6426da531b317bd4958a5f5b601dbf96a65b5f2"
+  },
+  "rules": "No edits to algorithms, prompts or evaluation after this lock. Use JARR and JATI for development only. Score both printed columns and pages. Use all six supported slots per statement page. Absence of a field is a control. Report wrong returns separately. For loan notes take up to three distinct lender and borrower groups per blind issuer with identifiable numeric credit clauses. Require a unique answer, add unsupported or ambiguous controls, skip image-only loan notes. No answer keys during inference. Do not promote a reader to automatic use if it returns any wrong proposals.",
+  "at": "2026-12-28T14:11:17.122655+00:00"
+}

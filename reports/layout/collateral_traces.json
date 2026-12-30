@@ -1,0 +1,478 @@
+[
+  {
+    "links": [
+      {
+        "page": 97,
+        "text": "Kredit Modal Kerja (KMK) Working Capital Loan (KMK)",
+        "bounds": [
+          181,
+          774,
+          360,
+          784
+        ]
+      }
+    ],
+    "id": "T01",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": "<=",
+      "value": "3.5",
+      "bounds": [
+        741,
+        563,
+        856,
+        574
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": "<=",
+      "value": "3.5",
+      "bounds": [
+        741,
+        563,
+        856,
+        574
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 2029,
+    "choices": 2
+  },
+  {
+    "links": [
+      {
+        "page": 97,
+        "text": "Kredit Modal Kerja (KMK) Working Capital Loan (KMK)",
+        "bounds": [
+          181,
+          774,
+          360,
+          784
+        ]
+      }
+    ],
+    "id": "T02",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        741,
+        576,
+        848,
+        587
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        741,
+        576,
+        848,
+        587
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1534,
+    "choices": 2
+  },
+  {
+    "links": [],
+    "id": "T03",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        740,
+        608,
+        855,
+        619
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": "<=",
+      "value": "3",
+      "bounds": [
+        740,
+        608,
+        855,
+        619
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 2012,
+    "choices": 2
+  },
+  {
+    "links": [],
+    "id": "T04",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        621,
+        846,
+        631
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        621,
+        846,
+        631
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 2362,
+    "choices": 2
+  },
+  {
+    "links": [],
+    "id": "T05",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        730,
+        846,
+        740
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        730,
+        846,
+        740
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1653,
+    "choices": 1
+  },
+  {
+    "links": [
+      {
+        "page": 97,
+        "text": "Kredit Modal Kerja (KMK) Revolving/ Revolving Working Capital Loan (KMK)",
+        "bounds": [
+          181,
+          806,
+          352,
+          828
+        ]
+      }
+    ],
+    "id": "T06",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        783,
+        846,
+        794
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        740,
+        783,
+        846,
+        794
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1560,
+    "choices": 2
+  },
+  {
+    "links": [
+      {
+        "page": 97,
+        "text": "Kredit Modal Kerja (KMK) Revolving/ Revolving Working Capital Loan (KMK)",
+        "bounds": [
+          181,
+          806,
+          352,
+          828
+        ]
+      }
+    ],
+    "id": "T07",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        740,
+        795,
+        855,
+        806
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        740,
+        795,
+        855,
+        806
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1505,
+    "choices": 2
+  },
+  {
+    "links": [],
+    "id": "T08",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "links": [],
+    "id": "T09",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "links": [],
+    "id": "T10",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "links": [],
+    "id": "T11",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "links": [],
+    "id": "T12",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": {
+      "page": 98,
+      "op": "<=",
+      "value": "3.5",
+      "bounds": [
+        741,
+        486,
+        856,
+        497
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "layout": {
+      "page": 98,
+      "op": "<=",
+      "value": "3.5",
+      "bounds": [
+        741,
+        486,
+        856,
+        497
+      ],
+      "lane": "grid",
+      "table": true,
+      "bank_page": 98,
+      "subject_page": 98
+    },
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1498,
+    "choices": 2
+  },
+  {
+    "links": [],
+    "id": "T13",
+    "doc": "ADHI",
+    "parse_ms": 1228,
+    "old": null,
+    "old_ms": 0,
+    "old_status": "no scope evidence",
+    "old_raw": "",
+    "rules": null,
+    "layout": null,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  }
+]

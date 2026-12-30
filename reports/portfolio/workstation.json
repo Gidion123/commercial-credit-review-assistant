@@ -1,0 +1,10 @@
+{
+  "profile": "workstation",
+  "qwen": true,
+  "synthetic_cases": 4,
+  "public_cases": 1,
+  "paired_download": true,
+  "mobile_width": 390,
+  "elapsed_s": 19.11,
+  "errors": []
+}

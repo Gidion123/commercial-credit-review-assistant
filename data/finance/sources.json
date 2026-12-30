@@ -1,0 +1,98 @@
+{
+  "INDF": {
+    "sector": "Food",
+    "split": "dev",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/INDF_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "505aa5780a337545c547708eca6bd7110b4eefc1c471a80792a0ac980ebd0b6d",
+    "pages": 161
+  },
+  "ASII": {
+    "sector": "Diversified",
+    "split": "dev",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ASII_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "3d5d1c3c93a780b12c2ccc229923e88a30a72f568bd63ba372e13e4d3341879d",
+    "pages": 153
+  },
+  "SCMA": {
+    "sector": "Media",
+    "split": "dev",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SCMA_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "ddeea03c65c491c6a6b7611e6096cebb0e6a7dae2e85882e58cfc158f068bab7",
+    "pages": 174
+  },
+  "AMRT": {
+    "sector": "Retail",
+    "split": "dev",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AMRT_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "550999d45fb8e84437a70fe59f7527d173dee6a69a48a9e522bb6441db074a58",
+    "pages": 150
+  },
+  "SIDO": {
+    "sector": "Wellness",
+    "split": "blind",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SIDO_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "ee36f0702b813ac3beca1bf3069d578fa705f690a5e105fd8c18347eee28b8c2",
+    "pages": 97
+  },
+  "LPPF": {
+    "sector": "Department stores",
+    "split": "blind",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/LPPF_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "eca672bafd944f7818dc0688403c7e2da056d2d06ffb4c38ff7c6169c18fd637",
+    "pages": 98
+  },
+  "ASRI": {
+    "sector": "Real estate",
+    "split": "blind",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ASRI_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "3320cda7a492aaa7b12d3c4d4f16a6497ab480c972ac7a133483a4e6df81cc10",
+    "pages": 106
+  },
+  "PTBA": {
+    "sector": "Mining",
+    "split": "blind",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/PTBA_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "188f3067c3821aa8e83f90a867672e877340b7c9c5fab9d9d4125f088deab18a",
+    "pages": 168
+  },
+  "JPFA": {
+    "sector": "Poultry",
+    "split": "blind",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/JPFA_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "c61cdfaef83531802a92d85fd161f096db067f95f91d35a8fa45282f842a4121",
+    "pages": 176
+  },
+  "CTRA": {
+    "sector": "Property",
+    "split": "transfer",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CTRA_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "eb2f6dc5e5f82a59634368d98464e477ea58f3581b9b0e2b0ac5cd9e36bcf9b1",
+    "pages": 165
+  },
+  "ROTI": {
+    "sector": "Bakery",
+    "split": "transfer",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ROTI_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "70f55167c25b3342e1492e64f71a7934999b817285268f40c60f83f99bc3d0c5",
+    "pages": 103
+  },
+  "ACES": {
+    "sector": "Home improvement",
+    "split": "transfer",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ACES_Q4_2025.pdf",
+    "folder": "finance",
+    "sha256": "48afbc0ac5e5b92d10cc583e7b678e2e2a2bc02000284556115c3bb820f3edc8",
+    "pages": 99
+  }
+}

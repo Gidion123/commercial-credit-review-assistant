@@ -1,0 +1,26 @@
+{
+  "release": "1.8.0",
+  "local_tests": {
+    "initial": 216,
+    "final_scan_suite": 28,
+    "overlap": 25,
+    "unique_passed": 219,
+    "warning": "Starlette TestClient httpx deprecation"
+  },
+  "clean_replay": {
+    "passed": 152,
+    "optional_skipped": 67,
+    "notebooks": 57
+  },
+  "chrome": {
+    "row_cases": 7,
+    "subtotal": [
+      "PWK held",
+      "BOM balanced"
+    ],
+    "previous_workflows": 7,
+    "downloads": true,
+    "viewport_width": 390,
+    "errors": 0
+  }
+}

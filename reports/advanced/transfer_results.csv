@@ -1,0 +1,109 @@
+code,page,metric,method,positive,exact,cells,wrong,held,unsupported,status,value
+PPRE,10,CA,native,True,True,2,False,False,False,balanced,4904800490247 / 4217360162330
+PPRE,10,TA,native,True,True,2,False,False,False,balanced,7588440332245 / 7029648280015
+PPRE,10,CL,native,False,False,0,False,False,False,balanced,
+PPRE,10,TL,native,False,False,0,False,False,False,balanced,
+PPRE,10,EQ,native,False,False,0,False,False,False,balanced,
+PPRE,10,GP,native,False,False,0,False,False,False,balanced,
+PPRE,11,CA,native,False,False,0,False,False,False,balanced,
+PPRE,11,TA,native,False,False,0,False,False,False,balanced,
+PPRE,11,CL,native,True,True,2,False,False,False,balanced,3795391008899 / 3555623197732
+PPRE,11,TL,native,True,True,2,False,False,False,balanced,4438113616291 / 4050364899099
+PPRE,11,EQ,native,True,True,2,False,False,False,balanced,3150326715954 / 2979283380916
+PPRE,11,GP,native,False,False,0,False,False,False,balanced,
+PPRE,10,CA,simulated,True,True,2,False,False,False,incomplete,4904800490247 / 4217360162330
+PPRE,10,TA,simulated,True,True,2,False,False,False,incomplete,7588440332245 / 7029648280015
+PPRE,10,CL,simulated,False,False,0,False,False,False,incomplete,
+PPRE,10,TL,simulated,False,False,0,False,False,False,incomplete,
+PPRE,10,EQ,simulated,False,False,0,False,False,False,incomplete,
+PPRE,10,GP,simulated,False,False,0,False,False,False,incomplete,
+PPRE,11,CA,simulated,False,False,0,False,False,False,incomplete,
+PPRE,11,TA,simulated,False,False,0,False,False,False,incomplete,
+PPRE,11,CL,simulated,True,False,0,False,True,False,incomplete,
+PPRE,11,TL,simulated,True,False,0,False,True,False,incomplete,
+PPRE,11,EQ,simulated,True,False,0,False,True,False,incomplete,
+PPRE,11,GP,simulated,False,False,0,False,False,False,incomplete,
+PPRE,10,CA,routed,True,True,2,False,False,False,balanced,4904800490247 / 4217360162330
+PPRE,10,TA,routed,True,True,2,False,False,False,balanced,7588440332245 / 7029648280015
+PPRE,10,CL,routed,False,False,0,False,False,False,balanced,
+PPRE,10,TL,routed,False,False,0,False,False,False,balanced,
+PPRE,10,EQ,routed,False,False,0,False,False,False,balanced,
+PPRE,10,GP,routed,False,False,0,False,False,False,balanced,
+PPRE,11,CA,routed,False,False,0,False,False,False,balanced,
+PPRE,11,TA,routed,False,False,0,False,False,False,balanced,
+PPRE,11,CL,routed,True,True,2,False,False,False,balanced,3795391008899 / 3555623197732
+PPRE,11,TL,routed,True,True,2,False,False,False,balanced,4438113616291 / 4050364899099
+PPRE,11,EQ,routed,True,True,2,False,False,False,balanced,3150326715954 / 2979283380916
+PPRE,11,GP,routed,False,False,0,False,False,False,balanced,
+OILS,8,CA,native,True,True,2,False,False,False,balanced,118480028424 / 108993271416
+OILS,8,TA,native,True,True,2,False,False,False,balanced,157982373781 / 131669356688
+OILS,8,CL,native,False,False,0,False,False,False,balanced,
+OILS,8,TL,native,False,False,0,False,False,False,balanced,
+OILS,8,EQ,native,False,False,0,False,False,False,balanced,
+OILS,8,GP,native,False,False,0,False,False,False,balanced,
+OILS,9,CA,native,False,False,0,False,False,False,balanced,
+OILS,9,TA,native,False,False,0,False,False,False,balanced,
+OILS,9,CL,native,True,True,2,False,False,False,balanced,67976353450 / 53345744340
+OILS,9,TL,native,True,True,2,False,False,False,balanced,75193658157 / 54607833589
+OILS,9,EQ,native,True,True,2,False,False,False,balanced,82788715624 / 77061523099
+OILS,9,GP,native,False,False,0,False,False,False,balanced,
+OILS,8,CA,simulated,True,False,0,False,True,False,incomplete,
+OILS,8,TA,simulated,True,False,0,False,True,False,incomplete,
+OILS,8,CL,simulated,False,False,0,False,False,False,incomplete,
+OILS,8,TL,simulated,False,False,0,False,False,False,incomplete,
+OILS,8,EQ,simulated,False,False,0,False,False,False,incomplete,
+OILS,8,GP,simulated,False,False,0,False,False,False,incomplete,
+OILS,9,CA,simulated,False,False,0,False,False,False,incomplete,
+OILS,9,TA,simulated,False,False,0,False,False,False,incomplete,
+OILS,9,CL,simulated,True,False,0,False,True,False,incomplete,
+OILS,9,TL,simulated,True,False,0,False,True,False,incomplete,
+OILS,9,EQ,simulated,True,False,0,False,True,False,incomplete,
+OILS,9,GP,simulated,False,False,0,False,False,False,incomplete,
+OILS,8,CA,routed,True,True,2,False,False,False,balanced,118480028424 / 108993271416
+OILS,8,TA,routed,True,True,2,False,False,False,balanced,157982373781 / 131669356688
+OILS,8,CL,routed,False,False,0,False,False,False,balanced,
+OILS,8,TL,routed,False,False,0,False,False,False,balanced,
+OILS,8,EQ,routed,False,False,0,False,False,False,balanced,
+OILS,8,GP,routed,False,False,0,False,False,False,balanced,
+OILS,9,CA,routed,False,False,0,False,False,False,balanced,
+OILS,9,TA,routed,False,False,0,False,False,False,balanced,
+OILS,9,CL,routed,True,True,2,False,False,False,balanced,67976353450 / 53345744340
+OILS,9,TL,routed,True,True,2,False,False,False,balanced,75193658157 / 54607833589
+OILS,9,EQ,routed,True,True,2,False,False,False,balanced,82788715624 / 77061523099
+OILS,9,GP,routed,False,False,0,False,False,False,balanced,
+OMRE,9,CA,native,True,False,0,False,True,False,incomplete,
+OMRE,9,TA,native,True,False,0,False,True,False,incomplete,
+OMRE,9,CL,native,False,False,0,False,False,False,incomplete,
+OMRE,9,TL,native,False,False,0,False,False,False,incomplete,
+OMRE,9,EQ,native,False,False,0,False,False,False,incomplete,
+OMRE,9,GP,native,False,False,0,False,False,False,incomplete,
+OMRE,10,CA,native,False,False,0,False,False,False,incomplete,
+OMRE,10,TA,native,False,False,0,False,False,False,incomplete,
+OMRE,10,CL,native,True,False,0,False,True,False,incomplete,
+OMRE,10,TL,native,True,False,0,False,True,False,incomplete,
+OMRE,10,EQ,native,True,False,0,False,True,False,incomplete,
+OMRE,10,GP,native,False,False,0,False,False,False,incomplete,
+OMRE,9,CA,simulated,True,False,0,False,True,False,incomplete,
+OMRE,9,TA,simulated,True,False,0,False,True,False,incomplete,
+OMRE,9,CL,simulated,False,False,0,False,False,False,incomplete,
+OMRE,9,TL,simulated,False,False,0,False,False,False,incomplete,
+OMRE,9,EQ,simulated,False,False,0,False,False,False,incomplete,
+OMRE,9,GP,simulated,False,False,0,False,False,False,incomplete,
+OMRE,10,CA,simulated,False,False,0,False,False,False,incomplete,
+OMRE,10,TA,simulated,False,False,0,False,False,False,incomplete,
+OMRE,10,CL,simulated,True,False,0,False,True,False,incomplete,
+OMRE,10,TL,simulated,True,False,0,False,True,False,incomplete,
+OMRE,10,EQ,simulated,True,False,0,False,True,False,incomplete,
+OMRE,10,GP,simulated,False,False,0,False,False,False,incomplete,
+OMRE,9,CA,routed,True,False,0,False,True,False,incomplete,
+OMRE,9,TA,routed,True,False,0,False,True,False,incomplete,
+OMRE,9,CL,routed,False,False,0,False,False,False,incomplete,
+OMRE,9,TL,routed,False,False,0,False,False,False,incomplete,
+OMRE,9,EQ,routed,False,False,0,False,False,False,incomplete,
+OMRE,9,GP,routed,False,False,0,False,False,False,incomplete,
+OMRE,10,CA,routed,False,False,0,False,False,False,incomplete,
+OMRE,10,TA,routed,False,False,0,False,False,False,incomplete,
+OMRE,10,CL,routed,True,False,0,False,True,False,incomplete,
+OMRE,10,TL,routed,True,False,0,False,True,False,incomplete,
+OMRE,10,EQ,routed,True,False,0,False,True,False,incomplete,
+OMRE,10,GP,routed,False,False,0,False,False,False,incomplete,

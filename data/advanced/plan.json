@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-28T14:05:11.076182+00:00",
+  "protocol": "Issuer-separated. Hold back MERK, KAEF, MAPI, TSPC and ERAA. Download and inventory sparse pages only, no development on held statement pages. Select first primary statement of financial position pages with current assets, total assets, current liabilities, total liabilities and total equity, two historical columns where present. Provide physical pages and dates as inputs. Include one metric absent from each page as a negative. Measure exact paired values, single cells, wrong returns and holds. Record gates before labelling blind pages. Run once and retain failures. Inspect legacy covenant retrieval separately on held numeric bank clauses where unambiguous. No independent second annotator. No decision inference.",
+  "files": {
+    "data/advanced/sources.json": "e67ebbe3605f7db09b9148de0f5c26ec99d85fbf39b660f15d16a920e5fb92b4",
+    "data/advanced/model.json": "ea7081b1eb82261d3e4de359462e1b093a78f5f99171b4c10a12f7ca1369bfb6",
+    "src/credit_review/layout/__init__.py": "539548ec289ae3b30b73387ee382213d1755541ae42b2f29e2820f6f2829b749",
+    "src/credit_review/layout/catalog.py": "316eea559a5fbc2f19e342d9d4bc7fbf5322136e22385d5ea284ff8468d4ac8a",
+    "src/credit_review/layout/identity.py": "61b2cccb09b766afe19cd8a083d718343c4b82a134e4a6edf40fd90fbacf1f6d",
+    "src/credit_review/layout/lines.py": "3770e4b80660228e4a086b9dc7936a1e95833f8395e5dea402d1b4c954beb86e",
+    "src/credit_review/layout/reader.py": "4d098f108d9eb9da195857882c583ffba6e1b986da5f000c70b45fff31047312",
+    "src/credit_review/layout/structured.py": "304c0ea39774a0ce90cb7ffe3f1b1bc73c9a039f69b6eb0c80b2fb86bf5531c7",
+    "src/credit_review/layout/tables.py": "01ca04d927c573b2c50650cc079a88f800ebfe55cd6b22d10ed456d92ec6b208",
+    "lab/scope_worker.py": "1ebe91652e0a5066d234044753ae6dd606878c90337bbb5dcbe9ea02c36a8889"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "D01": {
+    "page": 38,
+    "op": ">=",
+    "value": "1",
+    "bank_page": 37
+  },
+  "D02": {
+    "page": 38,
+    "op": ">=",
+    "value": "1",
+    "bank_page": 37
+  },
+  "D03": {
+    "page": 38,
+    "op": "<=",
+    "value": "2.5",
+    "bank_page": 37
+  },
+  "D04": {
+    "page": null,
+    "op": null,
+    "value": null,
+    "bank_page": null
+  },
+  "D05": {
+    "page": 41,
+    "op": ">=",
+    "value": "1.1",
+    "bank_page": 41
+  },
+  "D06": {
+    "page": 41,
+    "op": "<=",
+    "value": "3",
+    "bank_page": 41
+  },
+  "D07": {
+    "page": 43,
+    "op": ">=",
+    "value": "1",
+    "bank_page": 43
+  },
+  "D08": {
+    "page": 43,
+    "op": "<=",
+    "value": "2.5",
+    "bank_page": 43
+  },
+  "D09": {
+    "page": null,
+    "op": null,
+    "value": null,
+    "bank_page": null
+  },
+  "D10": {
+    "page": null,
+    "op": null,
+    "value": null,
+    "bank_page": null
+  }
+}

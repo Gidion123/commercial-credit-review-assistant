@@ -1,0 +1,9 @@
+{
+  "repo": "microsoft/table-transformer-structure-recognition-v1.1-all",
+  "revision": "7587a7ef111d9dcbf8ac695f1376ab7014340a0c",
+  "files": {
+    "model.safetensors": "9df416575a3a36ebd0129342d4f597f14d6e5170268f3d52d28584ab4466a501",
+    "config.json": "17a8a6edfb9e394263fa6ba9b82176ebccdfcc5d6cd29121ec91572c7d6be22c",
+    "preprocessor_config.json": "eead409bb80e36ae85b8377642c54550f0504f65688ba3a4967950cafe461df2"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "AKRA": {
+    "split": "dev",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AKRA_Q4_2025.pdf",
+    "sha256": "5aee685bc1813b989b858a077f0bb9a64421dae81d2adfaf401b1e6217c6c6cd",
+    "pages": 153
+  },
+  "CMRY": {
+    "split": "dev",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CMRY_Q4_2025.pdf",
+    "sha256": "5ffa187f5f61004a12ae52a3aff19a0388c5b95ce2aa7c0400da4b35954bdd71",
+    "pages": 108
+  },
+  "DSNG": {
+    "split": "dev",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/DSNG_Q4_2025.pdf",
+    "sha256": "d6b120e6d5515ccad6808dea1feea3cfcbf3d4cb86e321d687058f56f8c39f68",
+    "pages": 109
+  },
+  "INTP": {
+    "split": "dev",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/INTP_Q4_2025.pdf",
+    "sha256": "e1b9a1f32ac62b0e42754d1758ed83d6b75c632cdbd490354d806cd9e10fa779",
+    "pages": 107
+  },
+  "GOOD": {
+    "split": "blind",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/GOOD_Q4_2025.pdf",
+    "sha256": "6293eb9e816c5151b178dbafe16b3cb1f2b5188d5ed5ed3e6b09ff75ee722b6c",
+    "pages": 104
+  },
+  "CPIN": {
+    "split": "blind",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CPIN_Q4_2025.pdf",
+    "sha256": "ecb5d333837947ed76361e6809b913626dea14abe0b7fe3488b9243676a32130",
+    "pages": 127
+  },
+  "PWON": {
+    "split": "blind",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/PWON_Q4_2025.pdf",
+    "sha256": "4683e86f246c6c45cddc766ea33f7a5dde596c69035aa82a2efadefd39ed2c37",
+    "pages": 96
+  },
+  "SMSM": {
+    "split": "blind",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SMSM_Q4_2025.pdf",
+    "sha256": "90ad10edd81ba1c668bc6ac7827cfdfd2af31ee40f82e52d01d9537e01d66762",
+    "pages": 116
+  },
+  "WOOD": {
+    "split": "blind",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/WOOD_Q4_2025.pdf",
+    "sha256": "0bb0f46492a31c7248b088f3912fc5abf246a2ae630a923df071b2bcab0747f6",
+    "pages": 151
+  },
+  "TLKM": {
+    "split": "transfer",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/TLKM_Q4_2025.pdf",
+    "sha256": "c3e92e099989e445d71fe80bd5584ce316a03536460cf3cd507b28d319256fdf",
+    "pages": 126
+  },
+  "CLEO": {
+    "split": "transfer",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CLEO_Q4_2025.pdf",
+    "sha256": "dc8e7aff418c168a3ed992942fa0ca8d434454cdcd4dc5400ebb503c12cce932",
+    "pages": 103
+  },
+  "MAPA": {
+    "split": "transfer",
+    "folder": "debt",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MAPA_Q4_2025.pdf",
+    "sha256": "6b7b04fb6559c5482d20ca51e04fefcf606c205f34067758ebc9e9d0be6f006b",
+    "pages": 107
+  }
+}

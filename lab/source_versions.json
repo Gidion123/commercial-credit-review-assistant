@@ -1,0 +1,118 @@
+{
+  "lab/compact.py": {
+    "documented": "d23232be836a9f98f361acf3d9f3ff52d12c54b1c978e22a323dcc562f6c963e",
+    "measured": "c12e8e3f3cf3b055d8585ad0479a69d3be3bf09faacdad49b37f25801e8cafce"
+  },
+  "lab/credit_worker.py": {
+    "documented": "07545c0c7637c19a8581ce0c1e5cdc5a0af79041bf3d99ee7be2aeeef439f09e",
+    "measured": "a5cb550cdc19a8d865b578b878cc94330de229a37427829c8daafaa17672064c"
+  },
+  "lab/live_worker.py": {
+    "documented": "30bb046007603bcc5edbca3eac57e8d1b2b9f1cab99a9ae8eea5487e335a4cb1",
+    "measured": "ebcb080db6f4f353aeba5f2ceba4aef2bdace6ce3db28f5fd7c84a7e20653a99"
+  },
+  "lab/model.py": {
+    "documented": "4fd3d45c5e9261575ecec6636383f8b9af37efc0c6ab3690f0da6d653eccab0e",
+    "measured": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d"
+  },
+  "lab/scope_worker.py": {
+    "documented": "00b99cb8f8e574cec235ac98b8fb3bf7dcbc6bfbca03986fc60501fee9c14950",
+    "measured": "1ebe91652e0a5066d234044753ae6dd606878c90337bbb5dcbe9ea02c36a8889"
+  },
+  "lab/statement_worker.py": {
+    "documented": "0d5126a33300a0b608e201650942fdd3c652bfa932e96666d56029656fdbb1a0",
+    "measured": "26cdc679699a59ae6f06fe5fd8cad6cb9217cfbb0e65ce77d1f66501c94af314"
+  },
+  "src/credit_review/advanced/ocr.py": {
+    "documented": "a55bda916234ea273dde861e69d18c4d38fdee88601314668a1b974507f967c3",
+    "measured": "6f688ccdffd46ea80f3deb6a9af9095b37d797cf7e38298f5151d8342a13a7fd"
+  },
+  "src/credit_review/assistance.py": {
+    "documented": "4a59be5eeff454c7cb767bf0220f946a609af477eb755f85c9718b3cf5d8b275",
+    "measured": "53ab7390842913f88ec02de73df07d577621ca3fbceb110b3be55bbbc5c16a8b"
+  },
+  "src/credit_review/auto/decode.py": {
+    "documented": "9e7ea592bd1d6f3d5cb2a6496511803c6787d3d2db986918a397e24f71fd03b0",
+    "measured": "8509d67ff11c9c3856b6cc19797d2be6489ea2530387a011e71d517662fa3440"
+  },
+  "src/credit_review/auto/pages.py": {
+    "documented": "b84e6c814b034b6d9752a9c39fc163695ddddce1ce00e5df692dcaa11343139f",
+    "measured": "bfe43091f33754f99902ccc175323e70b9fe342d98ec78e0ad22d811483e540c"
+  },
+  "src/credit_review/auto/search.py": {
+    "documented": "a2bae57bc4517de926a33a9fd19a94c1a80e6483e15620ef2fe4d39cfb2fc628",
+    "measured": "d6b58c387e23b4b8e6ce7e002e51d07187e8fed92a5df91d926ca91636d4c0ea"
+  },
+  "src/credit_review/baseline.py": {
+    "documented": "34ca9bb7ad399f3be6d895dfcc3ca7d13d2597b19dbd539b378a67231478cec3",
+    "measured": "94334239e397fd621301491ccb2b691d110c73044d9fb9067178b2e74d34cf59"
+  },
+  "src/credit_review/credit_analysis/locate.py": {
+    "documented": "6161f17c85b2850b25eb9f7ae18503ad558ef67613b844d4e289a3fe81b41a29",
+    "measured": "cad9dfd151d1da107cc76484fe8ccce00f6ff2dc2c969bad7aa1bec70f78fb3b"
+  },
+  "src/credit_review/credit_analysis/reader.py": {
+    "documented": "e04fa3c934b0dc3e26b3ed0633d15bef6f2688cf562d53e6f24bd30380071051",
+    "measured": "da1e46288dd6e4902177888b9e6c0127299e1285cc69d0cab513f4727ae4db8d"
+  },
+  "src/credit_review/finance.py": {
+    "documented": "02706fd99a94f3a4e4dfe27630860754a2308021dcaf17b178d017fe2c1098d1",
+    "measured": "22f1f7d04d7882f4edd7a99e78ff42c6ad4c208039a2cc319534f44d424ccf9c"
+  },
+  "src/credit_review/hybrid/encoder.py": {
+    "documented": "5a5e63bc83220ee340da52e93de6bc90e83b7124a362838a483ebe4e05917ea1",
+    "measured": "49205bf2514b300a61015501b49c37aacde4f10f44752107b73047e80214bf92"
+  },
+  "src/credit_review/hybrid/ocr.py": {
+    "documented": "597c632b1e9031defa0e30ab47f0482816dbe28aadc2aa044fe76abbf031b63d",
+    "measured": "fb2089a9b72c500ebb6d554839a9dcf5d08c083d68808813ebc65fd51b387abd"
+  },
+  "src/credit_review/layout/catalog.py": {
+    "documented": "cfcfd7c1499c61b84286e479d4092c6dde28cf8ce18a926ed22b7d68ae9afabd",
+    "measured": "316eea559a5fbc2f19e342d9d4bc7fbf5322136e22385d5ea284ff8468d4ac8a"
+  },
+  "src/credit_review/layout/identity.py": {
+    "documented": "5017befa77d24451c8900efdf9c22bde504fdb539f94d2304181ab89c13028c6",
+    "measured": "61b2cccb09b766afe19cd8a083d718343c4b82a134e4a6edf40fd90fbacf1f6d"
+  },
+  "src/credit_review/layout/lines.py": {
+    "documented": "360ccfebbd4689448e17b3759c2094503ec8589bf6bd970d712d5d1a6ee38ca2",
+    "measured": "3770e4b80660228e4a086b9dc7936a1e95833f8395e5dea402d1b4c954beb86e"
+  },
+  "src/credit_review/layout/reader.py": {
+    "documented": "d750be713d570810024634da497267ae63b9c1f5fed057d58496ba35f070b4c0",
+    "measured": "4d098f108d9eb9da195857882c583ffba6e1b986da5f000c70b45fff31047312"
+  },
+  "src/credit_review/layout/structured.py": {
+    "documented": "a1ae9abe81c921a45ece6e16b9c4d11f405b5d8ad1d43e36c085bd60d6995aea",
+    "measured": "304c0ea39774a0ce90cb7ffe3f1b1bc73c9a039f69b6eb0c80b2fb86bf5531c7"
+  },
+  "src/credit_review/layout/tables.py": {
+    "documented": "de0d8092c672b0f3c9c4623d8780eab219b23c823e505e43a5551a9fa7da9d34",
+    "measured": "01ca04d927c573b2c50650cc079a88f800ebfe55cd6b22d10ed456d92ec6b208"
+  },
+  "src/credit_review/policy.py": {
+    "documented": "594565d0b8c24e8e57bf1e6cf6278ee8a77c446d736f66d75fd78aabb686a338",
+    "measured": "68550bcf5cd7c15433aaf7bff403c72969ecec52572ef32f6d195f38a952d868"
+  },
+  "src/credit_review/scan/amounts.py": {
+    "documented": "ff926221c41bad7d65ab816eafc42e0673bb42b005a9b990ae375c67c8275015",
+    "measured": "aac6f39380d59340b3f4c3c95f66d5118b91e4018ea660a44f5a904dd0bd68e5"
+  },
+  "src/credit_review/scan/ocr.py": {
+    "documented": "3e3415de6c969309d9464e5ad03802a99f3e45b20b71ec9e51bc3325d03ed852",
+    "measured": "6d53b9d959f0c63bc42f39aa18d47e80e78180d984fde6c3d87fa90042688507"
+  },
+  "src/credit_review/scope/anchors.py": {
+    "documented": "7177180fdfe3c961b785dfb1204f785eb80aacbde470b14bc67745533aa01ba0",
+    "measured": "5dd85fee83bcbb7cd12990589a9044687bb2fbe0e6d8f317858ad1a3ae849e55"
+  },
+  "src/credit_review/scope/reader.py": {
+    "documented": "7559f6c13284cc3fe5959060d71afd70708a165b048c8f94478dd3e150200b6a",
+    "measured": "e217d289bb29f3f1ccb140f3307dc41f1c76b54de614fe3df54409b29d2b01cc"
+  },
+  "src/credit_review/workflow/sections.py": {
+    "documented": "daaaafa48b0c84adc48f4b9e11338d3e606e57db200c564509a4ef8b67152bb1",
+    "measured": "90aa02aec96d00ea185512b9f5ae7f95d0a71009b691e73f866aaf4727edfb8f"
+  }
+}

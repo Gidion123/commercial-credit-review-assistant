@@ -1,0 +1,23 @@
+{
+  "PPRE": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/Q4%20-%202022/PPRE_Q4_2022.pdf",
+    "sha256": "697e827a8ee3fae0b57f00c54afbe849d8395636a9b492c173be4fc528e03287",
+    "pages": 120,
+    "split": "transfer",
+    "folder": "advanced"
+  },
+  "OILS": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/Q4%20-%202022/OILS_Q4_2022.pdf",
+    "sha256": "798c7fc87d2497f36352876862b04709f6fc91d440bee180807a866c2b4f839b",
+    "pages": 53,
+    "split": "transfer",
+    "folder": "advanced"
+  },
+  "OMRE": {
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/Q4%20-%202022/OMRE_Q4_2022.pdf",
+    "sha256": "c96649ea4150cc624cd44844d47db94979ed93e64adb5ad6fe619d460e2d1a92",
+    "pages": 99,
+    "split": "transfer",
+    "folder": "advanced"
+  }
+}

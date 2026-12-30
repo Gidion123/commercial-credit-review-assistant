@@ -1,0 +1,44 @@
+[
+  {
+    "doc": "BAJA",
+    "passages": 638,
+    "dims": 384,
+    "seconds": 7.608,
+    "min_norm": 1.0
+  },
+  {
+    "doc": "IDPR",
+    "passages": 889,
+    "dims": 384,
+    "seconds": 10.309,
+    "min_norm": 1.0
+  },
+  {
+    "doc": "ELPI",
+    "passages": 1037,
+    "dims": 384,
+    "seconds": 11.575,
+    "min_norm": 1.0
+  },
+  {
+    "doc": "SMIL",
+    "passages": 518,
+    "dims": 384,
+    "seconds": 5.869,
+    "min_norm": 1.0
+  },
+  {
+    "doc": "KINO",
+    "passages": 1245,
+    "dims": 384,
+    "seconds": 14.327,
+    "min_norm": 1.0
+  },
+  {
+    "doc": "ZATA",
+    "passages": 599,
+    "dims": 384,
+    "seconds": 6.832,
+    "min_norm": 1.0
+  }
+]

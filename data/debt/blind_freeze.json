@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-29T05:33:50.293671+00:00",
+  "files": {
+    "data/debt/plan.json": "29f0fe4277279fe5586cf282366ab7df7aff1eb35c8b518b359c56a4c435fb91",
+    "data/debt/sources.json": "e74e155b84e627412286e06eda308fc490dcbb77361b7226b76f0ee0d61ab08d",
+    "data/debt/dev_gold.json": "cd16a2232ea7ae7418fb34aebcef4163ce2a17b69debff8ce684a8533f455a7b",
+    "reports/debt/dev_retrieval.json": "b7e8e32cf1152da4bc134e493736df89763a0b94d58b8ecc4785708aa1e7012b",
+    "reports/debt/dev_initial.json": "3a3f06e6a8499d4e536f5a0ed82e5f12cdd29204e8a47de6647964d4e8495e4a",
+    "src/credit_review/hybrid/encoder.py": "49205bf2514b300a61015501b49c37aacde4f10f44752107b73047e80214bf92",
+    "src/credit_review/credit_analysis/locate.py": "cad9dfd151d1da107cc76484fe8ccce00f6ff2dc2c969bad7aa1bec70f78fb3b",
+    "src/credit_review/credit_analysis/reader.py": "da1e46288dd6e4902177888b9e6c0127299e1285cc69d0cab513f4727ae4db8d",
+    "src/credit_review/layout/lines.py": "3770e4b80660228e4a086b9dc7936a1e95833f8395e5dea402d1b4c954beb86e",
+    "src/credit_review/auto/pages.py": "bfe43091f33754f99902ccc175323e70b9fe342d98ec78e0ad22d811483e540c",
+    "src/credit_review/auto/decode.py": "8509d67ff11c9c3856b6cc19797d2be6489ea2530387a011e71d517662fa3440"
+  },
+  "scripts": {
+    "search.py": "3ed58b771f02a831e7a0db70d94d1f7ca0ad8ddd32d87a56b3cc80f2aff2d6b3",
+    "worker": "f340967981da59ae4d4aad1ee2ab6ae947f89b2258c4849c4d49614dff90670e",
+    "retrieve": "7f5e6e692c38c616cacdb65523b68c31da5ce1de7e06c5bb3c70c1ece772978a",
+    "decode.py": "a68441fcf420859fde1a829b242e9f132221438eb155b7243d9fd186814db758",
+    "collect": "deabf4955349d21699c9d852cdf96f8b9794cf1c0277f694f99ef0fee12764a1",
+    "score": "270f07655129940b8847e658208a0ef73eba85a721ee13b086c73b87dcd8a73c",
+    "supp.py": "b4b0206a643b2c493c4fe102c6f1c54d4d6f8f9ac881ca7265ff38d500e2ae05",
+    "capacity.py": "ea395c79650efba41a2b0c6e2ece7a0bffbab1ceb65cbd9e41f92c3ba1d125bd"
+  },
+  "method": "Lexical top 3. Also report MiniLM diagnostics. Exact FY25 signed amount, IDR scale, year and physical page. Primary: bank debt ST/current LT/residual LT, lease current/residual, finance cost, PBT. Secondary: explicit first year bank and lease contractual buckets. Exclude dashes, other debt, group subtotals without instrument type, individual lenders, cash paid and note expense detail. Report unsupported extras separately."
+}

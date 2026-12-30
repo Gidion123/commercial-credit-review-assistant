@@ -1,0 +1,93 @@
+[
+  {
+    "id": "T01",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "DER"
+  },
+  {
+    "id": "T02",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "CR"
+  },
+  {
+    "id": "T03",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "Sarana Multi Infrastruktur",
+    "metric": "DER"
+  },
+  {
+    "id": "T04",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "Sarana Multi Infrastruktur",
+    "metric": "CR"
+  },
+  {
+    "id": "T05",
+    "doc": "ADHI",
+    "entity": "APB",
+    "bank": "Mandiri",
+    "metric": "CR"
+  },
+  {
+    "id": "T06",
+    "doc": "ADHI",
+    "entity": "APG",
+    "bank": "Mandiri",
+    "metric": "CR"
+  },
+  {
+    "id": "T07",
+    "doc": "ADHI",
+    "entity": "APG",
+    "bank": "Mandiri",
+    "metric": "DER"
+  },
+  {
+    "id": "T08",
+    "doc": "ADHI",
+    "entity": "APB",
+    "bank": "Mandiri",
+    "metric": "DER"
+  },
+  {
+    "id": "T09",
+    "doc": "ADHI",
+    "entity": "APG",
+    "bank": "Mega",
+    "metric": "CR"
+  },
+  {
+    "id": "T10",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DER"
+  },
+  {
+    "id": "T11",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "BRI",
+    "metric": "CR"
+  },
+  {
+    "id": "T12",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "BTN",
+    "metric": "DER"
+  },
+  {
+    "id": "T13",
+    "doc": "ADHI",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "DER"
+  }
+]

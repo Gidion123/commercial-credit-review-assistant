@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-29T00:42:04.737282+00:00",
+  "dev": [
+    "ICBP",
+    "BSDE",
+    "ITMG",
+    "UNTR"
+  ],
+  "blind": [
+    "KLBF",
+    "BIRD",
+    "SMGR",
+    "MIKA",
+    "UNVR",
+    "AALI"
+  ],
+  "urls": {
+    "ICBP": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ICBP_Q4_2025.pdf",
+    "BSDE": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/BSDE_Q4_2025.pdf",
+    "ITMG": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/ITMG_Q4_2024.pdf",
+    "UNTR": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/UNTR_Q4_2025.pdf",
+    "KLBF": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q3/KLBF_Q3_2025.pdf",
+    "BIRD": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/BIRD_Q4_2025.pdf",
+    "SMGR": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/SMGR_Q4_2025.pdf",
+    "MIKA": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/MIKA_Q4_2025.pdf",
+    "UNVR": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/UNVR_Q4_2025.pdf",
+    "AALI": "https://indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/AALI_Q4_2025.pdf"
+  },
+  "protocol": "First consolidated statement of financial position in each original full filing. Identify all physical statement pages, currency, printed scale, two column dates, current assets, total assets, current liabilities, total liabilities, total equity. Retain only supported amounts. Hold ambiguous dates, unsupported scales or more than two columns. Evaluate exact pages, amounts and evidence pages, units and periods, complete filing, wrong returns and holds. Compare fixed front pages, lexical and hybrid MiniLM retrieval. Freeze before reading blind pages. No reference inputs at serving time."
+}

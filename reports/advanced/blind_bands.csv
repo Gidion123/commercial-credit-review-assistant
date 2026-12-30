@@ -1,0 +1,85 @@
+code,page,metric,method,positive,exact,cells,wrong,held,unsupported,status,value
+MERK,4,CA,routed,True,True,2,False,False,False,balanced,678404760 / 675010699
+MERK,4,TA,routed,True,True,2,False,False,False,balanced,929901046 / 901060986
+MERK,4,CL,routed,False,False,0,False,False,False,balanced,
+MERK,4,TL,routed,False,False,0,False,False,False,balanced,
+MERK,4,EQ,routed,False,False,0,False,False,False,balanced,
+MERK,4,GP,routed,False,False,0,False,False,False,balanced,
+MERK,5,CA,routed,False,False,0,False,False,False,balanced,
+MERK,5,TA,routed,False,False,0,False,False,False,balanced,
+MERK,5,CL,routed,True,True,2,False,False,False,balanced,266348137 / 269085165
+MERK,5,TL,routed,True,True,2,False,False,False,balanced,317218021 / 307049328
+MERK,5,EQ,routed,True,True,2,False,False,False,balanced,612683025 / 594011658
+MERK,5,GP,routed,False,False,0,False,False,False,balanced,
+KAEF,4,CA,routed,True,True,2,False,False,False,balanced,4787763458 / 3979718524
+KAEF,4,TA,routed,True,True,2,False,False,False,balanced,14632869746 / 14183178390
+KAEF,4,CL,routed,False,False,0,False,False,False,balanced,
+KAEF,4,TL,routed,False,False,0,False,False,False,balanced,
+KAEF,4,EQ,routed,False,False,0,False,False,False,balanced,
+KAEF,4,GP,routed,False,False,0,False,False,False,balanced,
+KAEF,5,CA,routed,False,False,0,False,False,False,balanced,
+KAEF,5,TA,routed,False,False,0,False,False,False,balanced,
+KAEF,5,CL,routed,True,True,2,False,False,False,balanced,4588504060 / 7060554489
+KAEF,5,TL,routed,True,True,2,False,False,False,balanced,11901466396 / 11447529116
+KAEF,5,EQ,routed,False,False,0,False,False,False,balanced,
+KAEF,5,GP,routed,False,False,0,False,False,False,balanced,
+KAEF,6,CA,routed,False,False,0,False,False,False,balanced,
+KAEF,6,TA,routed,False,False,0,False,False,False,balanced,
+KAEF,6,CL,routed,False,False,0,False,False,False,balanced,
+KAEF,6,TL,routed,False,False,0,False,False,False,balanced,
+KAEF,6,EQ,routed,True,True,2,False,False,False,balanced,2731403350 / 2735649274
+KAEF,6,GP,routed,False,False,0,False,False,False,balanced,
+MAPI,11,CA,routed,True,True,2,False,False,False,balanced,18425158 / 15845879
+MAPI,11,TA,routed,True,True,2,False,False,False,balanced,32824207 / 29525113
+MAPI,11,CL,routed,False,False,0,False,False,False,balanced,
+MAPI,11,TL,routed,False,False,0,False,False,False,balanced,
+MAPI,11,EQ,routed,False,False,0,False,False,False,balanced,
+MAPI,11,GP,routed,False,False,0,False,False,False,balanced,
+MAPI,12,CA,routed,False,False,0,False,False,False,balanced,
+MAPI,12,TA,routed,False,False,0,False,False,False,balanced,
+MAPI,12,CL,routed,True,True,2,False,False,False,balanced,11448935 / 10976229
+MAPI,12,TL,routed,True,True,2,False,False,False,balanced,15612724 / 15074202
+MAPI,12,EQ,routed,True,True,2,False,False,False,balanced,17211483 / 14450911
+MAPI,12,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,6,CA,routed,True,True,2,False,False,False,balanced,21112630014 / 19894202849
+ERAA,6,TA,routed,False,False,0,False,False,False,balanced,
+ERAA,6,CL,routed,False,False,0,False,False,False,balanced,
+ERAA,6,TL,routed,False,False,0,False,False,False,balanced,
+ERAA,6,EQ,routed,False,False,0,False,False,False,balanced,
+ERAA,6,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,8,CA,routed,False,False,0,False,False,False,balanced,
+ERAA,8,TA,routed,True,True,2,False,False,False,balanced,31585761929 / 28856532135
+ERAA,8,CL,routed,False,False,0,False,False,False,balanced,
+ERAA,8,TL,routed,False,False,0,False,False,False,balanced,
+ERAA,8,EQ,routed,False,False,0,False,False,False,balanced,
+ERAA,8,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,13,CA,routed,False,False,0,False,False,False,balanced,
+ERAA,13,TA,routed,False,False,0,False,False,False,balanced,
+ERAA,13,CL,routed,True,True,2,False,False,False,balanced,17059032329 / 17156527639
+ERAA,13,TL,routed,False,False,0,False,False,False,balanced,
+ERAA,13,EQ,routed,False,False,0,False,False,False,balanced,
+ERAA,13,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,16,CA,routed,False,False,0,False,False,False,balanced,
+ERAA,16,TA,routed,False,False,0,False,False,False,balanced,
+ERAA,16,CL,routed,False,False,0,False,False,False,balanced,
+ERAA,16,TL,routed,True,True,2,False,False,False,balanced,20633911952 / 18679235130
+ERAA,16,EQ,routed,False,False,0,False,False,False,balanced,
+ERAA,16,GP,routed,False,False,0,False,False,False,balanced,
+ERAA,17,CA,routed,False,False,0,False,False,False,balanced,
+ERAA,17,TA,routed,False,False,0,False,False,False,balanced,
+ERAA,17,CL,routed,False,False,0,False,False,False,balanced,
+ERAA,17,TL,routed,False,False,0,False,False,False,balanced,
+ERAA,17,EQ,routed,True,True,2,False,False,False,balanced,10951849977 / 10177297005
+ERAA,17,GP,routed,False,False,0,False,False,False,balanced,
+TSPC,4,CA,routed,True,False,0,False,True,False,balanced,
+TSPC,4,TA,routed,True,True,2,False,False,False,balanced,11315730833410 / 11328974079150
+TSPC,4,CL,routed,False,False,0,False,False,False,balanced,
+TSPC,4,TL,routed,False,False,0,False,False,False,balanced,
+TSPC,4,EQ,routed,False,False,0,False,False,False,balanced,
+TSPC,4,GP,routed,False,False,0,False,False,False,balanced,
+TSPC,5,CA,routed,False,False,0,False,False,False,balanced,
+TSPC,5,TA,routed,False,False,0,False,False,False,balanced,
+TSPC,5,CL,routed,True,True,2,False,False,False,balanced,2817179527424 / 3094411014465
+TSPC,5,TL,routed,True,True,2,False,False,False,balanced,3250094041108 / 3778216973720
+TSPC,5,EQ,routed,True,True,2,False,False,False,balanced,8065636792302 / 7550757105430
+TSPC,5,GP,routed,False,False,0,False,False,False,balanced,

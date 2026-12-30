@@ -1,0 +1,35 @@
+{
+  "seconds": 22.75,
+  "records": [
+    {
+      "doc": "SIDO",
+      "mode": "B",
+      "raw": "B,C,R",
+      "ms": 3146
+    },
+    {
+      "doc": "LPPF",
+      "mode": "B",
+      "raw": "C,P,R",
+      "ms": 2814
+    },
+    {
+      "doc": "ASRI",
+      "mode": "B",
+      "raw": "C,P,B",
+      "ms": 3137
+    },
+    {
+      "doc": "PTBA",
+      "mode": "B",
+      "raw": "R,C,B",
+      "ms": 2894
+    },
+    {
+      "doc": "JPFA",
+      "mode": "B",
+      "raw": "R,C,B,P",
+      "ms": 3534
+    }
+  ]
+}

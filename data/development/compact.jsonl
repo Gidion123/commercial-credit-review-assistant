@@ -1,0 +1,12 @@
+{"id": "A", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.25\"}", "ms": 2079, "inputs": 93, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "B", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.25\"}", "ms": 1804, "inputs": 90, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "C", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.15\"}", "ms": 2018, "inputs": 94, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "D", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.00\"}", "ms": 1933, "inputs": 90, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "E", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\"<=\",\"decimal\":\"2.50\"}", "ms": 1900, "inputs": 88, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "F", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">\",\"decimal\":\"1.2\"}", "ms": 1834, "inputs": 88, "outputs": 17, "device": "cpu", "load_ms": 4262}
+{"id": "G", "mode": "E4", "response": "{\"reference\":\"S2\",\"operator\":\">=\",\"decimal\":\"1.30\"}", "ms": 1954, "inputs": 87, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "H", "mode": "E4", "response": "{\"reference\":\"S2\",\"operator\":\">=\",\"decimal\":\"1.4\"}", "ms": 1869, "inputs": 86, "outputs": 17, "device": "cpu", "load_ms": 4262}
+{"id": "I", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"2.0\"}", "ms": 1896, "inputs": 91, "outputs": 17, "device": "cpu", "load_ms": 4262}
+{"id": "J", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.25\"}", "ms": 1928, "inputs": 87, "outputs": 18, "device": "cpu", "load_ms": 4262}
+{"id": "K", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\">=\",\"decimal\":\"1.1\"}", "ms": 1823, "inputs": 87, "outputs": 17, "device": "cpu", "load_ms": 4262}
+{"id": "L", "mode": "E4", "response": "{\"reference\":\"S1\",\"operator\":\"<=\",\"decimal\":\"2.10\"}", "ms": 1932, "inputs": 89, "outputs": 18, "device": "cpu", "load_ms": 4262}

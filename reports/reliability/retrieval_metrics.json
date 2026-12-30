@@ -1,0 +1,14 @@
+{
+  "hybrid": {
+    "queries": 13,
+    "hits1": 10,
+    "hits3": 13,
+    "mrr": 0.8717948718
+  },
+  "lexical": {
+    "queries": 13,
+    "hits1": 11,
+    "hits3": 13,
+    "mrr": 0.8974358974
+  }
+}

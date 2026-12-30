@@ -1,0 +1,13 @@
+code,page,method,ms,labels
+JATI,2,ocr,618,1
+JATI,2,second,896,3
+JATI,3,ocr,1345,1
+JATI,3,second,1464,5
+JARR,4,ocr,802,2
+JARR,4,second,922,3
+JARR,5,ocr,1055,2
+JARR,5,second,1213,5
+SPK,7,ocr,770,1
+SPK,7,second,695,7
+TEBO,8,ocr,951,8
+TEBO,8,second,1063,8

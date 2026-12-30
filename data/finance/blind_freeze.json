@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-29T01:22:05.485599+00:00",
+  "files": {
+    "data/finance/plan.json": "7bc1866fb014587b3c6bb13f81ff848355f5479a2085dfa12098d3982315df1f",
+    "data/finance/sources.json": "0642fa83ae3f819fe7f48f7c4460a8c8b7098abe35edbff62fb9137ef8ce8333",
+    "data/finance/dev_gold.json": "d1d1da2e37e808b571e2a560f1d055c3d702cb53793566fa34ad5ac0fb61861c",
+    "reports/finance/dev_qwen.json": "ee3b9e99e2a49bea73aeb9095ba80c71a3a358c43bcf13576c75e3d5768654f3",
+    "reports/finance/dev_scores.json": "ea5d8af98d2bfbbcfcd7b4460972986727ac69b54d013a0c2ba383bbb1899cda",
+    "lab/model.py": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d",
+    "src/credit_review/auto/decode.py": "8509d67ff11c9c3856b6cc19797d2be6489ea2530387a011e71d517662fa3440",
+    "src/credit_review/auto/pages.py": "bfe43091f33754f99902ccc175323e70b9fe342d98ec78e0ad22d811483e540c",
+    "src/credit_review/layout/lines.py": "3770e4b80660228e4a086b9dc7936a1e95833f8395e5dea402d1b4c954beb86e"
+  },
+  "scripts": {
+    "check": "94fe047aef873a640967d1356f8bd07dae6eb07f95a6df2df95e6d15c6555040",
+    "locate.py": "e15cc63336dcd796daf03d805b8864125b71f5f05d1b776a6217f337b110ddd6",
+    "finance.py": "4eefa1e076fbf8a1b37cbf47452e9f20872e3715ea5579dbfb3d100771121772",
+    "metrics.py": "9f19e0b7bc359272959de05af43153f708af27ef8edfa0311b6b8b2714fdd8c4",
+    "memo.py": "23f184a809e5e40b52f38be5beccaab523f4b3ebf6b57aa5f95184f3915d68e6",
+    "worker.py": "a5cb550cdc19a8d865b578b878cc94330de229a37427829c8daafaa17672064c",
+    "collect": "f9ce09c7f420784f6dd86807115f3afe1a45a1b5b9ba0ddf8fa2b0d7a1faffa6",
+    "generate": "83836924e2ac3b291d56bd5d13eaf1f5da4c411ff48c8fce96f94057cd4eac05",
+    "measure": "0cafa32a6a36192575cfbb2fad81fbbc41daabb3b69eb3e2034800e9a88da2f9",
+    "eval": "2a790f34697091c01ae02094ceb5a1c82048b2ec1cd29c2800ca52d5d696f643"
+  },
+  "prompt": "B",
+  "primary": "Five paired fields. Score the separate balance cash comparator independently. Exact page, both signed amounts, order, periods and scale. Reference labels never enter inference."
+}

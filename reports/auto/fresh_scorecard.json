@@ -1,0 +1,462 @@
+{
+  "summary": [
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "pages": 3,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 0,
+      "lexical_tp": 0,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 3,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 5932
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "pages": 3,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 0,
+      "lexical_tp": 0,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 3,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 5932
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "pages": 3,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 0,
+      "lexical_tp": 0,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 3,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 731
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "pages": 3,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 0,
+      "lexical_tp": 0,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 3,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 731
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "pages": 2,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 1,
+      "lexical_tp": 2,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 2,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 1012
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "pages": 2,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 1,
+      "lexical_tp": 2,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 2,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 1012
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "pages": 2,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 1,
+      "lexical_tp": 2,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 2,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 483
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "pages": 2,
+      "front": 0,
+      "front_tp": 0,
+      "front_fp": 3,
+      "lexical": 1,
+      "lexical_tp": 2,
+      "lexical_fp": 0,
+      "hybrid": 1,
+      "hybrid_tp": 2,
+      "hybrid_fp": 0,
+      "dates": true,
+      "units": true,
+      "correct": 5,
+      "wrong": 0,
+      "held": 0,
+      "complete": true,
+      "ratio_returned": true,
+      "ms": 483
+    }
+  ],
+  "details": [
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "explicit",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "ISAT",
+      "mode": "result",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "explicit",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TOWR",
+      "mode": "result",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "explicit",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "TPIA",
+      "mode": "result",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "explicit",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "field": "CA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "field": "TA",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "field": "CL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "field": "TL",
+      "status": "correct",
+      "exact_pair_and_page": true
+    },
+    {
+      "doc": "MYOR",
+      "mode": "result",
+      "field": "EQ",
+      "status": "correct",
+      "exact_pair_and_page": true
+    }
+  ]
+}

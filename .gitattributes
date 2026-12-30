@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.command text eol=lf
+*.sh text eol=lf
+*.json -text
+*.jsonl -text
+*.csv text eol=lf
+*.snapshot -text
+*.png binary
+*.mp4 binary
+*.pptx binary

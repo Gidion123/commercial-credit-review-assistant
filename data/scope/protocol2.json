@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-28T04:44:15.609921+00:00",
+  "sources": "91377ea649d702a11b74b0f1cdd3636b8a87faffe60c804faa33377e6481325a",
+  "scripts": {
+    "scope.py": "09d9f120df0d88e370efdd5dae96e6edb22db97324443cf674d1c685d5143779",
+    "engine.py": "ddffce58c3ee5c5c44c10a0eae0d3ac78f15bea3d022a3b770055a58aa45cb42",
+    "batch": "1ae62c415949a843f4f708209749791546092e09a2cfa5c87bee1c8ba75cb808",
+    "score.py": "6d3bd57d26f4758e2b95c01d6abdd053c9be5d3ba8c257aef3a6673e08bd2aee"
+  },
+  "protocol": "Issue-level split. Seal revision before inspecting held-out texts. Sample explicit supported numeric CR, DER, DSCR, DSR, ICR or adjusted CR per issuer. Report all exclusions. Include missing-metric controls per eligible issuer and subsidiary requests where possible. Compare the baseline, numeric rules, Qwen choice and checked result. Use the original reference protocol. Repeated sources and answerable-only recall are disclosed."
+}

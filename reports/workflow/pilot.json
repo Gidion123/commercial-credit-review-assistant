@@ -1,0 +1,272 @@
+[
+  {
+    "code": "INDF",
+    "register": "finance",
+    "financial": 11,
+    "debt": 6,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1056
+  },
+  {
+    "code": "ASII",
+    "register": "finance",
+    "financial": 11,
+    "debt": 4,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1333
+  },
+  {
+    "code": "SCMA",
+    "register": "finance",
+    "financial": 11,
+    "debt": 5,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 934
+  },
+  {
+    "code": "AMRT",
+    "register": "finance",
+    "financial": 11,
+    "debt": 5,
+    "checks": "verified checks",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 779
+  },
+  {
+    "code": "SIDO",
+    "register": "finance",
+    "financial": 10,
+    "debt": 3,
+    "checks": "verified checks",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 638
+  },
+  {
+    "code": "LPPF",
+    "register": "finance",
+    "financial": 11,
+    "debt": 3,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 680
+  },
+  {
+    "code": "ASRI",
+    "register": "finance",
+    "financial": 9,
+    "debt": 2,
+    "checks": "manual review",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 1140
+  },
+  {
+    "code": "PTBA",
+    "register": "finance",
+    "financial": 11,
+    "debt": 4,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 774
+  },
+  {
+    "code": "JPFA",
+    "register": "finance",
+    "financial": 10,
+    "debt": 7,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1089
+  },
+  {
+    "code": "CTRA",
+    "register": "finance",
+    "financial": 10,
+    "debt": 4,
+    "checks": "verified checks",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 855
+  },
+  {
+    "code": "ROTI",
+    "register": "finance",
+    "financial": 11,
+    "debt": 6,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 684
+  },
+  {
+    "code": "ACES",
+    "register": "finance",
+    "financial": 10,
+    "debt": 2,
+    "checks": "verified checks",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 921
+  },
+  {
+    "code": "AKRA",
+    "register": "debt",
+    "financial": 10,
+    "debt": 10,
+    "checks": "manual review",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 925
+  },
+  {
+    "code": "CMRY",
+    "register": "debt",
+    "financial": 9,
+    "debt": 5,
+    "checks": "manual review",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 697
+  },
+  {
+    "code": "DSNG",
+    "register": "debt",
+    "financial": 4,
+    "debt": 10,
+    "checks": "manual review",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 1082
+  },
+  {
+    "code": "INTP",
+    "register": "debt",
+    "financial": 11,
+    "debt": 9,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1169
+  },
+  {
+    "code": "GOOD",
+    "register": "debt",
+    "financial": 11,
+    "debt": 10,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1009
+  },
+  {
+    "code": "CPIN",
+    "register": "debt",
+    "financial": 11,
+    "debt": 8,
+    "checks": "verified checks",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 737
+  },
+  {
+    "code": "PWON",
+    "register": "debt",
+    "financial": 0,
+    "debt": 4,
+    "checks": "manual review",
+    "shared": 0,
+    "mismatch": [],
+    "ms": 992
+  },
+  {
+    "code": "SMSM",
+    "register": "debt",
+    "financial": 8,
+    "debt": 10,
+    "checks": "manual review",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 1055
+  },
+  {
+    "code": "WOOD",
+    "register": "debt",
+    "financial": 7,
+    "debt": 6,
+    "checks": "manual review",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 1882
+  },
+  {
+    "code": "TLKM",
+    "register": "debt",
+    "financial": 0,
+    "debt": 8,
+    "checks": "manual review",
+    "shared": 0,
+    "mismatch": [],
+    "ms": 1079
+  },
+  {
+    "code": "CLEO",
+    "register": "debt",
+    "financial": 9,
+    "debt": 10,
+    "checks": "manual review",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 1225
+  },
+  {
+    "code": "MAPA",
+    "register": "debt",
+    "financial": 0,
+    "debt": 6,
+    "checks": "manual review",
+    "shared": 0,
+    "mismatch": [],
+    "ms": 1250
+  },
+  {
+    "code": "ULTJ",
+    "register": "debt",
+    "financial": 0,
+    "debt": 0,
+    "checks": "manual review",
+    "shared": 0,
+    "mismatch": [],
+    "ms": 926
+  },
+  {
+    "code": "LSIP",
+    "register": "debt",
+    "financial": 8,
+    "debt": 3,
+    "checks": "manual review",
+    "shared": 1,
+    "mismatch": [],
+    "ms": 648
+  },
+  {
+    "code": "GGRM",
+    "register": "debt",
+    "financial": 10,
+    "debt": 5,
+    "checks": "manual review",
+    "shared": 2,
+    "mismatch": [],
+    "ms": 546
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "legacy": {
+    "positive": 19,
+    "exact": 8,
+    "wrong_scope": 4,
+    "wrong_value": 0,
+    "miss": 7,
+    "unsupported": 0,
+    "controls": 5,
+    "calls": 19,
+    "p50": 1500,
+    "p95": 2141
+  },
+  "rules": {
+    "positive": 19,
+    "exact": 19,
+    "wrong_scope": 0,
+    "wrong_value": 0,
+    "miss": 0,
+    "unsupported": 0,
+    "controls": 5,
+    "calls": 0,
+    "p50": null,
+    "p95": null
+  },
+  "selector": {
+    "positive": 19,
+    "exact": 18,
+    "wrong_scope": 1,
+    "wrong_value": 0,
+    "miss": 0,
+    "unsupported": 2,
+    "controls": 5,
+    "calls": 22,
+    "p50": 1803,
+    "p95": 2861
+  },
+  "checked": {
+    "positive": 19,
+    "exact": 18,
+    "wrong_scope": 0,
+    "wrong_value": 0,
+    "miss": 1,
+    "unsupported": 0,
+    "controls": 5,
+    "calls": 22,
+    "p50": 1803,
+    "p95": 2861
+  }
+}

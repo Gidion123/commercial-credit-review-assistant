@@ -1,0 +1,261 @@
+[
+  {
+    "id": "R01",
+    "doc": "BAJA",
+    "scope": "OCBC",
+    "metric": "DER",
+    "query": "OCBC maksimal debt to equity ratio sesuai perjanjian kredit"
+  },
+  {
+    "id": "R02",
+    "doc": "BAJA",
+    "scope": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC trade financing debt service coverage ratio minimum"
+  },
+  {
+    "id": "R03",
+    "doc": "BAJA",
+    "scope": "OCBC",
+    "metric": "CR",
+    "query": "current ratio minimal fasilitas trade OCBC"
+  },
+  {
+    "id": "R04",
+    "doc": "BAJA",
+    "scope": "OCBC",
+    "metric": "WAIVER",
+    "query": "persetujuan pengecualian debt service coverage OCBC waiver"
+  },
+  {
+    "id": "R05",
+    "doc": "BAJA",
+    "scope": "OCBC",
+    "metric": "ICR",
+    "query": "interest coverage ratio OCBC combined trade facility"
+  },
+  {
+    "id": "R06",
+    "doc": "IDPR",
+    "scope": "OCBC Company",
+    "metric": "DER",
+    "query": "OCBC perusahaan pembatasan rasio utang terhadap ekuitas"
+  },
+  {
+    "id": "R07",
+    "doc": "IDPR",
+    "scope": "OCBC Company",
+    "metric": "DSR",
+    "query": "debt service ratio minimum covenant OCBC company"
+  },
+  {
+    "id": "R08",
+    "doc": "IDPR",
+    "scope": "OCBC Company",
+    "metric": "Adjusted CR",
+    "query": "rasio lancar yang disesuaikan OCBC perusahaan"
+  },
+  {
+    "id": "R09",
+    "doc": "IDPR",
+    "scope": "OCBC Rekagunatek Persada",
+    "metric": "DER",
+    "query": "Rekagunatek Persada OCBC debt equity ratio maksimal"
+  },
+  {
+    "id": "R10",
+    "doc": "IDPR",
+    "scope": "OCBC Rekagunatek Persada",
+    "metric": "DSR",
+    "query": "Rekagunatek Persada OCBC rasio debt service minimal"
+  },
+  {
+    "id": "R11",
+    "doc": "IDPR",
+    "scope": "OCBC Rekagunatek Persada",
+    "metric": "WAIVER",
+    "query": "waiver permohonan Rekagunatek Persada pembatasan direksi OCBC"
+  },
+  {
+    "id": "R12",
+    "doc": "IDPR",
+    "scope": "OCBC Rekagunatek Persada",
+    "metric": "Stock to sales",
+    "query": "Rekagunatek Persada OCBC stock to sales ratio"
+  },
+  {
+    "id": "R13",
+    "doc": "ELPI",
+    "scope": "Mandiri",
+    "metric": "DER",
+    "query": "Bank Mandiri debt to equity ratio kurang dari"
+  },
+  {
+    "id": "R14",
+    "doc": "ELPI",
+    "scope": "Mandiri",
+    "metric": "CR",
+    "query": "Mandiri Menjaga rasio keuangan current ratio lebih dari"
+  },
+  {
+    "id": "R15",
+    "doc": "ELPI",
+    "scope": "Mandiri",
+    "metric": "DSCR",
+    "query": "Mandiri debt service coverage ratio lebih dari affirmative"
+  },
+  {
+    "id": "R16",
+    "doc": "ELPI",
+    "scope": "OCBC SLSA from 2024",
+    "metric": "DER",
+    "query": "SLSA OCBC debt to equity 2024 onwards"
+  },
+  {
+    "id": "R17",
+    "doc": "ELPI",
+    "scope": "OCBC SLSA from 2024",
+    "metric": "DSCR",
+    "query": "SLSA OCBC maintain minimum debt service coverage ratio onwards"
+  },
+  {
+    "id": "R18",
+    "doc": "ELPI",
+    "scope": "OCBC SLSA",
+    "metric": "Quick ratio",
+    "query": "SLSA quick ratio minimum OCBC loan"
+  },
+  {
+    "id": "R19",
+    "doc": "SMIL",
+    "scope": "OCBC",
+    "metric": "CR",
+    "query": "OCBC utang bank jangka pendek current ratio minimum"
+  },
+  {
+    "id": "R20",
+    "doc": "SMIL",
+    "scope": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC debt service coverage ratio fasilitas obligasi FR0102"
+  },
+  {
+    "id": "R21",
+    "doc": "SMIL",
+    "scope": "OCBC",
+    "metric": "DER",
+    "query": "utang bank jangka pendek OCBC debt equity ratio maksimum"
+  },
+  {
+    "id": "R22",
+    "doc": "SMIL",
+    "scope": "Bond issue",
+    "metric": "CR",
+    "query": "current ratio minimum penerbitan obligasi bonds payable"
+  },
+  {
+    "id": "R23",
+    "doc": "SMIL",
+    "scope": "Bond issue",
+    "metric": "DER",
+    "query": "debt equity ratio maksimum perjanjian penerbitan obligasi"
+  },
+  {
+    "id": "R24",
+    "doc": "SMIL",
+    "scope": "OCBC",
+    "metric": "Quick ratio",
+    "query": "quick ratio OCBC kredit jangka pendek"
+  },
+  {
+    "id": "R25",
+    "doc": "KINO",
+    "scope": "CTBC",
+    "metric": "CR",
+    "query": "CTBC waiver financial covenant current ratio minimum"
+  },
+  {
+    "id": "R26",
+    "doc": "KINO",
+    "scope": "CIMB",
+    "metric": "WAIVER",
+    "query": "CIMB financial covenant waiver current ratio Maret"
+  },
+  {
+    "id": "R27",
+    "doc": "KINO",
+    "scope": "OCBC",
+    "metric": "WAIVER",
+    "query": "OCBC persetujuan waiver financial covenant Februari 2026"
+  },
+  {
+    "id": "R28",
+    "doc": "KINO",
+    "scope": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC waiver financial covenant DSCR minimum"
+  },
+  {
+    "id": "R29",
+    "doc": "ZATA",
+    "scope": "OCBC Company",
+    "metric": "DSCR",
+    "query": "The company OCBC minimum Debt Service Cover Ratio financial covenants"
+  },
+  {
+    "id": "R30",
+    "doc": "ZATA",
+    "scope": "OCBC Company",
+    "metric": "CR",
+    "query": "OCBC minimum current ratio company September 2018"
+  },
+  {
+    "id": "R31",
+    "doc": "ZATA",
+    "scope": "OCBC BZM",
+    "metric": "DER",
+    "query": "BZM OCBC maximum debt to equity ratio quarterly"
+  },
+  {
+    "id": "R32",
+    "doc": "ZATA",
+    "scope": "OCBC BZM",
+    "metric": "DSCR",
+    "query": "BZM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "R33",
+    "doc": "ZATA",
+    "scope": "OCBC BZM",
+    "metric": "CR",
+    "query": "BZM OCBC current ratio minimum quarterly"
+  },
+  {
+    "id": "R34",
+    "doc": "ZATA",
+    "scope": "OCBC BZM",
+    "metric": "Stock to sales",
+    "query": "BZM maximum stock to sales ratio OCBC"
+  },
+  {
+    "id": "R35",
+    "doc": "ZATA",
+    "scope": "OCBC BDM",
+    "metric": "DER",
+    "query": "BDM OCBC debt to equity ratio maximum"
+  },
+  {
+    "id": "R36",
+    "doc": "ZATA",
+    "scope": "OCBC BDM",
+    "metric": "DSCR",
+    "query": "BDM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "R37",
+    "doc": "ZATA",
+    "scope": "OCBC BDM",
+    "metric": "ICR",
+    "query": "BDM OCBC interest coverage ratio minimum"
+  }
+]

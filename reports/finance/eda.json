@@ -1,0 +1,82 @@
+{
+  "INDF": {
+    "pages": 161,
+    "sparse": 0,
+    "mentions": 16,
+    "chosen": {
+      "balance": [
+        13
+      ],
+      "income": [
+        16,
+        17
+      ],
+      "cash": [
+        19,
+        20
+      ]
+    },
+    "ms": 471
+  },
+  "ASII": {
+    "pages": 153,
+    "sparse": 11,
+    "mentions": 22,
+    "chosen": {
+      "balance": [
+        13,
+        14
+      ],
+      "income": [
+        15,
+        16
+      ],
+      "cash": [
+        18,
+        19
+      ]
+    },
+    "ms": 582
+  },
+  "SCMA": {
+    "pages": 174,
+    "sparse": 2,
+    "mentions": 21,
+    "chosen": {
+      "balance": [
+        14,
+        15,
+        16
+      ],
+      "income": [
+        17
+      ],
+      "cash": [
+        19,
+        20
+      ]
+    },
+    "ms": 403
+  },
+  "AMRT": {
+    "pages": 150,
+    "sparse": 2,
+    "mentions": 22,
+    "chosen": {
+      "balance": [
+        14,
+        15,
+        16
+      ],
+      "income": [
+        17,
+        18
+      ],
+      "cash": [
+        20,
+        21
+      ]
+    },
+    "ms": 301
+  }
+}

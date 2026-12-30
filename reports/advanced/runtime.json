@@ -1,0 +1,86 @@
+[
+  {
+    "code": "ERAA",
+    "total_ms": 8021,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1196
+  },
+  {
+    "code": "JARR",
+    "total_ms": 5696,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1192
+  },
+  {
+    "code": "JATI",
+    "total_ms": 6118,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1166
+  },
+  {
+    "code": "KAEF",
+    "total_ms": 7980,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1240
+  },
+  {
+    "code": "MAPI",
+    "total_ms": 6278,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1140
+  },
+  {
+    "code": "MERK",
+    "total_ms": 6587,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1196
+  },
+  {
+    "code": "OILS",
+    "total_ms": 5116,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1147
+  },
+  {
+    "code": "OMRE",
+    "total_ms": 6834,
+    "verified_pairs": 0,
+    "reconciliation": "extra period",
+    "peak_worker_mib": 1148
+  },
+  {
+    "code": "PPRE",
+    "total_ms": 7093,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1140
+  },
+  {
+    "code": "SPK",
+    "total_ms": 3926,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1142
+  },
+  {
+    "code": "TEBO",
+    "total_ms": 4485,
+    "verified_pairs": 5,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1122
+  },
+  {
+    "code": "TSPC",
+    "total_ms": 6280,
+    "verified_pairs": 4,
+    "reconciliation": "balanced",
+    "peak_worker_mib": 1108
+  }
+]

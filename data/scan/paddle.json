@@ -1,0 +1,9 @@
+{
+  "repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec_onnx",
+  "revision": "3fafbc3b5dcf93dd72add9f48368be8a3a2cd33b",
+  "files": {
+    "inference.onnx": "b5f833dfc5d0eb71da397b4efa06ebeee9b431b690a47d6af40d77d8eabc557f",
+    "vocab.json": "724604d0e0786b7a566fea786faf623affb6c2a93d1565338fa6190da00b7dd5",
+    "inference.yml": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067"
+  }
+}

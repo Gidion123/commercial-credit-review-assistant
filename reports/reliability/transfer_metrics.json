@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "positive": 11,
+    "filled": 7,
+    "hit": 7,
+    "miss": 4,
+    "wrong": 0,
+    "unsafe": 0,
+    "precision": 1.0,
+    "recovery": 0.6363636364,
+    "coverage": 0.6363636364,
+    "complete": 2
+  },
+  "candidate": {
+    "positive": 11,
+    "filled": 8,
+    "hit": 8,
+    "miss": 3,
+    "wrong": 0,
+    "unsafe": 0,
+    "precision": 1.0,
+    "recovery": 0.7272727273,
+    "coverage": 0.7272727273,
+    "complete": 3
+  }
+}

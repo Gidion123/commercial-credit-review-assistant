@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "correct": 7,
+    "wrong": 2,
+    "withheld": 3
+  },
+  "E5": {
+    "correct": 9,
+    "wrong": 3,
+    "withheld": 0
+  },
+  "p50_ms": 2204,
+  "p95_ms": 3733
+}

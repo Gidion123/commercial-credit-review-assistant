@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-28T14:37:54.563594+00:00",
+  "protocol": "Split by municipality and document before reviewing test tables. Use public source scans with no native text on selected pages. Compare recognition given the same two cell regions per row and printed periods. No automatic localization claim. Target eight rows per filing from first legible two-period financial statement with operating totals and numeric detail. Include signed amounts, dashes, extra columns or empty cells when available. Prefer one page. Record any deviations before inference. Manually supplied coordinates, unit and headings. Hold metric when the reader cannot parse the full pair. Score numeric exact, sign, missing cells, digit edit distance, agreement and latency. Hold out predictions until labels and script hashes are locked. No automatic credit decisions.",
+  "files": {
+    "data/scan/sources.json": "8dc00259a3f3153622d16166252f8a37f60b7481c255d79ce561c2c4a9eaa00c",
+    "data/scan/paddle.json": "bf708731955dacbe6ee2ce66e61c9783f4b0576b48921cbf7a44b65a1d239ceb",
+    "lab/model.py": "98ee37a302365c663bb2cecc36a43929f30b1b0d9cbfae28f38ac5aadc08102d"
+  }
+}

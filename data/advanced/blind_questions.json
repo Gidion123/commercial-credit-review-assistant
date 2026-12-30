@@ -1,0 +1,138 @@
+[
+  {
+    "doc": "ERAA",
+    "id": "B01",
+    "entity": "Company",
+    "bank": "ICBC",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "ERAA",
+    "id": "B02",
+    "entity": "Company",
+    "bank": "ICBC",
+    "metric": "Quick ratio",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B03",
+    "entity": "Company",
+    "bank": "QNB",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B04",
+    "entity": "Company",
+    "bank": "QNB",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B05",
+    "entity": "Company",
+    "bank": "QNB",
+    "metric": "DSCR",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B06",
+    "entity": "Company",
+    "bank": "Syariah Indonesia",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B07",
+    "entity": "Company",
+    "bank": "Syariah Indonesia",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B08",
+    "entity": "Company",
+    "bank": "Syariah Indonesia",
+    "metric": "DSCR",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B09",
+    "entity": "Lucas Djaja",
+    "bank": "Maybank",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B10",
+    "entity": "Lucas Djaja",
+    "bank": "Maybank",
+    "metric": "Debt/EBITDA",
+    "facility": null
+  },
+  {
+    "doc": "KAEF",
+    "id": "B11",
+    "entity": "Lucas Djaja",
+    "bank": "Maybank",
+    "metric": "DSCR",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B12",
+    "entity": "Company",
+    "bank": "QNB",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B13",
+    "entity": "Company",
+    "bank": "QNB",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B14",
+    "entity": "Company",
+    "bank": "Maybank",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B15",
+    "entity": "Company",
+    "bank": "Maybank",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B16",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "MAPI",
+    "id": "B17",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "DER",
+    "facility": null
+  }
+]

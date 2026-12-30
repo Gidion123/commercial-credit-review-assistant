@@ -1,0 +1,163 @@
+[
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "due_long",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "TLKM",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "current",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "due_long",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CLEO",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "MAPA",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "MAPA",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "MAPA",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "MAPA",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "MAPA",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  }
+]

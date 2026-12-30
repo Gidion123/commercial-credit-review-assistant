@@ -1,0 +1,396 @@
+[
+  {
+    "id": "D07",
+    "doc": "ZATA",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "The company OCBC minimum Debt Service Cover Ratio financial covenants"
+  },
+  {
+    "id": "D08",
+    "doc": "ZATA",
+    "entity": "Company",
+    "bank": "OCBC",
+    "metric": "CR",
+    "query": "OCBC minimum current ratio company September 2018"
+  },
+  {
+    "id": "D09",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "BZM OCBC maximum debt to equity ratio quarterly"
+  },
+  {
+    "id": "D10",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "BZM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "D11",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "CR",
+    "query": "BZM OCBC current ratio minimum quarterly"
+  },
+  {
+    "id": "D12",
+    "doc": "ZATA",
+    "entity": "BZM",
+    "bank": "OCBC",
+    "metric": "Stock to sales",
+    "query": "BZM maximum stock to sales ratio OCBC"
+  },
+  {
+    "id": "D13",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "BDM OCBC debt to equity ratio maximum"
+  },
+  {
+    "id": "D14",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "BDM OCBC minimum debt service cover ratio quarterly"
+  },
+  {
+    "id": "D15",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "ICR",
+    "query": "BDM OCBC interest coverage ratio minimum"
+  },
+  {
+    "id": "D24",
+    "doc": "ZATA",
+    "entity": "BDM",
+    "bank": "OCBC",
+    "metric": "Stock to sales",
+    "query": "BDM OCBC Stock to sales financial ratio covenant"
+  },
+  {
+    "id": "H06",
+    "doc": "BRPT",
+    "entity": "GI",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "OCBC GI debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H07",
+    "doc": "BRPT",
+    "entity": "GTA",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "OCBC GTA debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H08",
+    "doc": "BRPT",
+    "entity": "GTA",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC GTA debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H09",
+    "doc": "BRPT",
+    "entity": "Company",
+    "bank": "Tabungan Negara",
+    "metric": "CR",
+    "query": "Tabungan Negara Company current ratio financial covenant"
+  },
+  {
+    "id": "H10",
+    "doc": "BRPT",
+    "entity": "GI",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC GI debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H14",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "CR",
+    "query": "Negara Indonesia Qorser current ratio financial covenant"
+  },
+  {
+    "id": "H15",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "DER",
+    "query": "Negara Indonesia Qorser debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H16",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "DSCR",
+    "query": "Negara Indonesia Qorser debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H17",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "ICR",
+    "query": "Negara Indonesia Qorser interest coverage ratio financial covenant"
+  },
+  {
+    "id": "F04",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "DER",
+    "query": "Permata Company debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F05",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "BCA",
+    "metric": "CR",
+    "query": "BCA Company current ratio financial covenant"
+  },
+  {
+    "id": "F06",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "Quick ratio",
+    "query": "Permata Company quick ratio financial covenant"
+  },
+  {
+    "id": "F07",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "CIMB",
+    "metric": "DSCR",
+    "query": "CIMB Grup debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F08",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "DER",
+    "query": "UOB Grup debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F09",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "DSCR",
+    "query": "UOB Grup debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F10",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "CR",
+    "query": "UOB Grup current ratio financial covenant"
+  },
+  {
+    "id": "F11",
+    "doc": "LPKR",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "CR",
+    "query": "CIMB Company current ratio financial covenant"
+  },
+  {
+    "id": "F12",
+    "doc": "LPKR",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "DER",
+    "query": "CIMB Company debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F13",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "CR",
+    "query": "CIMB LC current ratio financial covenant"
+  },
+  {
+    "id": "F14",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "DER",
+    "query": "CIMB LC debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F15",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "Quick ratio",
+    "query": "CIMB LC quick ratio financial covenant"
+  },
+  {
+    "id": "F16",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "CR",
+    "query": "BNI RBT current ratio financial covenant"
+  },
+  {
+    "id": "F17",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "DER",
+    "query": "BNI RBT debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F18",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "DSCR",
+    "query": "BNI RBT debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F19",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "CR",
+    "query": "BPD Kalsel RBT current ratio financial covenant"
+  },
+  {
+    "id": "F20",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "DER",
+    "query": "BPD Kalsel RBT debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F21",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "DSCR",
+    "query": "BPD Kalsel RBT debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F22",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "query": "Mandiri Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F23",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "CR",
+    "query": "BNI Company current ratio financial covenant"
+  },
+  {
+    "id": "F24",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "DSCR",
+    "query": "BNI Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F25",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "CR",
+    "query": "Mandiri Subsidiary current ratio financial covenant"
+  },
+  {
+    "id": "F26",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "DER",
+    "query": "Mandiri Subsidiary debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F27",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "query": "Mandiri Subsidiary debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F28",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "Quick ratio",
+    "query": "Mandiri Subsidiary quick ratio financial covenant"
+  },
+  {
+    "id": "L01",
+    "doc": "LPCK",
+    "bank": "CIMB",
+    "entity": "Company",
+    "metric": "CR"
+  },
+  {
+    "id": "L02",
+    "doc": "LPCK",
+    "bank": "CIMB",
+    "entity": "Company",
+    "metric": "DER"
+  },
+  {
+    "id": "L03",
+    "doc": "LPCK",
+    "bank": "CIMB",
+    "entity": "Company",
+    "metric": "ICR"
+  },
+  {
+    "id": "L04",
+    "doc": "LPCK",
+    "bank": "BTN",
+    "entity": "Company",
+    "metric": "DSCR"
+  },
+  {
+    "id": "L05",
+    "doc": "LPCK",
+    "bank": "BTN",
+    "entity": "Company",
+    "metric": "DER"
+  },
+  {
+    "id": "L06",
+    "doc": "LPCK",
+    "bank": "BTN",
+    "entity": "Company",
+    "metric": "Quick ratio"
+  }
+]

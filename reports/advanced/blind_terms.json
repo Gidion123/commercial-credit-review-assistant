@@ -1,0 +1,640 @@
+[
+  {
+    "id": "B01",
+    "code": "ERAA",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 682,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B01",
+    "code": "ERAA",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 682,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B02",
+    "code": "ERAA",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 682,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B02",
+    "code": "ERAA",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 682,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B03",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        160,
+        607,
+        508,
+        629
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1449,
+    "choices": 3
+  },
+  {
+    "id": "B03",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        160,
+        607,
+        508,
+        629
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1388,
+    "choices": 3
+  },
+  {
+    "id": "B04",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": "<=",
+      "value": "1.2",
+      "bounds": [
+        159,
+        644,
+        508,
+        666
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1711,
+    "choices": 3
+  },
+  {
+    "id": "B04",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": "<=",
+      "value": "1.2",
+      "bounds": [
+        159,
+        644,
+        508,
+        666
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1522,
+    "choices": 3
+  },
+  {
+    "id": "B05",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": ">=",
+      "value": "1.0",
+      "bounds": [
+        160,
+        619,
+        508,
+        642
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1442,
+    "choices": 3
+  },
+  {
+    "id": "B05",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 137,
+      "bank_page": 137,
+      "op": ">=",
+      "value": "1.0",
+      "bounds": [
+        160,
+        619,
+        508,
+        642
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1375,
+    "choices": 3
+  },
+  {
+    "id": "B06",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        165,
+        756,
+        508,
+        778
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1371,
+    "choices": 3
+  },
+  {
+    "id": "B06",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        165,
+        756,
+        508,
+        778
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1395,
+    "choices": 3
+  },
+  {
+    "id": "B07",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        165,
+        768,
+        508,
+        791
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1362,
+    "choices": 3
+  },
+  {
+    "id": "B07",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": "<=",
+      "value": "2.5",
+      "bounds": [
+        165,
+        768,
+        508,
+        791
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1369,
+    "choices": 3
+  },
+  {
+    "id": "B08",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        165,
+        781,
+        508,
+        803
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1376,
+    "choices": 3
+  },
+  {
+    "id": "B08",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 138,
+      "bank_page": 138,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        165,
+        781,
+        508,
+        803
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "3",
+    "ms": 1377,
+    "choices": 3
+  },
+  {
+    "id": "B09",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 121,
+      "bank_page": 121,
+      "op": "<=",
+      "value": "1.1",
+      "bounds": [
+        170,
+        557,
+        508,
+        577
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1184,
+    "choices": 2
+  },
+  {
+    "id": "B09",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 121,
+      "bank_page": 121,
+      "op": "<=",
+      "value": "1.1",
+      "bounds": [
+        170,
+        557,
+        508,
+        577
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1191,
+    "choices": 2
+  },
+  {
+    "id": "B10",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": {
+      "page": 121,
+      "bank_page": 121,
+      "op": "<=",
+      "value": "4.5",
+      "bounds": [
+        170,
+        569,
+        508,
+        591
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1228,
+    "choices": 2
+  },
+  {
+    "id": "B10",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": {
+      "page": 121,
+      "bank_page": 121,
+      "op": "<=",
+      "value": "4.5",
+      "bounds": [
+        170,
+        569,
+        508,
+        591
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 2024,
+    "status": "candidate",
+    "raw": "2",
+    "ms": 1233,
+    "choices": 2
+  },
+  {
+    "id": "B11",
+    "code": "KAEF",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 2024,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B11",
+    "code": "KAEF",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 2024,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B12",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": {
+      "page": 80,
+      "bank_page": 80,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        167,
+        633,
+        506,
+        642
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 1000,
+    "choices": 1
+  },
+  {
+    "id": "B12",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": {
+      "page": 80,
+      "bank_page": 80,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        167,
+        633,
+        506,
+        642
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 901,
+    "choices": 1
+  },
+  {
+    "id": "B13",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B13",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B14",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": {
+      "page": 82,
+      "bank_page": 82,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        161,
+        662,
+        505,
+        671
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 930,
+    "choices": 1
+  },
+  {
+    "id": "B14",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": {
+      "page": 82,
+      "bank_page": 82,
+      "op": ">=",
+      "value": "1",
+      "bounds": [
+        161,
+        662,
+        505,
+        671
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 905,
+    "choices": 1
+  },
+  {
+    "id": "B15",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B15",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B16",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": {
+      "page": 83,
+      "bank_page": 82,
+      "op": ">",
+      "value": "1",
+      "bounds": [
+        161,
+        132,
+        505,
+        142
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 943,
+    "choices": 1
+  },
+  {
+    "id": "B16",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": {
+      "page": 83,
+      "bank_page": 82,
+      "op": ">",
+      "value": "1",
+      "bounds": [
+        161,
+        132,
+        505,
+        142
+      ],
+      "agreement": null
+    },
+    "parse_both_ms": 1579,
+    "status": "candidate",
+    "raw": "1",
+    "ms": 884,
+    "choices": 1
+  },
+  {
+    "id": "B17",
+    "code": "MAPI",
+    "method": "legacy",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  },
+  {
+    "id": "B17",
+    "code": "MAPI",
+    "method": "scoped",
+    "selected": null,
+    "parse_both_ms": 1579,
+    "status": "missing",
+    "raw": "",
+    "ms": 0,
+    "choices": 0
+  }
+]

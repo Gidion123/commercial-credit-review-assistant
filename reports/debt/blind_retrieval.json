@@ -1,0 +1,245 @@
+{
+  "GOOD": {
+    "notes": [
+      {
+        "page": 51,
+        "lex": 11,
+        "excerpt": "poran berdasarkan kelompok jatuh temponya dari sisa periode hingga tanggal jatuh tempo kontraktual. jumlah yang diungkapkan dalam tabel ini adalah nilai arus kas kontraktual yang tidak terdiskonto termasuk estimasi pembayaran bunga. the table below analyses "
+      },
+      {
+        "page": 81,
+        "lex": 5,
+        "excerpt": "e liabilities - pembayaran sewa minimum lease liabilities tidak lebih dari satu tahun 38.429.699.016 30.735.943.384 no later than one year lebih dari satu tahun dan later than one year and no later kurang dari lima tahun 44.927.548.595 48.105.83"
+      },
+      {
+        "page": 103,
+        "lex": 5,
+        "excerpt": "4. perjanjian diperpanjang secara otomatis setiap tahun untuk jangka waktu 1 tahun berikutnya dengan syarat dan ketentuan yang sama, kecuali salah satu pihak memberikan pemberitahuan tertulis untuk mengakhiri perjanjian ini 1 bulan sebelum pe"
+      },
+      {
+        "page": 48,
+        "lex": 4,
+        "excerpt": " tukar mata uang asing dan risiko tingkat suku bunga), risiko kredit serta risiko likuiditas. kebijakan keuangan grup dimaksudkan untuk mengurangi dampak keuangan dari fluktuasi tingkat bunga dan nilai tukar mata uang asing serta meminimalisir potensi "
+      },
+      {
+        "page": 85,
+        "lex": 4,
+        "excerpt": "yment benefits (continued) pada tanggal 31 desember 2025 dan 2024, analisa profil jatuh tempo atas pembayaran imbalan yang tidak didiskontokan atas liabilitas imbalan kerja pensiun adalah sebagai berikut: as at 31 december 2025 and 2024, the maturity an"
+      }
+    ],
+    "rates": [],
+    "expenses": [],
+    "scores": [
+      0.54954,
+      0.5346,
+      0.49601,
+      0.54648,
+      0.52806
+    ],
+    "ms": 202
+  },
+  "CPIN": {
+    "notes": [
+      {
+        "page": 117,
+        "lex": 7,
+        "excerpt": "ies (continued) manajemen risiko (lanjutan) risk management (continued) b. risiko likuiditas risiko likuiditas adalah risiko yang terjadi jika posisi arus kas menunjukkan penghasilan jangka pendek tidak cukup menutupi pengeluaran jangka pendek. b. liqu"
+      },
+      {
+        "page": 118,
+        "lex": 6,
+        "excerpt": "ies (continued) manajemen risiko (lanjutan) risk management (continued) b. risiko likuiditas (lanjutan) b. liquidity risk (continued) akan jatuh tempo pada tanggal 31 desember 2024/ expected maturity as of december 31, 2024 lebih dari 1 tahun sampai sa"
+      },
+      {
+        "page": 100,
+        "lex": 4,
+        "excerpt": "se jadwal jatuh tempo dari program imbalan pascakerja sebagai berikut: the maturity profile of post-employment benefit obligation as of is as follows: 2025 2024 dalam 1 tahun 100.258 138.266 within 1 year 1 - 5 tahun 482.583 474.940 1 - 5 years 5 - 10"
+      },
+      {
+        "page": 115,
+        "lex": 2,
+        "excerpt": "management risiko utama dari instrumen keuangan grup adalah risiko kredit, risiko likuiditas, risiko pasar, risiko mata uang asing dan risiko tingkat suku bunga. direksi grup menelaah dan menyetujui kebijakan untuk mengelola masing-masing risiko ini di"
+      }
+    ],
+    "rates": [
+      {
+        "page": 71,
+        "signal": "Fixed",
+        "excerpt": "ada biaya perolehan diamortisasi merupakan obligasi patriot dengan tingkat bunga tetap yang memiliki jangka waktu antara 5 sampai dengan 7 tahun sejak tanggal penerbitan. debt investments at amortised cost represent patriot bonds which have a fix"
+      },
+      {
+        "page": 114,
+        "signal": "Floating",
+        "excerpt": " pihak berelasi, utang pihak berelasi dan utang bank jangka panjang dengan suku bunga mengambang kurang lebih sebesar nilai wajarnya karena dinilai ulang secara berkala. the carrying amounts of farmers receivables, due from related parties, due to related "
+      },
+      {
+        "page": 120,
+        "signal": "Floating",
+        "excerpt": "i variabel lain konstan, laba sebelum beban pajak dipengaruhi oleh tingkat suku bunga mengambang sebagai berikut: the following table demonstrates the sensitivity to the possibility of a change in interest rates on loans. with all other variables held cons"
+      }
+    ],
+    "expenses": [
+      91
+    ],
+    "scores": [
+      0.40891,
+      0.51633,
+      0.52915,
+      0.31348
+    ],
+    "ms": 46
+  },
+  "PWON": {
+    "notes": [
+      {
+        "page": 92,
+        "lex": 9,
+        "excerpt": "ayaran yang disepakati grup. tabel telah disusun berdasarkan arus kas yang tidak didiskontokan dari liabilitas keuangan berdasarkan tanggal terawal di mana grup dapat diminta untuk membayar. tabel mencakup arus kas bunga dan pokok. sepanjang arus bung"
+      },
+      {
+        "page": 93,
+        "lex": 9,
+        "excerpt": "on-derivative financial assets. the tables have been drawn up based on the undiscounted contractual maturities of the financial assets including interest that will be earned on those assets. the inclusion of information on non\u0002derivative financial"
+      },
+      {
+        "page": 89,
+        "lex": 3,
+        "excerpt": "s, serta untuk mengelola risiko mata uang asing, tingkat bunga, kredit dan risiko likuiditas. grup beroperasi dengan pedoman yang telah ditentukan oleh dewan direksi. the group\u2019s overall financial risk management and policies seek to ensure that adequa"
+      },
+      {
+        "page": 11,
+        "lex": 2,
+        "excerpt": "dimuka - bagian unearned income - realizable within yang direalisasi dalam satu tahun 16 1.602.061.560 1.468.082.911 one year uang muka pelanggan - bagian advances from customers - realizable yang direalisasi dalam satu tahun 17 595.272.710 839."
+      }
+    ],
+    "rates": [],
+    "expenses": [],
+    "scores": [
+      0.50921,
+      0.52661,
+      0.45733,
+      0.50714
+    ],
+    "ms": 45
+  },
+  "SMSM": {
+    "notes": [
+      {
+        "page": 111,
+        "lex": 11,
+        "excerpt": "ribes the maturity schedules of the group\u2019s financial liabilities based on undiscounted contractual payments. 2025 <1 tahun/ 1 - 2 tahun/ >2 tahun/ jumlah/ <1 year 1 - 2 years >2 years total utang bank jangka pendek 27,341 - - 27,341 short-term ba"
+      },
+      {
+        "page": 112,
+        "lex": 11,
+        "excerpt": "ribes the maturity schedules of the group\u2019s financial liabilities based on undiscounted contractual payments. (continued) 2024 <1 tahun/ 1 - 2 tahun/ >2 tahun/ jumlah/ <1 year 1 - 2 years >2 years total utang bank jangka pendek 35,227 - - 35,227 s"
+      },
+      {
+        "page": 11,
+        "lex": 6,
+        "excerpt": "etiga 8,685 7,348 third parties - - pihak berelasi 25 32 related parties - liabilitas keuangan derivatif 2,255 6,745 derivative financial liabilities utang pajak 97,551 13b 119,527 taxes payable akrual 54,250 14 51,245 accruals uang muka penjualan 22,666"
+      },
+      {
+        "page": 80,
+        "lex": 6,
+        "excerpt": "ram imbalan pascakerja pada 31 desember 2025 dan 2024 sebagai berikut: the maturity profile of post-employment benefit obligations as of 31 december 2025 and 2024 is as follows: 2025 2024 dalam 1 tahun 8,253 12,013 within 1 year 2 - 4 tahun 41,604 45,"
+      },
+      {
+        "page": 67,
+        "lex": 5,
+        "excerpt": "s of 31 december 2025 and 2024 were as follows: 2025 2024 tidak lebih dari 1 tahun 42,719 36,415 less than 1 year lebih dari 1 tahun sampai more than 1 year dengan 5 tahun 37,583 71,105 up to 5 years 80,302 107,520 beban keuangan di masa depa"
+      },
+      {
+        "page": 108,
+        "lex": 5,
+        "excerpt": " that are exposed to interest rate risk: 2025 kurang dari lebih dari nilai satu tahun/ satu tahun/ tercatat/ less than more than carrying one year one year value suku bunga floating mengambang interest rate aset : assets : - kas dan setara kas 1"
+      }
+    ],
+    "rates": [
+      {
+        "page": 107,
+        "signal": "Floating",
+        "excerpt": "n tingkat suku bunga di pasar. pinjaman yang diperoleh grup dengan tingkat bunga mengambang menimbulkan risiko suku bunga atas arus kas. interest rate risk is defined as a risk in which the fair value of future cash flows might fluctuate due to the ch"
+      },
+      {
+        "page": 107,
+        "signal": "Fixed",
+        "excerpt": " tetap sesuai kebutuhan untuk mengelola risiko suku bunga. pinjaman dengan bunga tetap diperoleh perusahaan melalui penerbitan utang obligasi yang tercatat di bei. berdasarkan analisis tersebut, grup menghitung dampak terhadap laba rugi dari perg"
+      },
+      {
+        "page": 109,
+        "signal": "Floating",
+        "excerpt": "i variabel lain konstan, laba sebelum beban pajak dipengaruhi oleh tingkat suku bunga mengambang sebagai berikut: the following table demonstrates the sensitivity to the possibility of a change in interest rates on loans. with all other variables held cons"
+      }
+    ],
+    "expenses": [],
+    "scores": [
+      0.7569,
+      0.75598,
+      0.51115,
+      0.54823,
+      0.57112,
+      0.57148
+    ],
+    "ms": 62
+  },
+  "WOOD": {
+    "notes": [
+      {
+        "page": 144,
+        "lex": 11,
+        "excerpt": "tanggal 31 desember 2025 dan 2024: the following tables detail the group\u2019s contractual maturity for its financial liabilities as at december 31, 2025 and 2024: 2025 kurang dari satu tahun/ less than one year lebih dari satu tahun sampai lima tahun/ more "
+      },
+      {
+        "page": 143,
+        "lex": 7,
+        "excerpt": "gan terus menerus memonitor perkiraan dan arus kas aktual dan menyesuaikan profil jatuh tempo aset dan liabilitas keuangan. the group manages liquidity risk by maintaining adequate reserves, banking facilities and reserve borrowing facilities by continu"
+      },
+      {
+        "page": 141,
+        "lex": 6,
+        "excerpt": "angan 804,446,494,856 4,904,400,000 809,350,894,856 total financial assets liabilitas keuangan pada biaya perolehan diamortisasi/ financial liabilities at amortized cost 2025 2024 liabilitas keuangan financial liabilities liabilitas keuangan jangka pende"
+      },
+      {
+        "page": 10,
+        "lex": 5,
+        "excerpt": "833 contract liabilities utang jangka panjang yang jatuh tempo dalam waktu satu tahun: current maturities of long-term liabilities: utang bank dan lembaga keuangan bukan bank 103,536,587,938 14 73,458,821,379 bank and non-bank financial institut"
+      },
+      {
+        "page": 105,
+        "lex": 5,
+        "excerpt": "umlah 421,629,861,889 334,451,392,927 total bagian jatuh tempo dalam waktu satu tahun (103,536,587,938) (73,458,821,379) current maturities bagian jangka panjang 318,093,273,951 260,992,571,548 long-term portion"
+      },
+      {
+        "page": 112,
+        "lex": 5,
+        "excerpt": " minimum gross lease liabilities \u2013 minimum lease payments tidak lebih dari 1 tahun 134,646,000 7,419,062,039 not later than 1 year lebih dari 1 tahun dan later than 1 year and kurang dari 5 tahun 1,831,307,800 1,965,953,800 not later than 5 y"
+      },
+      {
+        "page": 142,
+        "lex": 3,
+        "excerpt": " pasar (yaitu risiko nilai tukar mata uang dan risiko tingkat suku bunga), risiko likuiditas dan risiko kredit. in its daily business activities, the group is exposed to risks. the main risks faced by the group arising from its financial instruments ar"
+      }
+    ],
+    "rates": [
+      {
+        "page": 143,
+        "signal": "Floating",
+        "excerpt": "man untuk tujuan modal kerja dan investasi. pinjaman pada berbagai tingkat suku bunga variabel menunjukkan grup kepada nilai wajar risiko tingkat suku bunga. manajemen meminimalkan risiko bunga, dengan melakukan penelaahan berbagai suku bunga yang ditawa"
+      }
+    ],
+    "expenses": [
+      109
+    ],
+    "scores": [
+      0.69355,
+      0.43844,
+      0.61368,
+      0.75438,
+      0.40354,
+      0.50964,
+      0.27385
+    ],
+    "ms": 79
+  }
+}

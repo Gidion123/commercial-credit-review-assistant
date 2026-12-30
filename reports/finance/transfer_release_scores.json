@@ -1,0 +1,290 @@
+[
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 441
+  },
+  {
+    "doc": "CTRA",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 441
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "hold",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "hold",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "hold",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 392
+  },
+  {
+    "doc": "ROTI",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 392
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "closing",
+    "status": "hold",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "baseline",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "sales",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "pbt",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "profit",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "cfo",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "closing",
+    "status": "exact",
+    "group": "core",
+    "ms": 483
+  },
+  {
+    "doc": "ACES",
+    "mode": "final",
+    "field": "cash",
+    "status": "exact",
+    "group": "balance_cash",
+    "ms": 483
+  }
+]

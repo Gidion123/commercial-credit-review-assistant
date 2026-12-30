@@ -1,0 +1,58 @@
+[
+  {
+    "key": "PWK-01",
+    "mode": "adaptive",
+    "readers": 2,
+    "status": "manual_check",
+    "ms": 867,
+    "cold": null
+  },
+  {
+    "key": "PWK-02",
+    "mode": "adaptive",
+    "readers": 3,
+    "status": "manual_check",
+    "ms": 11000,
+    "cold": true
+  },
+  {
+    "key": "PWK-03",
+    "mode": "adaptive",
+    "readers": 2,
+    "status": "held",
+    "ms": 841,
+    "cold": null
+  },
+  {
+    "key": "PWK-08",
+    "mode": "adaptive",
+    "readers": 2,
+    "status": "held",
+    "ms": 350,
+    "cold": null
+  },
+  {
+    "key": "PWK-08",
+    "mode": "compare",
+    "readers": 3,
+    "status": "held",
+    "ms": 5426,
+    "cold": false
+  },
+  {
+    "key": "BOM-03",
+    "mode": "compare",
+    "readers": 3,
+    "status": "manual_check",
+    "ms": 5919,
+    "cold": false
+  },
+  {
+    "key": "LAM-01",
+    "mode": "adaptive",
+    "readers": 3,
+    "status": "manual_check",
+    "ms": 5936,
+    "cold": false
+  }
+]

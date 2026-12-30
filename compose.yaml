@@ -1,0 +1,19 @@
+name: commercial-credit-review
+services:
+  review:
+    image: commercial-credit-review:3.0-local
+    build: .
+    ports:
+      - "127.0.0.1:8518:10000"
+    environment:
+      REVIEW_PROFILE: demo
+      HOME: /tmp
+      STREAMLIT_SERVER_HEADLESS: "true"
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=128m,mode=1777
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: "no"

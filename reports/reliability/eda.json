@@ -1,0 +1,380 @@
+[
+  {
+    "code": "TAPG",
+    "pages": 131,
+    "sparse": 1,
+    "balance": 14,
+    "rows": 41,
+    "scale": 1000000,
+    "years": [
+      394,
+      619
+    ],
+    "terms": [
+      [
+        38,
+        "merupakan bagian yang tidak terpisahkan dari laporan"
+      ]
+    ]
+  },
+  {
+    "code": "TAPG",
+    "pages": 131,
+    "sparse": 1,
+    "balance": 15,
+    "rows": 42,
+    "scale": 1000000,
+    "years": [
+      394,
+      619
+    ],
+    "terms": [
+      [
+        14,
+        "utang bank jangka pendek"
+      ],
+      [
+        27,
+        "bagian lancar atas"
+      ],
+      [
+        28,
+        "utang bank jangka panjang"
+      ],
+      [
+        32,
+        "utang bank jangka panjang"
+      ],
+      [
+        39,
+        "merupakan bagian yang tidak terpisahkan dari laporan"
+      ]
+    ]
+  },
+  {
+    "code": "TAPG",
+    "pages": 131,
+    "sparse": 1,
+    "balance": 16,
+    "rows": 37,
+    "scale": 1000000,
+    "years": [
+      394,
+      619
+    ],
+    "terms": [
+      [
+        34,
+        "merupakan bagian yang tidak terpisahkan dari laporan"
+      ]
+    ]
+  },
+  {
+    "code": "HEAL",
+    "pages": 109,
+    "sparse": 1,
+    "balance": 14,
+    "rows": 41,
+    "scale": 1000000,
+    "years": [
+      476,
+      611
+    ],
+    "terms": [
+      [
+        13,
+        "kas dan bank"
+      ],
+      [
+        38,
+        "merupakan bagian yang tidak terpisahkan dari laporan keuangan"
+      ]
+    ]
+  },
+  {
+    "code": "HEAL",
+    "pages": 109,
+    "sparse": 1,
+    "balance": 15,
+    "rows": 49,
+    "scale": 1000000,
+    "years": [
+      476,
+      611
+    ],
+    "terms": [
+      [
+        13,
+        "utang bank jangka pendek"
+      ],
+      [
+        25,
+        "bagian liabilitas jangka panjang"
+      ],
+      [
+        26,
+        "yang jatuh tempo dalam"
+      ],
+      [
+        28,
+        "utang bank"
+      ],
+      [
+        31,
+        "liabilitas sewa"
+      ],
+      [
+        35,
+        "dikurangi bagian yang jatuh"
+      ],
+      [
+        37,
+        "utang bank"
+      ],
+      [
+        40,
+        "liabilitas sewa"
+      ],
+      [
+        46,
+        "merupakan bagian yang tidak terpisahkan dari laporan keuangan"
+      ]
+    ]
+  },
+  {
+    "code": "HEAL",
+    "pages": 109,
+    "sparse": 1,
+    "balance": 16,
+    "rows": 37,
+    "scale": 1000000,
+    "years": [
+      476,
+      611
+    ],
+    "terms": [
+      [
+        34,
+        "merupakan bagian yang tidak terpisahkan"
+      ]
+    ]
+  },
+  {
+    "code": "SIMP",
+    "pages": 136,
+    "sparse": 1,
+    "balance": 15,
+    "rows": 45,
+    "scale": 1000000,
+    "years": [
+      390,
+      608
+    ],
+    "terms": [
+      [
+        42,
+        "catatan atas laporan keuangan konsolidasian terlampir merupakan bagian yang"
+      ]
+    ]
+  },
+  {
+    "code": "SIMP",
+    "pages": 136,
+    "sparse": 1,
+    "balance": 16,
+    "rows": 60,
+    "scale": 1000000,
+    "years": [
+      392,
+      608
+    ],
+    "terms": [
+      [
+        14,
+        "utang bank jangka pendek"
+      ],
+      [
+        26,
+        "bagian jangka pendek atas"
+      ],
+      [
+        27,
+        "utang bank jangka panjang"
+      ],
+      [
+        28,
+        "liabilitas sewa"
+      ],
+      [
+        31,
+        "liabilitas sewa"
+      ],
+      [
+        32,
+        "utang bank jangka panjang"
+      ],
+      [
+        57,
+        "catatan atas laporan keuangan konsolidasian terlampir merupakan bagian yang"
+      ]
+    ]
+  },
+  {
+    "code": "CASS",
+    "pages": 105,
+    "sparse": 2,
+    "balance": 14,
+    "rows": 41,
+    "scale": 1000000,
+    "years": [
+      390,
+      613
+    ],
+    "terms": [
+      [
+        38,
+        "bagian integral dari laporan keuangan konsolidasian secara"
+      ]
+    ]
+  },
+  {
+    "code": "CASS",
+    "pages": 105,
+    "sparse": 2,
+    "balance": 15,
+    "rows": 42,
+    "scale": 1000000,
+    "years": [
+      390,
+      618
+    ],
+    "terms": [
+      [
+        25,
+        "bagian jangka pendek atas"
+      ],
+      [
+        26,
+        "liabilitas sewa"
+      ],
+      [
+        31,
+        "bagian jangka panjang atas"
+      ],
+      [
+        32,
+        "liabilitas sewa"
+      ],
+      [
+        39,
+        "bagian integral dari laporan keuangan konsolidasian secara"
+      ]
+    ]
+  },
+  {
+    "code": "CASS",
+    "pages": 105,
+    "sparse": 2,
+    "balance": 16,
+    "rows": 43,
+    "scale": 1000000,
+    "years": [
+      390,
+      618
+    ],
+    "terms": [
+      [
+        40,
+        "bagian integral dari laporan keuangan konsolidasian secara"
+      ]
+    ]
+  },
+  {
+    "code": "ELSA",
+    "pages": 159,
+    "sparse": 1,
+    "balance": 14,
+    "rows": 46,
+    "scale": 1000000,
+    "years": [
+      416,
+      598
+    ],
+    "terms": [
+      [
+        22,
+        "uang muka bagian lancar"
+      ],
+      [
+        23,
+        "pajak dibayar di muka bagian lancar"
+      ],
+      [
+        31,
+        "uang muka bagian tidak lancar"
+      ],
+      [
+        36,
+        "bagian tidak lancar"
+      ],
+      [
+        43,
+        "merupakan bagian yang tidak terpisahkan dari laporan keuangan"
+      ]
+    ]
+  },
+  {
+    "code": "ELSA",
+    "pages": 159,
+    "sparse": 1,
+    "balance": 15,
+    "rows": 66,
+    "scale": 1000000,
+    "years": [
+      416,
+      598
+    ],
+    "terms": [
+      [
+        15,
+        "pinjaman bank jangka pendek"
+      ],
+      [
+        25,
+        "bagian lancar"
+      ],
+      [
+        27,
+        "utang jangka panjang yang jatuh tempo"
+      ],
+      [
+        29,
+        "utang bank"
+      ],
+      [
+        30,
+        "liabilitas sewa"
+      ],
+      [
+        34,
+        "bagian tidak lancar"
+      ],
+      [
+        36,
+        "bagian jatuh tempo dalam waktu satu tahun"
+      ],
+      [
+        37,
+        "utang bank"
+      ],
+      [
+        39,
+        "liabilitas sewa"
+      ],
+      [
+        63,
+        "merupakan bagian yang tidak terpisahkan dari laporan keuangan"
+      ]
+    ]
+  }
+]

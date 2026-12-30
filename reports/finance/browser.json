@@ -1,0 +1,82 @@
+[
+  {
+    "code": "CTRA",
+    "ms": 889,
+    "extract_ms": 605,
+    "state": "verified checks"
+  },
+  {
+    "code": "LPPF",
+    "ms": 846,
+    "extract_ms": 418,
+    "state": "verified checks",
+    "memo_ms": 11851,
+    "cold": true,
+    "accepted": true,
+    "adjusted": false
+  },
+  {
+    "code": "SIDO",
+    "ms": 1356,
+    "extract_ms": 838,
+    "state": "verified checks"
+  },
+  {
+    "code": "ASRI",
+    "ms": 2035,
+    "extract_ms": 1468,
+    "state": "manual review"
+  },
+  {
+    "code": "PTBA",
+    "ms": 866,
+    "extract_ms": 733,
+    "state": "verified checks"
+  },
+  {
+    "code": "JPFA",
+    "ms": 1856,
+    "extract_ms": 1501,
+    "state": "verified checks"
+  },
+  {
+    "code": "INDF",
+    "ms": 863,
+    "extract_ms": 690,
+    "state": "verified checks"
+  },
+  {
+    "code": "ASII",
+    "ms": 861,
+    "extract_ms": 741,
+    "state": "verified checks"
+  },
+  {
+    "code": "SCMA",
+    "ms": 1354,
+    "extract_ms": 857,
+    "state": "verified checks"
+  },
+  {
+    "code": "AMRT",
+    "ms": 848,
+    "extract_ms": 722,
+    "state": "verified checks"
+  },
+  {
+    "code": "ROTI",
+    "ms": 1858,
+    "extract_ms": 1535,
+    "state": "verified checks"
+  },
+  {
+    "code": "ACES",
+    "ms": 1854,
+    "extract_ms": 1318,
+    "state": "verified checks",
+    "memo_ms": 6990,
+    "cold": false,
+    "accepted": true,
+    "adjusted": false
+  }
+]

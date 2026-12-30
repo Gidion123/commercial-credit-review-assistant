@@ -1,0 +1,38 @@
+[
+  {
+    "test": "ND-1 auto",
+    "visible_ms": 8494
+  },
+  {
+    "test": "MP-1 auto",
+    "visible_ms": 2925
+  },
+  {
+    "test": "MP-2 auto",
+    "visible_ms": 2375
+  },
+  {
+    "test": "MP-2 E6",
+    "visible_ms": 2894
+  },
+  {
+    "test": "SC-1 E5",
+    "visible_ms": 2892
+  },
+  {
+    "test": "Percentage",
+    "visible_ms": 2873
+  },
+  {
+    "test": "Strict boundary",
+    "visible_ms": 2361
+  },
+  {
+    "test": "Inclusive boundary",
+    "visible_ms": 2354
+  },
+  {
+    "test": "Multiple limits",
+    "visible_ms": 2873
+  }
+]

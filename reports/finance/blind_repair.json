@@ -1,0 +1,3592 @@
+{
+  "SIDO": {
+    "search": {
+      "pages": 97,
+      "sparse": 1,
+      "mentions": 28,
+      "chosen": {
+        "balance": [
+          13,
+          14
+        ],
+        "income": [
+          15,
+          16
+        ],
+        "cash": [
+          18
+        ]
+      },
+      "ms": 273
+    },
+    "baseline": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 13,
+          "values": [
+            "462593",
+            "855569"
+          ],
+          "boxes": [
+            [
+              416,
+              275,
+              464,
+              282
+            ],
+            [
+              643,
+              275,
+              690,
+              282
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "total liabilitas",
+          "page": 14,
+          "values": [
+            "561441",
+            "451781"
+          ],
+          "boxes": [
+            [
+              416,
+              501,
+              462,
+              508
+            ],
+            [
+              643,
+              501,
+              689,
+              508
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "total ekuitas",
+          "page": 14,
+          "values": [
+            "3120434",
+            "3487844"
+          ],
+          "boxes": [
+            [
+              405,
+              749,
+              464,
+              756
+            ],
+            [
+              632,
+              749,
+              691,
+              756
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "penjualan",
+          "page": 15,
+          "values": [
+            "4079659",
+            "3919084"
+          ],
+          "boxes": [
+            [
+              405,
+              245,
+              464,
+              252
+            ],
+            [
+              632,
+              245,
+              691,
+              252
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 15,
+          "values": [
+            "1229202",
+            "1171026"
+          ],
+          "boxes": [
+            [
+              405,
+              513,
+              464,
+              520
+            ],
+            [
+              632,
+              513,
+              691,
+              520
+            ]
+          ],
+          "family": "income"
+        }
+      },
+      "headers": {
+        "13": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              343,
+              221,
+              464,
+              229
+            ],
+            [
+              563,
+              221,
+              684,
+              229
+            ]
+          ],
+          "marked": false
+        },
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              343,
+              221,
+              464,
+              229
+            ],
+            [
+              563,
+              221,
+              684,
+              229
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              389,
+              225,
+              418,
+              232
+            ],
+            [
+              611,
+              225,
+              641,
+              232
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              389,
+              225,
+              418,
+              232
+            ],
+            [
+              611,
+              225,
+              641,
+              232
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              210,
+              406,
+              217
+            ],
+            [
+              599,
+              210,
+              628,
+              217
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "final": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 13,
+          "values": [
+            "462593",
+            "855569"
+          ],
+          "boxes": [
+            [
+              416,
+              275,
+              464,
+              282
+            ],
+            [
+              643,
+              275,
+              690,
+              282
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "total liabilitas",
+          "page": 14,
+          "values": [
+            "561441",
+            "451781"
+          ],
+          "boxes": [
+            [
+              416,
+              501,
+              462,
+              508
+            ],
+            [
+              643,
+              501,
+              689,
+              508
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "total ekuitas",
+          "page": 14,
+          "values": [
+            "3120434",
+            "3487844"
+          ],
+          "boxes": [
+            [
+              405,
+              749,
+              464,
+              756
+            ],
+            [
+              632,
+              749,
+              691,
+              756
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "penjualan",
+          "page": 15,
+          "values": [
+            "4079659",
+            "3919084"
+          ],
+          "boxes": [
+            [
+              405,
+              245,
+              464,
+              252
+            ],
+            [
+              632,
+              245,
+              691,
+              252
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum beban pajak penghasilan",
+          "page": 15,
+          "values": [
+            "1574418",
+            "1510133"
+          ],
+          "boxes": [
+            [
+              405,
+              458,
+              464,
+              465
+            ],
+            [
+              632,
+              458,
+              691,
+              465
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan neto",
+          "page": 15,
+          "values": [
+            "-345216",
+            "-339107"
+          ],
+          "boxes": [
+            [
+              411,
+              483,
+              467,
+              492
+            ],
+            [
+              639,
+              483,
+              695,
+              492
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 15,
+          "values": [
+            "1229202",
+            "1171026"
+          ],
+          "boxes": [
+            [
+              405,
+              513,
+              464,
+              520
+            ],
+            [
+              632,
+              513,
+              691,
+              520
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "kas neto diperoleh dari aktivitas operasi",
+          "page": 18,
+          "values": [
+            "1253401",
+            "1150929"
+          ],
+          "boxes": [
+            [
+              393,
+              364,
+              450,
+              371
+            ],
+            [
+              620,
+              364,
+              679,
+              371
+            ]
+          ],
+          "family": "cash"
+        },
+        "opening": {
+          "field": "opening",
+          "label": "kas dan setara kas awal tahun",
+          "page": 18,
+          "values": [
+            "855569",
+            "830128"
+          ],
+          "boxes": [
+            [
+              404,
+              721,
+              451,
+              728
+            ],
+            [
+              631,
+              721,
+              678,
+              728
+            ]
+          ],
+          "family": "cash"
+        },
+        "closing": {
+          "field": "closing",
+          "label": "kas dan setara kas akhir tahun",
+          "page": 18,
+          "values": [
+            "462593",
+            "855569"
+          ],
+          "boxes": [
+            [
+              404,
+              752,
+              452,
+              759
+            ],
+            [
+              631,
+              752,
+              678,
+              759
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "13": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              343,
+              221,
+              464,
+              229
+            ],
+            [
+              563,
+              221,
+              684,
+              229
+            ]
+          ],
+          "marked": false
+        },
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              343,
+              221,
+              464,
+              229
+            ],
+            [
+              563,
+              221,
+              684,
+              229
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              389,
+              225,
+              418,
+              232
+            ],
+            [
+              611,
+              225,
+              641,
+              232
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              389,
+              225,
+              418,
+              232
+            ],
+            [
+              611,
+              225,
+              641,
+              232
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              210,
+              406,
+              217
+            ],
+            [
+              599,
+              210,
+              628,
+              217
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "ms": 331
+  },
+  "LPPF": {
+    "search": {
+      "pages": 98,
+      "sparse": 12,
+      "mentions": 26,
+      "chosen": {
+        "balance": [
+          17,
+          18
+        ],
+        "income": [
+          19
+        ],
+        "cash": [
+          21
+        ]
+      },
+      "ms": 284
+    },
+    "baseline": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan bank",
+          "page": 17,
+          "values": [
+            "448275",
+            "398782"
+          ],
+          "boxes": [
+            [
+              432,
+              273,
+              473,
+              280
+            ],
+            [
+              622,
+              273,
+              663,
+              280
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 18,
+          "values": [
+            "4865724",
+            "4814965"
+          ],
+          "boxes": [
+            [
+              421,
+              546,
+              471,
+              553
+            ],
+            [
+              611,
+              546,
+              661,
+              553
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 18,
+          "values": [
+            "272905",
+            "325786"
+          ],
+          "boxes": [
+            [
+              431,
+              867,
+              472,
+              874
+            ],
+            [
+              621,
+              867,
+              661,
+              874
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "pendapatan bersih",
+          "page": 19,
+          "values": [
+            "5784718",
+            "6398770"
+          ],
+          "boxes": [
+            [
+              434,
+              301,
+              483,
+              308
+            ],
+            [
+              602,
+              301,
+              651,
+              308
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "beban keuangan",
+          "page": 19,
+          "values": [
+            "-246217",
+            "-269625"
+          ],
+          "boxes": [
+            [
+              440,
+              444,
+              487,
+              451
+            ],
+            [
+              608,
+              444,
+              655,
+              451
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum pajak penghasilan",
+          "page": 19,
+          "values": [
+            "892581",
+            "1012889"
+          ],
+          "boxes": [
+            [
+              443,
+              478,
+              482,
+              485
+            ],
+            [
+              603,
+              478,
+              651,
+              485
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan",
+          "page": 19,
+          "values": [
+            "-167202",
+            "-185236"
+          ],
+          "boxes": [
+            [
+              440,
+              498,
+              487,
+              505
+            ],
+            [
+              608,
+              498,
+              655,
+              505
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 19,
+          "values": [
+            "725379",
+            "827653"
+          ],
+          "boxes": [
+            [
+              444,
+              518,
+              483,
+              525
+            ],
+            [
+              611,
+              518,
+              651,
+              525
+            ]
+          ],
+          "family": "income"
+        }
+      },
+      "headers": {
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              412,
+              221,
+              437,
+              227
+            ],
+            [
+              602,
+              221,
+              627,
+              227
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              410,
+              208,
+              436,
+              214
+            ],
+            [
+              600,
+              208,
+              626,
+              214
+            ]
+          ],
+          "marked": false
+        },
+        "19": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              426,
+              221,
+              450,
+              227
+            ],
+            [
+              593,
+              221,
+              618,
+              227
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              403,
+              235,
+              429,
+              241
+            ],
+            [
+              596,
+              235,
+              622,
+              241
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "final": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan bank",
+          "page": 17,
+          "values": [
+            "448275",
+            "398782"
+          ],
+          "boxes": [
+            [
+              432,
+              273,
+              473,
+              280
+            ],
+            [
+              622,
+              273,
+              663,
+              280
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 18,
+          "values": [
+            "4865724",
+            "4814965"
+          ],
+          "boxes": [
+            [
+              421,
+              546,
+              471,
+              553
+            ],
+            [
+              611,
+              546,
+              661,
+              553
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 18,
+          "values": [
+            "272905",
+            "325786"
+          ],
+          "boxes": [
+            [
+              431,
+              867,
+              472,
+              874
+            ],
+            [
+              621,
+              867,
+              661,
+              874
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "pendapatan bersih",
+          "page": 19,
+          "values": [
+            "5784718",
+            "6398770"
+          ],
+          "boxes": [
+            [
+              434,
+              301,
+              483,
+              308
+            ],
+            [
+              602,
+              301,
+              651,
+              308
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "beban keuangan",
+          "page": 19,
+          "values": [
+            "-246217",
+            "-269625"
+          ],
+          "boxes": [
+            [
+              440,
+              444,
+              487,
+              451
+            ],
+            [
+              608,
+              444,
+              655,
+              451
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum pajak penghasilan",
+          "page": 19,
+          "values": [
+            "892581",
+            "1012889"
+          ],
+          "boxes": [
+            [
+              443,
+              478,
+              482,
+              485
+            ],
+            [
+              603,
+              478,
+              651,
+              485
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan",
+          "page": 19,
+          "values": [
+            "-167202",
+            "-185236"
+          ],
+          "boxes": [
+            [
+              440,
+              498,
+              487,
+              505
+            ],
+            [
+              608,
+              498,
+              655,
+              505
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 19,
+          "values": [
+            "725379",
+            "827653"
+          ],
+          "boxes": [
+            [
+              444,
+              518,
+              483,
+              525
+            ],
+            [
+              611,
+              518,
+              651,
+              525
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "arus kas bersih yang dihasilkan dari aktivitas operasi",
+          "page": 21,
+          "values": [
+            "1667526",
+            "1810449"
+          ],
+          "boxes": [
+            [
+              415,
+              390,
+              465,
+              398
+            ],
+            [
+              607,
+              390,
+              658,
+              398
+            ]
+          ],
+          "family": "cash"
+        },
+        "opening": {
+          "field": "opening",
+          "label": "kas dan bank pada awal tahun",
+          "page": 21,
+          "values": [
+            "398782",
+            "507631"
+          ],
+          "boxes": [
+            [
+              423,
+              729,
+              465,
+              736
+            ],
+            [
+              616,
+              729,
+              656,
+              736
+            ]
+          ],
+          "family": "cash"
+        },
+        "closing": {
+          "field": "closing",
+          "label": "kas dan bank pada akhir tahun",
+          "page": 21,
+          "values": [
+            "448275",
+            "398782"
+          ],
+          "boxes": [
+            [
+              423,
+              763,
+              465,
+              770
+            ],
+            [
+              616,
+              763,
+              658,
+              770
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              412,
+              221,
+              437,
+              227
+            ],
+            [
+              602,
+              221,
+              627,
+              227
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              410,
+              208,
+              436,
+              214
+            ],
+            [
+              600,
+              208,
+              626,
+              214
+            ]
+          ],
+          "marked": false
+        },
+        "19": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              426,
+              221,
+              450,
+              227
+            ],
+            [
+              593,
+              221,
+              618,
+              227
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              403,
+              235,
+              429,
+              241
+            ],
+            [
+              596,
+              235,
+              622,
+              241
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "ms": 331
+  },
+  "ASRI": {
+    "search": {
+      "pages": 106,
+      "sparse": 11,
+      "mentions": 29,
+      "chosen": {
+        "balance": [
+          14,
+          15,
+          16
+        ],
+        "income": [
+          17
+        ],
+        "cash": [
+          19,
+          20
+        ]
+      },
+      "ms": 501
+    },
+    "baseline": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 14,
+          "values": [
+            "1180529205",
+            "656950627"
+          ],
+          "boxes": [
+            [
+              457,
+              222,
+              551,
+              230
+            ],
+            [
+              589,
+              222,
+              672,
+              230
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 15,
+          "values": [
+            "11502922902",
+            "10683291993"
+          ],
+          "boxes": [
+            [
+              448,
+              593,
+              551,
+              601
+            ],
+            [
+              569,
+              593,
+              672,
+              601
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 16,
+          "values": [
+            "11654847240",
+            "11335739440"
+          ],
+          "boxes": [
+            [
+              448,
+              505,
+              551,
+              512
+            ],
+            [
+              569,
+              505,
+              672,
+              512
+            ]
+          ],
+          "family": "balance"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum beban pajak",
+          "page": 17,
+          "values": [
+            "336430032",
+            "79797390"
+          ],
+          "boxes": [
+            [
+              468,
+              449,
+              551,
+              457
+            ],
+            [
+              598,
+              449,
+              672,
+              457
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 17,
+          "values": [
+            "318523814",
+            "65136557"
+          ],
+          "boxes": [
+            [
+              468,
+              491,
+              551,
+              499
+            ],
+            [
+              598,
+              491,
+              672,
+              499
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "kas bersih dari aktivitas operasi",
+          "page": 19,
+          "values": [
+            "1319548795",
+            "1166392631"
+          ],
+          "boxes": [
+            [
+              456,
+              390,
+              551,
+              398
+            ],
+            [
+              577,
+              390,
+              670,
+              398
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              148,
+              551,
+              156
+            ],
+            [
+              639,
+              148,
+              672,
+              156
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              160,
+              551,
+              168
+            ],
+            [
+              639,
+              160,
+              672,
+              168
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              160,
+              551,
+              168
+            ],
+            [
+              639,
+              160,
+              672,
+              168
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              173,
+              551,
+              180
+            ],
+            [
+              639,
+              173,
+              672,
+              180
+            ]
+          ],
+          "marked": false
+        },
+        "19": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              171,
+              551,
+              179
+            ],
+            [
+              639,
+              171,
+              672,
+              179
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              171,
+              551,
+              179
+            ],
+            [
+              639,
+              171,
+              672,
+              179
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000
+      },
+      "issue": null
+    },
+    "final": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 14,
+          "values": [
+            "1180529205",
+            "656950627"
+          ],
+          "boxes": [
+            [
+              457,
+              222,
+              551,
+              230
+            ],
+            [
+              589,
+              222,
+              672,
+              230
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 15,
+          "values": [
+            "11502922902",
+            "10683291993"
+          ],
+          "boxes": [
+            [
+              448,
+              593,
+              551,
+              601
+            ],
+            [
+              569,
+              593,
+              672,
+              601
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 16,
+          "values": [
+            "11654847240",
+            "11335739440"
+          ],
+          "boxes": [
+            [
+              448,
+              505,
+              551,
+              512
+            ],
+            [
+              569,
+              505,
+              672,
+              512
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "penjualan pendapatan jasa dan usaha lainnya",
+          "page": 17,
+          "values": [
+            "2933946681",
+            "3433337156"
+          ],
+          "boxes": [
+            [
+              455,
+              208,
+              549,
+              216
+            ],
+            [
+              577,
+              208,
+              672,
+              216
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum beban pajak",
+          "page": 17,
+          "values": [
+            "336430032",
+            "79797390"
+          ],
+          "boxes": [
+            [
+              468,
+              449,
+              551,
+              457
+            ],
+            [
+              598,
+              449,
+              672,
+              457
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 17,
+          "values": [
+            "318523814",
+            "65136557"
+          ],
+          "boxes": [
+            [
+              468,
+              491,
+              551,
+              499
+            ],
+            [
+              598,
+              491,
+              672,
+              499
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "kas bersih dari aktivitas operasi",
+          "page": 19,
+          "values": [
+            "1319548795",
+            "1166392631"
+          ],
+          "boxes": [
+            [
+              456,
+              390,
+              551,
+              398
+            ],
+            [
+              577,
+              390,
+              670,
+              398
+            ]
+          ],
+          "family": "cash"
+        },
+        "opening": {
+          "field": "opening",
+          "label": "kas dan setara kas awal tahun",
+          "page": 20,
+          "values": [
+            "656950627",
+            "1176095510"
+          ],
+          "boxes": [
+            [
+              468,
+              257,
+              551,
+              265
+            ],
+            [
+              577,
+              257,
+              672,
+              265
+            ]
+          ],
+          "family": "cash"
+        },
+        "closing": {
+          "field": "closing",
+          "label": "kas dan setara kas akhir tahun",
+          "page": 20,
+          "values": [
+            "1180529205",
+            "656950627"
+          ],
+          "boxes": [
+            [
+              456,
+              294,
+              551,
+              302
+            ],
+            [
+              589,
+              294,
+              672,
+              302
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              148,
+              551,
+              156
+            ],
+            [
+              639,
+              148,
+              672,
+              156
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              160,
+              551,
+              168
+            ],
+            [
+              639,
+              160,
+              672,
+              168
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              160,
+              551,
+              168
+            ],
+            [
+              639,
+              160,
+              672,
+              168
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              173,
+              551,
+              180
+            ],
+            [
+              639,
+              173,
+              672,
+              180
+            ]
+          ],
+          "marked": false
+        },
+        "19": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              171,
+              551,
+              179
+            ],
+            [
+              639,
+              171,
+              672,
+              179
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000,
+          "anchors": [
+            [
+              518,
+              171,
+              551,
+              179
+            ],
+            [
+              639,
+              171,
+              672,
+              179
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000
+      },
+      "issue": null
+    },
+    "ms": 577
+  },
+  "PTBA": {
+    "search": {
+      "pages": 168,
+      "sparse": 1,
+      "mentions": 34,
+      "chosen": {
+        "balance": [
+          14,
+          15,
+          16
+        ],
+        "income": [
+          17,
+          18
+        ],
+        "cash": [
+          20,
+          21
+        ]
+      },
+      "ms": 342
+    },
+    "baseline": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 14,
+          "values": [
+            "4522194",
+            "4132858"
+          ],
+          "boxes": [
+            [
+              392,
+              260,
+              452,
+              267
+            ],
+            [
+              619,
+              260,
+              679,
+              267
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 15,
+          "values": [
+            "21300262",
+            "19141764"
+          ],
+          "boxes": [
+            [
+              385,
+              632,
+              452,
+              639
+            ],
+            [
+              613,
+              632,
+              679,
+              639
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 16,
+          "values": [
+            "22616801",
+            "22643812"
+          ],
+          "boxes": [
+            [
+              385,
+              583,
+              450,
+              590
+            ],
+            [
+              612,
+              583,
+              678,
+              590
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "pendapatan",
+          "page": 17,
+          "values": [
+            "42651724",
+            "42764968"
+          ],
+          "boxes": [
+            [
+              385,
+              269,
+              452,
+              276
+            ],
+            [
+              612,
+              269,
+              678,
+              276
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "biaya keuangan",
+          "page": 17,
+          "values": [
+            "-325928",
+            "-283690"
+          ],
+          "boxes": [
+            [
+              400,
+              430,
+              456,
+              439
+            ],
+            [
+              627,
+              430,
+              683,
+              439
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum pajak penghasilan",
+          "page": 17,
+          "values": [
+            "3773209",
+            "6259246"
+          ],
+          "boxes": [
+            [
+              393,
+              471,
+              452,
+              478
+            ],
+            [
+              620,
+              471,
+              679,
+              478
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan",
+          "page": 17,
+          "values": [
+            "-813973",
+            "-1119823"
+          ],
+          "boxes": [
+            [
+              400,
+              492,
+              456,
+              501
+            ],
+            [
+              615,
+              492,
+              683,
+              501
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 17,
+          "values": [
+            "2959236",
+            "5139423"
+          ],
+          "boxes": [
+            [
+              393,
+              512,
+              452,
+              519
+            ],
+            [
+              620,
+              512,
+              679,
+              519
+            ]
+          ],
+          "family": "income"
+        }
+      },
+      "headers": {
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              251,
+              406,
+              258
+            ],
+            [
+              599,
+              251,
+              628,
+              258
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              250,
+              406,
+              256
+            ],
+            [
+              599,
+              250,
+              628,
+              256
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              234,
+              406,
+              241
+            ],
+            [
+              599,
+              234,
+              628,
+              241
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              240,
+              406,
+              247
+            ],
+            [
+              599,
+              240,
+              628,
+              247
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "final": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 14,
+          "values": [
+            "4522194",
+            "4132858"
+          ],
+          "boxes": [
+            [
+              392,
+              260,
+              452,
+              267
+            ],
+            [
+              619,
+              260,
+              679,
+              267
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "jumlah liabilitas",
+          "page": 15,
+          "values": [
+            "21300262",
+            "19141764"
+          ],
+          "boxes": [
+            [
+              385,
+              632,
+              452,
+              639
+            ],
+            [
+              613,
+              632,
+              679,
+              639
+            ]
+          ],
+          "family": "balance"
+        },
+        "equity": {
+          "field": "equity",
+          "label": "jumlah ekuitas",
+          "page": 16,
+          "values": [
+            "22616801",
+            "22643812"
+          ],
+          "boxes": [
+            [
+              385,
+              583,
+              450,
+              590
+            ],
+            [
+              612,
+              583,
+              678,
+              590
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "pendapatan",
+          "page": 17,
+          "values": [
+            "42651724",
+            "42764968"
+          ],
+          "boxes": [
+            [
+              385,
+              269,
+              452,
+              276
+            ],
+            [
+              612,
+              269,
+              678,
+              276
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "biaya keuangan",
+          "page": 17,
+          "values": [
+            "-325928",
+            "-283690"
+          ],
+          "boxes": [
+            [
+              400,
+              430,
+              456,
+              439
+            ],
+            [
+              627,
+              430,
+              683,
+              439
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum pajak penghasilan",
+          "page": 17,
+          "values": [
+            "3773209",
+            "6259246"
+          ],
+          "boxes": [
+            [
+              393,
+              471,
+              452,
+              478
+            ],
+            [
+              620,
+              471,
+              679,
+              478
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan",
+          "page": 17,
+          "values": [
+            "-813973",
+            "-1119823"
+          ],
+          "boxes": [
+            [
+              400,
+              492,
+              456,
+              501
+            ],
+            [
+              615,
+              492,
+              683,
+              501
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 17,
+          "values": [
+            "2959236",
+            "5139423"
+          ],
+          "boxes": [
+            [
+              393,
+              512,
+              452,
+              519
+            ],
+            [
+              620,
+              512,
+              679,
+              519
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "arus kas bersih yang diperoleh dari aktivitas operasi",
+          "page": 20,
+          "values": [
+            "6260828",
+            "5049190"
+          ],
+          "boxes": [
+            [
+              393,
+              381,
+              452,
+              388
+            ],
+            [
+              620,
+              381,
+              678,
+              388
+            ]
+          ],
+          "family": "cash"
+        },
+        "opening": {
+          "field": "opening",
+          "label": "kas dan setara kas awal tahun",
+          "page": 21,
+          "values": [
+            "4132858",
+            "4138867"
+          ],
+          "boxes": [
+            [
+              393,
+              595,
+              452,
+              602
+            ],
+            [
+              619,
+              595,
+              679,
+              602
+            ]
+          ],
+          "family": "cash"
+        },
+        "closing": {
+          "field": "closing",
+          "label": "kas dan setara kas akhir tahun",
+          "page": 21,
+          "values": [
+            "4522194",
+            "4132858"
+          ],
+          "boxes": [
+            [
+              393,
+              672,
+              452,
+              679
+            ],
+            [
+              619,
+              672,
+              679,
+              679
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              208,
+              453,
+              217
+            ],
+            [
+              559,
+              208,
+              679,
+              217
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              251,
+              406,
+              258
+            ],
+            [
+              599,
+              251,
+              628,
+              258
+            ]
+          ],
+          "marked": false
+        },
+        "18": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              250,
+              406,
+              256
+            ],
+            [
+              599,
+              250,
+              628,
+              256
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              234,
+              406,
+              241
+            ],
+            [
+              599,
+              234,
+              628,
+              241
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              377,
+              240,
+              406,
+              247
+            ],
+            [
+              599,
+              240,
+              628,
+              247
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "ms": 400
+  },
+  "JPFA": {
+    "search": {
+      "pages": 176,
+      "sparse": 1,
+      "mentions": 49,
+      "chosen": {
+        "balance": [
+          13,
+          14,
+          15
+        ],
+        "income": [
+          16,
+          17
+        ],
+        "cash": [
+          20,
+          21
+        ]
+      },
+      "ms": 526
+    },
+    "baseline": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 13,
+          "values": [
+            "3550006",
+            "1353714"
+          ],
+          "boxes": [
+            [
+              393,
+              254,
+              452,
+              261
+            ],
+            [
+              621,
+              254,
+              679,
+              261
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "total liabilitas",
+          "page": 14,
+          "values": [
+            "20041473",
+            "18093761"
+          ],
+          "boxes": [
+            [
+              385,
+              736,
+              452,
+              743
+            ],
+            [
+              613,
+              736,
+              677,
+              743
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "penjualan neto",
+          "page": 16,
+          "values": [
+            "60715806",
+            "55800849"
+          ],
+          "boxes": [
+            [
+              390,
+              275,
+              452,
+              282
+            ],
+            [
+              616,
+              275,
+              679,
+              282
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "biaya keuangan",
+          "page": 16,
+          "values": [
+            "-804867",
+            "-870051"
+          ],
+          "boxes": [
+            [
+              403,
+              443,
+              456,
+              451
+            ],
+            [
+              630,
+              443,
+              683,
+              451
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 16,
+          "values": [
+            "4281329",
+            "3212338"
+          ],
+          "boxes": [
+            [
+              396,
+              533,
+              452,
+              540
+            ],
+            [
+              623,
+              533,
+              679,
+              540
+            ]
+          ],
+          "family": "income"
+        }
+      },
+      "headers": {
+        "13": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              200,
+              453,
+              208
+            ],
+            [
+              560,
+              200,
+              680,
+              208
+            ]
+          ],
+          "marked": false
+        },
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              200,
+              453,
+              209
+            ],
+            [
+              560,
+              200,
+              680,
+              209
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              198,
+              453,
+              207
+            ],
+            [
+              560,
+              198,
+              680,
+              207
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              254,
+              409,
+              261
+            ],
+            [
+              601,
+              254,
+              630,
+              261
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              252,
+              409,
+              259
+            ],
+            [
+              601,
+              252,
+              630,
+              259
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              224,
+              409,
+              231
+            ],
+            [
+              601,
+              224,
+              630,
+              231
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              245,
+              409,
+              252
+            ],
+            [
+              601,
+              245,
+              630,
+              252
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "final": {
+      "fields": {
+        "cash": {
+          "field": "cash",
+          "label": "kas dan setara kas",
+          "page": 13,
+          "values": [
+            "3550006",
+            "1353714"
+          ],
+          "boxes": [
+            [
+              393,
+              254,
+              452,
+              261
+            ],
+            [
+              621,
+              254,
+              679,
+              261
+            ]
+          ],
+          "family": "balance"
+        },
+        "liabilities": {
+          "field": "liabilities",
+          "label": "total liabilitas",
+          "page": 14,
+          "values": [
+            "20041473",
+            "18093761"
+          ],
+          "boxes": [
+            [
+              385,
+              736,
+              452,
+              743
+            ],
+            [
+              613,
+              736,
+              677,
+              743
+            ]
+          ],
+          "family": "balance"
+        },
+        "sales": {
+          "field": "sales",
+          "label": "penjualan neto",
+          "page": 16,
+          "values": [
+            "60715806",
+            "55800849"
+          ],
+          "boxes": [
+            [
+              390,
+              275,
+              452,
+              282
+            ],
+            [
+              616,
+              275,
+              679,
+              282
+            ]
+          ],
+          "family": "income"
+        },
+        "cost": {
+          "field": "cost",
+          "label": "biaya keuangan",
+          "page": 16,
+          "values": [
+            "-804867",
+            "-870051"
+          ],
+          "boxes": [
+            [
+              403,
+              443,
+              456,
+              451
+            ],
+            [
+              630,
+              443,
+              683,
+              451
+            ]
+          ],
+          "family": "income"
+        },
+        "pbt": {
+          "field": "pbt",
+          "label": "laba sebelum pajak penghasilan",
+          "page": 16,
+          "values": [
+            "5483649",
+            "4241472"
+          ],
+          "boxes": [
+            [
+              397,
+              495,
+              452,
+              501
+            ],
+            [
+              623,
+              495,
+              679,
+              501
+            ]
+          ],
+          "family": "income"
+        },
+        "tax": {
+          "field": "tax",
+          "label": "beban pajak penghasilan neto",
+          "page": 16,
+          "values": [
+            "-1202320",
+            "-1029134"
+          ],
+          "boxes": [
+            [
+              393,
+              508,
+              456,
+              517
+            ],
+            [
+              619,
+              508,
+              683,
+              517
+            ]
+          ],
+          "family": "income"
+        },
+        "profit": {
+          "field": "profit",
+          "label": "laba tahun berjalan",
+          "page": 16,
+          "values": [
+            "4281329",
+            "3212338"
+          ],
+          "boxes": [
+            [
+              396,
+              533,
+              452,
+              540
+            ],
+            [
+              623,
+              533,
+              679,
+              540
+            ]
+          ],
+          "family": "income"
+        },
+        "cfo": {
+          "field": "cfo",
+          "label": "kas neto yang diperoleh dari aktivitas operasi",
+          "page": 20,
+          "values": [
+            "5012140",
+            "4860422"
+          ],
+          "boxes": [
+            [
+              393,
+              377,
+              452,
+              383
+            ],
+            [
+              619,
+              377,
+              678,
+              384
+            ]
+          ],
+          "family": "cash"
+        },
+        "opening": {
+          "field": "opening",
+          "label": "kas dan setara kas awal tahun",
+          "page": 21,
+          "values": [
+            "1353714",
+            "1502603"
+          ],
+          "boxes": [
+            [
+              393,
+              479,
+              452,
+              486
+            ],
+            [
+              620,
+              479,
+              679,
+              486
+            ]
+          ],
+          "family": "cash"
+        },
+        "closing": {
+          "field": "closing",
+          "label": "kas dan setara kas akhir tahun",
+          "page": 21,
+          "values": [
+            "3550006",
+            "1353714"
+          ],
+          "boxes": [
+            [
+              393,
+              534,
+              452,
+              541
+            ],
+            [
+              620,
+              534,
+              679,
+              541
+            ]
+          ],
+          "family": "cash"
+        }
+      },
+      "headers": {
+        "13": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              200,
+              453,
+              208
+            ],
+            [
+              560,
+              200,
+              680,
+              208
+            ]
+          ],
+          "marked": false
+        },
+        "14": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              200,
+              453,
+              209
+            ],
+            [
+              560,
+              200,
+              680,
+              209
+            ]
+          ],
+          "marked": false
+        },
+        "15": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              332,
+              198,
+              453,
+              207
+            ],
+            [
+              560,
+              198,
+              680,
+              207
+            ]
+          ],
+          "marked": false
+        },
+        "16": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              254,
+              409,
+              261
+            ],
+            [
+              601,
+              254,
+              630,
+              261
+            ]
+          ],
+          "marked": false
+        },
+        "17": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              252,
+              409,
+              259
+            ],
+            [
+              601,
+              252,
+              630,
+              259
+            ]
+          ],
+          "marked": false
+        },
+        "20": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              224,
+              409,
+              231
+            ],
+            [
+              601,
+              224,
+              630,
+              231
+            ]
+          ],
+          "marked": false
+        },
+        "21": {
+          "years": [
+            2025,
+            2024
+          ],
+          "currency": "IDR",
+          "scale": 1000000,
+          "anchors": [
+            [
+              380,
+              245,
+              409,
+              252
+            ],
+            [
+              601,
+              245,
+              630,
+              252
+            ]
+          ],
+          "marked": false
+        }
+      },
+      "basis": {
+        "years": [
+          2025,
+          2024
+        ],
+        "currency": "IDR",
+        "scale": 1000000
+      },
+      "issue": null
+    },
+    "ms": 590
+  }
+}

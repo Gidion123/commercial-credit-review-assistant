@@ -1,0 +1,64 @@
+{
+  "GOOD": {},
+  "CPIN": {
+    "loan_interest": {
+      "page": 91,
+      "label": "beban bunga dari utang bank",
+      "value": 470945,
+      "printed": "470.945",
+      "boxes": [
+        [
+          452,
+          582,
+          500,
+          589
+        ]
+      ],
+      "anchors": [
+        [
+          435,
+          567,
+          464,
+          573
+        ],
+        [
+          558,
+          567,
+          587,
+          573
+        ]
+      ]
+    },
+    "lease_interest": {
+      "page": 91,
+      "label": "bunga atas liabilitas sewa catatan",
+      "value": 27704,
+      "printed": "27.704",
+      "boxes": [
+        [
+          460,
+          604,
+          500,
+          611
+        ]
+      ],
+      "anchors": [
+        [
+          435,
+          567,
+          464,
+          573
+        ],
+        [
+          558,
+          567,
+          587,
+          573
+        ]
+      ]
+    }
+  },
+  "PWON": {},
+  "SMSM": {},
+  "WOOD": {}
+}

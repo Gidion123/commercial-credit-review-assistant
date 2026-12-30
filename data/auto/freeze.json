@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-29T00:46:58.138514+00:00",
+  "files": {
+    "data/auto/dev_gold.json": "cd69037b7cd61e5913c092916d3eee0b21229666b3013b1142e5538b53b64b1e",
+    "data/auto/plan.json": "a10d2ff81811c3f99a7cb9662f4e2fdde329b39d20ddbbd04ad8f4d1c64e6625",
+    "data/auto/sources.json": "01b188ce52d23aec9aae9e9613bbdaa4048295cfe79a69e2ff181d1564cc907c",
+    "reports/auto/dev_rows.json": "c0933f19bfc6a0dd162431b6eca47a17e22f365395229435ed57053be9ba3085",
+    "reports/auto/dev_search.json": "8981633cbce4c95159501bfe2ffff2b0775c5f2e02f139a220ff70206d02a1b8",
+    "reports/auto/eda.csv": "2ef5dd2598071d4b77eb3f5e1f4e73bf5ca71d609a678041e9442d3badf93309",
+    "src/credit_review/layout/lines.py": "3770e4b80660228e4a086b9dc7936a1e95833f8395e5dea402d1b4c954beb86e",
+    "src/credit_review/hybrid/encoder.py": "49205bf2514b300a61015501b49c37aacde4f10f44752107b73047e80214bf92",
+    "src/credit_review/advanced/ocr.py": "6f688ccdffd46ea80f3deb6a9af9095b37d797cf7e38298f5151d8342a13a7fd",
+    "src/credit_review/hybrid/ocr.py": "fb2089a9b72c500ebb6d554839a9dcf5d08c083d68808813ebc65fd51b387abd"
+  },
+  "code": {
+    "pages.py": "bfe43091f33754f99902ccc175323e70b9fe342d98ec78e0ad22d811483e540c",
+    "search.py": "d6b58c387e23b4b8e6ce7e002e51d07187e8fed92a5df91d926ca91636d4c0ea",
+    "rank.py": "26cdc679699a59ae6f06fe5fd8cad6cb9217cfbb0e65ce77d1f66501c94af314",
+    "decode.py": "cdeec99db2d357c03fdef6da35f70d55b45df6db4f5838366c39b70a1ea5c8a8",
+    "retrieve": "38e638f9bad274de1fe5afff8605e8de91c8f4a0138639e7055daa8071f69773",
+    "extract": "5bce0f6720fb414bdcddc8ace95b5e783765f877374d03492cee6d88f54b5330",
+    "score": "073ad9a92f0e8bae0e06bce974083a1302af1defc6e938fad01456fbaabd98b6",
+    "checks": "4a1ffa522ad5d99cd3b01bcad2ed8fafb394e0d8f3d9e15992b8dca698ac8a85",
+    "report": "8bcf8868c870231672fd338cde00fe60944759ac297db109a660738cd693b812"
+  },
+  "primary": "hybrid pages, section-aware rows. Both values, physical page, dates, currency and scale must match. Report all holds. No credit decisions."
+}

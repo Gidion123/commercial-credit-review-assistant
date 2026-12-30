@@ -1,0 +1,258 @@
+[
+  {
+    "id": "F01",
+    "doc": "TBIG",
+    "entity": "Gihon Telekomunikasi Indonesia",
+    "bank": "Permata",
+    "metric": "DER",
+    "query": "Permata Gihon Telekomunikasi Indonesia debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F02",
+    "doc": "TBIG",
+    "entity": "Gihon Telekomunikasi Indonesia",
+    "bank": "Permata",
+    "metric": "DSCR",
+    "query": "Permata Gihon Telekomunikasi Indonesia debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F03",
+    "doc": "TBIG",
+    "entity": "Gihon Telekomunikasi Indonesia",
+    "bank": "Permata",
+    "metric": "CR",
+    "query": "Permata Gihon Telekomunikasi Indonesia current ratio financial covenant"
+  },
+  {
+    "id": "F04",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "DER",
+    "query": "Permata Company debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F05",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "BCA",
+    "metric": "CR",
+    "query": "BCA Company current ratio financial covenant"
+  },
+  {
+    "id": "F06",
+    "doc": "GJTL",
+    "entity": "Company",
+    "bank": "Permata",
+    "metric": "Quick ratio",
+    "query": "Permata Company quick ratio financial covenant"
+  },
+  {
+    "id": "F07",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "CIMB",
+    "metric": "DSCR",
+    "query": "CIMB Grup debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F08",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "DER",
+    "query": "UOB Grup debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F09",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "DSCR",
+    "query": "UOB Grup debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F10",
+    "doc": "PZZA",
+    "entity": "Grup",
+    "bank": "UOB",
+    "metric": "CR",
+    "query": "UOB Grup current ratio financial covenant"
+  },
+  {
+    "id": "F11",
+    "doc": "LPKR",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "CR",
+    "query": "CIMB Company current ratio financial covenant"
+  },
+  {
+    "id": "F12",
+    "doc": "LPKR",
+    "entity": "Company",
+    "bank": "CIMB",
+    "metric": "DER",
+    "query": "CIMB Company debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F13",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "CR",
+    "query": "CIMB LC current ratio financial covenant"
+  },
+  {
+    "id": "F14",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "DER",
+    "query": "CIMB LC debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F15",
+    "doc": "LPKR",
+    "entity": "LC",
+    "bank": "CIMB",
+    "metric": "Quick ratio",
+    "query": "CIMB LC quick ratio financial covenant"
+  },
+  {
+    "id": "F16",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "CR",
+    "query": "BNI RBT current ratio financial covenant"
+  },
+  {
+    "id": "F17",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "DER",
+    "query": "BNI RBT debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F18",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BNI",
+    "metric": "DSCR",
+    "query": "BNI RBT debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F19",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "CR",
+    "query": "BPD Kalsel RBT current ratio financial covenant"
+  },
+  {
+    "id": "F20",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "DER",
+    "query": "BPD Kalsel RBT debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F21",
+    "doc": "AKSI",
+    "entity": "RBT",
+    "bank": "BPD Kalsel",
+    "metric": "DSCR",
+    "query": "BPD Kalsel RBT debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F22",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "query": "Mandiri Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F23",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "CR",
+    "query": "BNI Company current ratio financial covenant"
+  },
+  {
+    "id": "F24",
+    "doc": "FAST",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "DSCR",
+    "query": "BNI Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F25",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "CR",
+    "query": "Mandiri Subsidiary current ratio financial covenant"
+  },
+  {
+    "id": "F26",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "DER",
+    "query": "Mandiri Subsidiary debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F27",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "query": "Mandiri Subsidiary debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F28",
+    "doc": "FAST",
+    "entity": "Subsidiary",
+    "bank": "Mandiri",
+    "metric": "Quick ratio",
+    "query": "Mandiri Subsidiary quick ratio financial covenant"
+  },
+  {
+    "id": "F29",
+    "doc": "WIFI",
+    "entity": "IJE",
+    "bank": "Shinhan",
+    "metric": "CR",
+    "query": "Shinhan IJE current ratio financial covenant"
+  },
+  {
+    "id": "F30",
+    "doc": "WIFI",
+    "entity": "IJE",
+    "bank": "Shinhan",
+    "metric": "DER",
+    "query": "Shinhan IJE debt to equity ratio financial covenant"
+  },
+  {
+    "id": "F31",
+    "doc": "WIFI",
+    "entity": "IJE",
+    "bank": "Shinhan",
+    "metric": "DSCR",
+    "query": "Shinhan IJE debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "F32",
+    "doc": "WIFI",
+    "entity": "IJE",
+    "bank": "Shinhan",
+    "metric": "Quick ratio",
+    "query": "Shinhan IJE quick ratio financial covenant"
+  }
+]

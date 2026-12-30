@@ -1,0 +1,6 @@
+services:
+  review:
+    volumes:
+      - ./.local-pdfs/finance:/workspace/.local-pdfs/finance:ro
+      - ./.local-pdfs/debt:/workspace/.local-pdfs/debt:ro
+      - ./.local-pdfs/reliability:/workspace/.local-pdfs/reliability:ro

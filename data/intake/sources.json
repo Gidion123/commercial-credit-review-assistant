@@ -1,0 +1,52 @@
+{
+  "INDS_2024": {
+    "group": "development",
+    "url": "https://indospring.co.id/assets/img/file/Financial_Statements_2024.pdf",
+    "sha256": "dd405bad2f0984e7f3466ee7512edc052cb1623da529fb01467ea797f3f1a68b"
+  },
+  "DLTA_2024": {
+    "group": "development",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/DLTA_Q4_2024.pdf",
+    "sha256": "e6ad733a01ab543d6f3918417e11b6c43943213cafdcee5933c303acde2ba309"
+  },
+  "BALI_2024": {
+    "group": "holdout",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/BALI_Q4_2024.pdf",
+    "sha256": "6e4c0fac651d23e95dc41ade1e063a7cdef59803e43f39c6475d67f75e2d85f2"
+  },
+  "BKDP_2024": {
+    "group": "holdout",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/BKDP_Q4_2024.pdf",
+    "sha256": "9cfe3b11c5dd6142edc20ae173f7c1b735770c01b5e87be178b6d8f1d744ec56"
+  },
+  "CAMP_2025": {
+    "group": "holdout",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CAMP_Q4_2025.pdf",
+    "sha256": "0276d2ca6f803b42a20062dbfaa4b9ab9326fd1f63db1aaaea97aa2d63a1b2d8"
+  },
+  "KBLI_2025": {
+    "group": "holdout",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/KBLI_Q4_2025.pdf",
+    "sha256": "863b2edb8a1a1540b70a3515b39010ee3ce0e9b8ee3751366cb845e2ace7114d"
+  },
+  "ARNA_2025": {
+    "group": "holdout",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/ARNA_Q4_2025.pdf",
+    "sha256": "9e0062fb355ae1dcd4c07dbf251310a3c9a7a5026f8a66b2eb6833c12f88f026"
+  },
+  "HOKI_2025": {
+    "group": "fresh",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/HOKI_Q4_2025.pdf",
+    "sha256": "19ac791c749b4d8c8ad2545f797e6f42b930324c1421bb0d5fab6da012ec7ac9"
+  },
+  "MLIA_2024": {
+    "group": "fresh",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2024/q4/MLIA_Q4_2024.pdf",
+    "sha256": "3551ff773ef7c0afab3a016dcd7ed4fbf9001eccb26ab95ef5d196f746b178ef"
+  },
+  "CEKA_2025": {
+    "group": "fresh",
+    "url": "https://www.indopremier.com/xdir/news/LAPORAN%20KEUANGAN/2025/q4/CEKA_Q4_2025.pdf",
+    "sha256": "7214554942d4418c31e8f0429ec4e926d284cbf1b8205f4f1890f3fe832b4553"
+  }
+}

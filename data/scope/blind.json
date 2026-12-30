@@ -1,0 +1,274 @@
+[
+  {
+    "id": "H01",
+    "doc": "KIJA",
+    "entity": "LNG",
+    "bank": "Ina",
+    "metric": "DSCR",
+    "query": "Ina LNG debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H02",
+    "doc": "KIJA",
+    "entity": "LNG",
+    "bank": "Ina",
+    "metric": "DER",
+    "query": "Ina LNG debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H03",
+    "doc": "KIJA",
+    "entity": "JI",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC JI debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H04",
+    "doc": "KIJA",
+    "entity": "JI",
+    "bank": "OCBC",
+    "metric": "Adjusted CR",
+    "query": "OCBC JI adjusted current ratio financial covenant"
+  },
+  {
+    "id": "H05",
+    "doc": "KIJA",
+    "entity": "JI",
+    "bank": "OCBC",
+    "metric": "Quick ratio",
+    "query": "OCBC JI quick ratio financial covenant"
+  },
+  {
+    "id": "H06",
+    "doc": "BRPT",
+    "entity": "GI",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "OCBC GI debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H07",
+    "doc": "BRPT",
+    "entity": "GTA",
+    "bank": "OCBC",
+    "metric": "DER",
+    "query": "OCBC GTA debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H08",
+    "doc": "BRPT",
+    "entity": "GTA",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC GTA debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H09",
+    "doc": "BRPT",
+    "entity": "Company",
+    "bank": "Tabungan Negara",
+    "metric": "CR",
+    "query": "Tabungan Negara Company current ratio financial covenant"
+  },
+  {
+    "id": "H10",
+    "doc": "BRPT",
+    "entity": "GI",
+    "bank": "OCBC",
+    "metric": "DSCR",
+    "query": "OCBC GI debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H11",
+    "doc": "BHIT",
+    "entity": "MVN",
+    "bank": "",
+    "metric": "CR",
+    "query": "MVN current ratio financial covenant"
+  },
+  {
+    "id": "H12",
+    "doc": "BHIT",
+    "entity": "MVN",
+    "bank": "",
+    "metric": "DSCR",
+    "query": "MVN debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H13",
+    "doc": "BHIT",
+    "entity": "MVN",
+    "bank": "",
+    "metric": "Quick ratio",
+    "query": "MVN quick ratio financial covenant"
+  },
+  {
+    "id": "H14",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "CR",
+    "query": "Negara Indonesia Qorser current ratio financial covenant"
+  },
+  {
+    "id": "H15",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "DER",
+    "query": "Negara Indonesia Qorser debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H16",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "DSCR",
+    "query": "Negara Indonesia Qorser debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H17",
+    "doc": "WGSH",
+    "entity": "Qorser",
+    "bank": "Negara Indonesia",
+    "metric": "ICR",
+    "query": "Negara Indonesia Qorser interest coverage ratio financial covenant"
+  },
+  {
+    "id": "H18",
+    "doc": "JSMR",
+    "entity": "Company",
+    "bank": "SMI",
+    "metric": "ICR",
+    "query": "SMI Company interest coverage ratio financial covenant"
+  },
+  {
+    "id": "H19",
+    "doc": "JSMR",
+    "entity": "Company",
+    "bank": "SMI",
+    "metric": "DER",
+    "query": "SMI Company debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H20",
+    "doc": "JSMR",
+    "entity": "Company",
+    "bank": "SMI",
+    "metric": "Quick ratio",
+    "query": "SMI Company quick ratio financial covenant"
+  },
+  {
+    "id": "H21",
+    "doc": "BNBR",
+    "entity": "BPI",
+    "bank": "",
+    "metric": "CR",
+    "query": "BPI current ratio financial covenant"
+  },
+  {
+    "id": "H22",
+    "doc": "BNBR",
+    "entity": "BPI",
+    "bank": "",
+    "metric": "DER",
+    "query": "BPI debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H23",
+    "doc": "BNBR",
+    "entity": "BPI",
+    "bank": "",
+    "metric": "DSCR",
+    "query": "BPI debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H24",
+    "doc": "BNBR",
+    "entity": "BMC",
+    "bank": "",
+    "metric": "CR",
+    "query": "BMC current ratio financial covenant"
+  },
+  {
+    "id": "H25",
+    "doc": "BNBR",
+    "entity": "BMC",
+    "bank": "",
+    "metric": "DER",
+    "query": "BMC debt to equity ratio financial covenant"
+  },
+  {
+    "id": "H26",
+    "doc": "BNBR",
+    "entity": "BMC",
+    "bank": "",
+    "metric": "DSCR",
+    "query": "BMC debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H27",
+    "doc": "BNBR",
+    "entity": "BMC",
+    "bank": "",
+    "metric": "Quick ratio",
+    "query": "BMC quick ratio financial covenant"
+  },
+  {
+    "id": "H28",
+    "doc": "PEHA",
+    "entity": "Company",
+    "bank": "Negara Indonesia",
+    "metric": "DSCR",
+    "query": "Negara Indonesia Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H29",
+    "doc": "PEHA",
+    "entity": "Company",
+    "bank": "Maybank",
+    "metric": "DSCR",
+    "query": "Maybank Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H30",
+    "doc": "PEHA",
+    "entity": "Lucas Djaja",
+    "bank": "Maybank",
+    "metric": "DSCR",
+    "query": "Maybank Lucas Djaja debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H31",
+    "doc": "PEHA",
+    "entity": "Company",
+    "bank": "Maybank",
+    "metric": "Quick ratio",
+    "query": "Maybank Company quick ratio financial covenant"
+  },
+  {
+    "id": "H32",
+    "doc": "PPRO",
+    "entity": "Company",
+    "bank": "Danamon",
+    "metric": "ICR",
+    "query": "Danamon Company interest coverage ratio financial covenant"
+  },
+  {
+    "id": "H33",
+    "doc": "PPRO",
+    "entity": "Company",
+    "bank": "Danamon",
+    "metric": "DSCR",
+    "query": "Danamon Company debt service coverage ratio financial covenant"
+  },
+  {
+    "id": "H34",
+    "doc": "PPRO",
+    "entity": "Wisma Seratus Sejahtera",
+    "bank": "Danamon",
+    "metric": "DSCR",
+    "query": "Danamon Wisma Seratus Sejahtera debt service coverage ratio financial covenant"
+  }
+]

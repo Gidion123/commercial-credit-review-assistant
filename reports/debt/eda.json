@@ -1,0 +1,340 @@
+{
+  "AKRA": {
+    "loc": {
+      "pages": 153,
+      "sparse": 0,
+      "mentions": 39,
+      "chosen": {
+        "balance": [
+          14,
+          15,
+          16
+        ],
+        "income": [
+          17,
+          18
+        ],
+        "cash": [
+          21,
+          22
+        ]
+      },
+      "ms": 484,
+      "bank_mentions": 47,
+      "rate_mentions": 8,
+      "maturity_mentions": 18,
+      "v20_fields": [
+        "cash",
+        "liabilities",
+        "equity",
+        "sales",
+        "cost",
+        "pbt",
+        "profit",
+        "cfo",
+        "opening",
+        "closing"
+      ]
+    },
+    "lines": {
+      "14": [
+        "piutang usaha jangka panjang long-term trade receivables",
+        "penghasilan jangka panjang 70.449.440 26c 15.571.175 tax refund - long-term"
+      ],
+      "15": [
+        "liabilitas dan ekuitas liabilities and equity",
+        "liabilitas liabilities",
+        "liabilitas jangka pendek current liabilities",
+        "hutang bank jangka pendek 237.365.000 3,17 7.000.000 short-term bank loan",
+        "liabilitas imbalan kerja short-term employee",
+        "jangka pendek 118.052.612 28 144.298.160 benefits liabilities",
+        "liabilitas sewa jangka pendek 71.402.299 3,16 45.084.227 current lease liabilities",
+        "liabilitas kontrak jangka pendek 311.093.601 12 272.002.142 current contract liabilities",
+        "hutang bank jangka panjang current maturities of long-term",
+        "yang jatuh tempo dalam satu tahun 1.182.438.653 3,18 1.140.851.204 bank loans",
+        "total liabilitas jangka pendek 15.837.200.190 13.454.247.427 total current liabilities",
+        "liabilitas jangka panjang non-current liabilities",
+        "liabilitas pajak tangguhan - neto 40.939.690 26d 25.699.726 deferred tax liabilities - net",
+        "hutang bank jangka panjang",
+        "yang jatuh tempo dalam long-term bank loans",
+        "liabilitas imbalan pasca kerja 210.005.038 28 179.043.946 post-employment benefits liabilities",
+        "liabilitas kontrak jangka panjang 631.125.850 12 631.405.255 non-current contract liabilities",
+        "liabilitas sewa jangka panjang 518.488.414 3,16 479.142.813 non-current lease liabilities",
+        "liabilitas jangka panjang lainnya 11.484.687 16.011.040 other non-current liabilities",
+        "total liabilitas jangka panjang 5.115.131.598 5.030.444.467 total non-current liabilities",
+        "total liabilitas 20.952.331.788 18.484.691.894 total liabilities"
+      ],
+      "16": [
+        "kepentingan nonpengendali 3.454.013.837 19 3.061.455.835 non-controlling interests",
+        "total liabilitas dan ekuitas 36.562.281.257 33.108.684.368 total liabilities and equity"
+      ],
+      "17": [
+        "pendapatan sewa 285.927.217 272.367.254 rental income",
+        "penghasilan keuangan 290.778.124 352.599.086 finance income",
+        "penghasilan keuangan (45.491.265) (53.714.989) to finance income",
+        "beban keuangan (73.767.925) 16,17,18 (84.909.111) finance costs"
+      ],
+      "18": [
+        "kepentingan nonpengendali 350.799.931 19 174.349.537 non-controlling interests",
+        "kepentingan nonpengendali 375.686.116 19 198.545.388 non-controlling interests"
+      ],
+      "21": [
+        "penghasilan keuangan 188.704.147 215.740.530 finance income",
+        "beban keuangan (24.082.337) (52.398.505) finance costs",
+        "dan kapitalisasi bunga (1.116.305.087) 13 (1.232.041.471) and interest capitalization"
+      ],
+      "22": [
+        "pendanaan financing activities",
+        "penambahan hutang bank",
+        "jangka pendek 315.615.000 17 300.500.000 proceeds of short-term bank loans",
+        "pembayaran hutang bank",
+        "jangka pendek (85.250.000) 17 (298.500.000) repayments of short-term bank loans",
+        "penambahan hutang bank",
+        "jangka panjang 1.488.745.613 18 2.700.000.000 proceeds of long-term bank loans",
+        "pembayaran hutang bank",
+        "jangka panjang (1.391.156.266) 18 (2.120.433.892) repayments of long-term bank loans",
+        "pembayaran liabilitas sewa (79.841.595) 16 (131.265.846) payment of lease liabilities",
+        "pembayaran hutang obligasi (37.000.000) payment of bonds payable",
+        "kepentingan nonpengendali non-controlling interest",
+        "aktivitas pendanaan (1.689.217.468) (1.470.031.624) financing activities"
+      ]
+    }
+  },
+  "CMRY": {
+    "loc": {
+      "pages": 108,
+      "sparse": 2,
+      "mentions": 34,
+      "chosen": {
+        "balance": [
+          13,
+          14
+        ],
+        "income": [
+          15,
+          16
+        ],
+        "cash": [
+          18
+        ]
+      },
+      "ms": 333,
+      "bank_mentions": 19,
+      "rate_mentions": 4,
+      "maturity_mentions": 15,
+      "v20_fields": [
+        "cash",
+        "liabilities",
+        "equity",
+        "cost",
+        "pbt",
+        "tax",
+        "profit",
+        "opening",
+        "closing"
+      ]
+    },
+    "lines": {
+      "13": [],
+      "14": [
+        "liabilitas dan ekuitas liabilities and equity",
+        "liabilitas liabilities",
+        "liabilitas jangka pendek current liabilities",
+        "liabilitas imbalan kerja jangka pendek 72.521 17 71.511 short-term employee benefits liability",
+        "bagian lancar atas liabilitas sewa 427 11 373 current maturity of lease liabilities",
+        "total liabilitas",
+        "jangka pendek 1.882.266 1.390.297 total current liabilities",
+        "liabilitas jangka panjang non-current liabilities",
+        "liabilitas sewa setelah lease liabilities",
+        "liabilitas imbalan kerja 74.137 18 48.226 employee benefits liability",
+        "total liabilitas total non-current",
+        "jangka panjang 74.137 49.126 liabilities",
+        "total liabilitas 1.956.403 1.439.423 total liabilities",
+        "kepentingan nonpengendali 183 22 174 non-controlling interests",
+        "total liabilitas total liabilities"
+      ],
+      "15": [
+        "pendapatan keuangan 261.476 28 225.238 finance income",
+        "biaya keuangan (2.487) 28 (1.341) finance costs"
+      ],
+      "16": [
+        "kembali atas liabilitas gain/(loss) on employee",
+        "kepentingan nonpengendali 131 22 88 non-controlling interests",
+        "kepentingan nonpengendali 130 22 88 non-controlling interests"
+      ],
+      "18": [
+        "penerimaan dari pendapatan keuangan 172.148 136.347 receipt of finance income",
+        "aktivitas pendanaan financing activities",
+        "pembayaran beban bunga payments of interest expenses",
+        "dan provisi bank (2.410) (1.234) and bank provision",
+        "pembayaran atas liabilitas sewa (923) 11 (450) payments of lease liabilities",
+        "aktivitas pendanaan (1.987.125) (715.844) financing activities"
+      ]
+    }
+  },
+  "DSNG": {
+    "loc": {
+      "pages": 109,
+      "sparse": 5,
+      "mentions": 17,
+      "chosen": {
+        "balance": [
+          4,
+          5,
+          6
+        ],
+        "income": [
+          7
+        ],
+        "cash": [
+          10
+        ]
+      },
+      "ms": 465,
+      "bank_mentions": 36,
+      "rate_mentions": 4,
+      "maturity_mentions": 15,
+      "v20_fields": [
+        "cash",
+        "liabilities",
+        "cost",
+        "tax"
+      ]
+    },
+    "lines": {
+      "4": [
+        "pinjaman kepada pihak berelasi 3g,10 14.142 loan to a related party",
+        "pinjaman kepada pihak ketiga 3g,9 58.023 45.518 loan to third parties",
+        "pinjaman kepada pihak berelasi 3g,10 127.276 loan to a related party"
+      ],
+      "5": [
+        "liabilitas dan ekuitas liabilities and equity",
+        "liabilitas liabilities",
+        "liabilitas jangka pendek current liabilities",
+        "utang bank jangka pendek 3g,20 21.507 476.957 short-term bank loans",
+        "liabilitas sewa yang jatuh tempo dalam satu",
+        "utang bank jangka panjang yang jatuh tempo current maturities of long-term",
+        "dalam satu tahun 3g,20 889.316 597.660 bank loans",
+        "utang obligasi 3g,21 181.924 bonds payable",
+        "liabilitas jangka pendek lainnya 3g,24 357.192 304.069 other current liabilities",
+        "total liabilitas jangka pendek 2.308.339 2.530.342 total current liabilities",
+        "liabilitas jangka panjang non-current liabilities",
+        "liabilitas imbalan kerja 3o,26 347.395 333.052 employee benefits obligation",
+        "liabilitas pajak tangguhan 3s,27e 136.413 154.805 deferred tax liabilities",
+        "pinjaman dari pihak ketiga 3g,25 503.460 484.860 loan from third party",
+        "liabilitas sewa, setelah dikurangi bagian yang lease liabilities, net of current",
+        "utang bank jangka panjang, setelah dikurangi long-term bank loans,",
+        "liabilitas jangka panjang lainnya 42 36.467 other non-current liabilities",
+        "total liabilitas jangka panjang 3.665.987 4.984.759 total non-current liabilities",
+        "total liabilitas 5.974.326 7.515.101 total liabilities"
+      ],
+      "6": [
+        "kepentingan nonpengendali 3a,32 162.077) 173.830) non-controlling interests",
+        "total liabilitas dan ekuitas 17.617.196) 17.412.416) total liabilities and equity"
+      ],
+      "7": [
+        "penghasilan keuangan 3r,37 12.552) 21.277) finance income",
+        "biaya keuangan 3r,37 (452.485) (550.689) finance costs",
+        "pengukuran kembali liabilitas imbalan pasti (32.813) 18.569) remeasurement of defined benefit liabilities",
+        "laba sebelum bunga, pajak, depresiasi dan 43 4.077.998) 3.096.491) earnings before interest tax,",
+        "kepentingan nonpengendali (11.692) (1.118) non-controlling interests",
+        "kepentingan nonpengendali (11.756) 311) non-controlling interests"
+      ],
+      "10": [
+        "penerimaan bunga 12.552) 21.277) receipts of interest",
+        "pembayaran bunga (424.768) (499.762) interest paid",
+        "pembayaran bunga pinjaman yang payment of interest which is",
+        "pinjaman kepada pihak ketiga 9 (12.505) 159.921) loan to third parties",
+        "pinjaman kepada pihak berelasi 10 141.418) 61.845) loan to a related party",
+        "pendanaan: financing activities:",
+        "pembayaran utang bank jangka pendek 20 (455.450) (516.606) repayments of short-term bank loans",
+        "penerimaan dari utang bank jangka panjang 20 22.989) 1.460.236) proceeds from long-term bank loans",
+        "pembayaran utang bank jangka panjang 20 (1.041.228) (854.235) repayments of long-term bank loans",
+        "pembayaran liabilitas sewa 17 (19.859) (29.009) repayment of lease liabilities",
+        "pembayaran utang obligasi 21 (181.924) -) payments of bonds payable",
+        "pendanaan (1.929.868) (172.811) net cash used in financing activities"
+      ]
+    }
+  },
+  "INTP": {
+    "loc": {
+      "pages": 107,
+      "sparse": 9,
+      "mentions": 31,
+      "chosen": {
+        "balance": [
+          11,
+          12,
+          13
+        ],
+        "income": [
+          14,
+          15
+        ],
+        "cash": [
+          17
+        ]
+      },
+      "ms": 534,
+      "bank_mentions": 32,
+      "rate_mentions": 3,
+      "maturity_mentions": 16,
+      "v20_fields": [
+        "cash",
+        "liabilities",
+        "equity",
+        "sales",
+        "cost",
+        "pbt",
+        "tax",
+        "profit",
+        "cfo",
+        "opening",
+        "closing"
+      ]
+    },
+    "lines": {
+      "11": [],
+      "12": [
+        "liabilitas liabilities",
+        "liabilitas jangka pendek current liabilities",
+        "utang bank jangka pendek 1.000.000 12 2.000.000 short-term bank loan",
+        "liabilitas imbalan kerja short-term employee",
+        "jangka pendek 430.980 14 407.452 benefit liabilities",
+        "liabilitas sewa yang jatuh current maturities of",
+        "jumlah liabilitas",
+        "jangka pendek 6.104.197 7.175.129 total current liabilities",
+        "liabilitas jangka panjang non-current liabilities",
+        "utang bank jangka panjang 1.000.000 12 long-term bank loan",
+        "liabilitas sewa - setelah",
+        "liabilitas pajak tangguhan - neto 597.772 11d 535.474 deferred tax liabilities - net",
+        "liabilitas imbalan kerja long-term employee",
+        "jangka panjang 363.697 14 363.513 benefit liabilities",
+        "provisi jangka panjang 134.482 125.828 long-term provisions",
+        "jumlah liabilitas jangka total non-current",
+        "jumlah liabilitas 8.522.242 8.305.656 total liabilities"
+      ],
+      "13": [
+        "jumlah liabilitas dan total liabilities"
+      ],
+      "14": [
+        "pendapatan keuangan 207.315 133.332 finance income",
+        "biaya keuangan (172.536) (181.562) finance costs",
+        "kembali liabilitas imbalan kerja (1.004) 14 15.365 employee benefit liabilities"
+      ],
+      "15": [
+        "kepentingan nonpengendali non-controlling interests",
+        "kepentingan nonpengendali non-controlling interests"
+      ],
+      "17": [
+        "keuangan 166.830 101.309 receipts of finance income",
+        "pendanaan financing activities",
+        "penerimaan dari utang bank 1.000.000 12 2.000.000 receipt from bank loan",
+        "pembayaran utang bank (1.000.000) 12 (2.000.000) payment of bank loan",
+        "pembayaran liabilitas sewa (494.303) (538.610) payments of lease liabilities",
+        "pembayaran beban bunga dan payments of interest expense",
+        "aktivitas pendanaan (1.831.999) (1.587.674) financing activities"
+      ]
+    }
+  }
+}

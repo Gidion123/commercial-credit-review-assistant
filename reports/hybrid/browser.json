@@ -1,0 +1,38 @@
+[
+  {
+    "test": "BAJA first search",
+    "visible_ms": 368
+  },
+  {
+    "test": "Qwen choose",
+    "visible_ms": 2372
+  },
+  {
+    "test": "SmolLM2 choose",
+    "visible_ms": 854
+  },
+  {
+    "test": "Qwen JSON",
+    "visible_ms": 5451
+  },
+  {
+    "test": "SmolLM2 JSON",
+    "visible_ms": 2881
+  },
+  {
+    "test": "BAJA OCR",
+    "visible_ms": 1876
+  },
+  {
+    "test": "waiver",
+    "visible_ms": 847
+  },
+  {
+    "test": "ZATA ambiguity",
+    "visible_ms": 327
+  },
+  {
+    "test": "Repeated limits",
+    "visible_ms": 334
+  }
+]

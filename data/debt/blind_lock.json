@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-29T05:34:50.300652+00:00",
+  "files": {
+    "data/debt/blind_gold.json": "ced7afa070c9872fbeb6f87b7cbf0553d9bb7dc4e3c225f5d659f1f32acb8ff2",
+    "data/debt/blind_freeze.json": "8a3c60180dfa6556ccd76e288354ec9077df0d8571d5c270e322266c77155b0b"
+  },
+  "reviewer": "One annotation pass. No second independent annotator."
+}

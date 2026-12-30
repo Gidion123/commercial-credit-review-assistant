@@ -1,0 +1,82 @@
+[
+  {
+    "doc": "JATI",
+    "id": "D01",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "CR",
+    "facility": null
+  },
+  {
+    "doc": "JATI",
+    "id": "D02",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "DSCR",
+    "facility": null
+  },
+  {
+    "doc": "JATI",
+    "id": "D03",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "JATI",
+    "id": "D04",
+    "entity": "Company",
+    "bank": "BNI",
+    "metric": "ICR",
+    "facility": null
+  },
+  {
+    "doc": "JARR",
+    "id": "D05",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "facility": "1"
+  },
+  {
+    "doc": "JARR",
+    "id": "D06",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DER",
+    "facility": "1"
+  },
+  {
+    "doc": "JARR",
+    "id": "D07",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DSCR",
+    "facility": "2"
+  },
+  {
+    "doc": "JARR",
+    "id": "D08",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DER",
+    "facility": "2"
+  },
+  {
+    "doc": "JARR",
+    "id": "D09",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "DER",
+    "facility": null
+  },
+  {
+    "doc": "JARR",
+    "id": "D10",
+    "entity": "Company",
+    "bank": "Mandiri",
+    "metric": "ICR",
+    "facility": "2"
+  }
+]

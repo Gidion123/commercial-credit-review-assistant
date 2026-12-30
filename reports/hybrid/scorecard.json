@@ -1,0 +1,698 @@
+{
+  "dev": {
+    "retrieval": {
+      "BM25": {
+        "n": 15,
+        "top1": 14,
+        "hit3": 15,
+        "mrr10": 0.967,
+        "ndcg5": 0.975
+      },
+      "Dense": {
+        "n": 15,
+        "top1": 10,
+        "hit3": 11,
+        "mrr10": 0.708,
+        "ndcg5": 0.709
+      },
+      "Hybrid": {
+        "n": 15,
+        "top1": 10,
+        "hit3": 13,
+        "mrr10": 0.786,
+        "ndcg5": 0.839
+      },
+      "Rerank": {
+        "n": 15,
+        "top1": 12,
+        "hit3": 15,
+        "mrr10": 0.9,
+        "ndcg5": 0.926
+      },
+      "Blend": {
+        "n": 15,
+        "top1": 11,
+        "hit3": 15,
+        "mrr10": 0.867,
+        "ndcg5": 0.902
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 16,
+        "valid": 15,
+        "targets": 13,
+        "joint": 4,
+        "controls": 3,
+        "abstained": 2,
+        "unsupported": 1,
+        "matches": 3,
+        "wrong_matches": 0,
+        "p50": 5700,
+        "p95": 6163
+      },
+      "SmolLM2": {
+        "n": 16,
+        "valid": 0,
+        "targets": 13,
+        "joint": 0,
+        "controls": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2151,
+        "p95": 2459
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 11,
+        "wrong": 1,
+        "controls_passed": 3,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 5,
+        "wrong": 1,
+        "controls_passed": 2,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 11,
+        "wrong": 1,
+        "controls_passed": 3,
+        "unsupported": 0
+      }
+    }
+  },
+  "test": {
+    "retrieval": {
+      "BM25": {
+        "n": 16,
+        "top1": 13,
+        "hit3": 16,
+        "mrr10": 0.896,
+        "ndcg5": 0.923
+      },
+      "Dense": {
+        "n": 16,
+        "top1": 10,
+        "hit3": 14,
+        "mrr10": 0.775,
+        "ndcg5": 0.831
+      },
+      "Hybrid": {
+        "n": 16,
+        "top1": 11,
+        "hit3": 16,
+        "mrr10": 0.833,
+        "ndcg5": 0.876
+      },
+      "Rerank": {
+        "n": 16,
+        "top1": 13,
+        "hit3": 15,
+        "mrr10": 0.88,
+        "ndcg5": 0.91
+      },
+      "Blend": {
+        "n": 16,
+        "top1": 13,
+        "hit3": 16,
+        "mrr10": 0.885,
+        "ndcg5": 0.914
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 17,
+        "valid": 17,
+        "targets": 14,
+        "joint": 4,
+        "controls": 3,
+        "abstained": 1,
+        "unsupported": 2,
+        "matches": 5,
+        "wrong_matches": 1,
+        "p50": 6111,
+        "p95": 6821
+      },
+      "SmolLM2": {
+        "n": 17,
+        "valid": 0,
+        "targets": 14,
+        "joint": 0,
+        "controls": 3,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2211,
+        "p95": 2822
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 10,
+        "wrong": 3,
+        "controls_passed": 2,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 6,
+        "wrong": 2,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 11,
+        "wrong": 3,
+        "controls_passed": 3,
+        "unsupported": 0
+      }
+    }
+  },
+  "BAJA": {
+    "retrieval": {
+      "BM25": {
+        "n": 4,
+        "top1": 4,
+        "hit3": 4,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Dense": {
+        "n": 4,
+        "top1": 4,
+        "hit3": 4,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Hybrid": {
+        "n": 4,
+        "top1": 4,
+        "hit3": 4,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Rerank": {
+        "n": 4,
+        "top1": 4,
+        "hit3": 4,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Blend": {
+        "n": 4,
+        "top1": 4,
+        "hit3": 4,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 4,
+        "valid": 4,
+        "targets": 3,
+        "joint": 1,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 1,
+        "matches": 1,
+        "wrong_matches": 0,
+        "p50": 5700,
+        "p95": 6087
+      },
+      "SmolLM2": {
+        "n": 4,
+        "valid": 0,
+        "targets": 3,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2080,
+        "p95": 2354
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 3,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 1,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 3,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  },
+  "IDPR": {
+    "retrieval": {
+      "BM25": {
+        "n": 6,
+        "top1": 5,
+        "hit3": 6,
+        "mrr10": 0.917,
+        "ndcg5": 0.938
+      },
+      "Dense": {
+        "n": 6,
+        "top1": 3,
+        "hit3": 4,
+        "mrr10": 0.583,
+        "ndcg5": 0.605
+      },
+      "Hybrid": {
+        "n": 6,
+        "top1": 3,
+        "hit3": 5,
+        "mrr10": 0.672,
+        "ndcg5": 0.753
+      },
+      "Rerank": {
+        "n": 6,
+        "top1": 4,
+        "hit3": 6,
+        "mrr10": 0.833,
+        "ndcg5": 0.877
+      },
+      "Blend": {
+        "n": 6,
+        "top1": 4,
+        "hit3": 6,
+        "mrr10": 0.833,
+        "ndcg5": 0.877
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 6,
+        "valid": 5,
+        "targets": 5,
+        "joint": 2,
+        "controls": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "matches": 2,
+        "wrong_matches": 0,
+        "p50": 5912,
+        "p95": 6163
+      },
+      "SmolLM2": {
+        "n": 6,
+        "valid": 0,
+        "targets": 5,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2246,
+        "p95": 2459
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 4,
+        "wrong": 1,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 2,
+        "wrong": 1,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 4,
+        "wrong": 1,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  },
+  "ELPI": {
+    "retrieval": {
+      "BM25": {
+        "n": 5,
+        "top1": 5,
+        "hit3": 5,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Dense": {
+        "n": 5,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 0.625,
+        "ndcg5": 0.6
+      },
+      "Hybrid": {
+        "n": 5,
+        "top1": 3,
+        "hit3": 4,
+        "mrr10": 0.75,
+        "ndcg5": 0.812
+      },
+      "Rerank": {
+        "n": 5,
+        "top1": 4,
+        "hit3": 5,
+        "mrr10": 0.9,
+        "ndcg5": 0.926
+      },
+      "Blend": {
+        "n": 5,
+        "top1": 3,
+        "hit3": 5,
+        "mrr10": 0.8,
+        "ndcg5": 0.852
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 6,
+        "valid": 6,
+        "targets": 5,
+        "joint": 1,
+        "controls": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 5154,
+        "p95": 5916
+      },
+      "SmolLM2": {
+        "n": 6,
+        "valid": 0,
+        "targets": 5,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 1855,
+        "p95": 2261
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 4,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 2,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 4,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  },
+  "SMIL": {
+    "retrieval": {
+      "BM25": {
+        "n": 5,
+        "top1": 5,
+        "hit3": 5,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Dense": {
+        "n": 5,
+        "top1": 4,
+        "hit3": 5,
+        "mrr10": 0.9,
+        "ndcg5": 0.926
+      },
+      "Hybrid": {
+        "n": 5,
+        "top1": 4,
+        "hit3": 5,
+        "mrr10": 0.9,
+        "ndcg5": 0.926
+      },
+      "Rerank": {
+        "n": 5,
+        "top1": 5,
+        "hit3": 5,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Blend": {
+        "n": 5,
+        "top1": 5,
+        "hit3": 5,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 6,
+        "valid": 6,
+        "targets": 5,
+        "joint": 2,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 1,
+        "matches": 2,
+        "wrong_matches": 0,
+        "p50": 6702,
+        "p95": 6821
+      },
+      "SmolLM2": {
+        "n": 6,
+        "valid": 0,
+        "targets": 5,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2671,
+        "p95": 2822
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 5,
+        "wrong": 0,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 3,
+        "wrong": 0,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 5,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  },
+  "KINO": {
+    "retrieval": {
+      "BM25": {
+        "n": 3,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Dense": {
+        "n": 3,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Hybrid": {
+        "n": 3,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Rerank": {
+        "n": 3,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      },
+      "Blend": {
+        "n": 3,
+        "top1": 3,
+        "hit3": 3,
+        "mrr10": 1.0,
+        "ndcg5": 1.0
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 2,
+        "valid": 2,
+        "targets": 1,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 1,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 6106,
+        "p95": 6111
+      },
+      "SmolLM2": {
+        "n": 2,
+        "valid": 0,
+        "targets": 1,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 1993,
+        "p95": 2556
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 1,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 1,
+        "wrong": 0,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 1,
+        "wrong": 0,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  },
+  "ZATA": {
+    "retrieval": {
+      "BM25": {
+        "n": 8,
+        "top1": 5,
+        "hit3": 8,
+        "mrr10": 0.792,
+        "ndcg5": 0.845
+      },
+      "Dense": {
+        "n": 8,
+        "top1": 3,
+        "hit3": 6,
+        "mrr10": 0.613,
+        "ndcg5": 0.708
+      },
+      "Hybrid": {
+        "n": 8,
+        "top1": 4,
+        "hit3": 8,
+        "mrr10": 0.729,
+        "ndcg5": 0.799
+      },
+      "Rerank": {
+        "n": 8,
+        "top1": 5,
+        "hit3": 7,
+        "mrr10": 0.76,
+        "ndcg5": 0.82
+      },
+      "Blend": {
+        "n": 8,
+        "top1": 5,
+        "hit3": 8,
+        "mrr10": 0.771,
+        "ndcg5": 0.829
+      }
+    },
+    "readers": {
+      "Qwen": {
+        "n": 9,
+        "valid": 9,
+        "targets": 8,
+        "joint": 2,
+        "controls": 1,
+        "abstained": 1,
+        "unsupported": 0,
+        "matches": 3,
+        "wrong_matches": 1,
+        "p50": 6082,
+        "p95": 6356
+      },
+      "SmolLM2": {
+        "n": 9,
+        "valid": 0,
+        "targets": 8,
+        "joint": 0,
+        "controls": 1,
+        "abstained": 0,
+        "unsupported": 0,
+        "matches": 0,
+        "wrong_matches": 0,
+        "p50": 2150,
+        "p95": 2735
+      }
+    },
+    "selection": {
+      "Qwen": {
+        "joint": 4,
+        "wrong": 3,
+        "controls_passed": 1,
+        "unsupported": 0
+      },
+      "SmolLM2": {
+        "joint": 2,
+        "wrong": 2,
+        "controls_passed": 0,
+        "unsupported": 0
+      },
+      "Only phrases": {
+        "joint": 5,
+        "wrong": 3,
+        "controls_passed": 1,
+        "unsupported": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,303 @@
+[
+  {
+    "id": "D01",
+    "scope": {
+      "raw": "1",
+      "ms": 2544,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "339369263949b7b0fd1ada06f25f34c5aaba70dd835105cd325f599a00c8f680",
+      "rules": {
+        "page": 64,
+        "op": "<=",
+        "value": "1.50",
+        "pos": 2359
+      },
+      "selector": {
+        "page": 64,
+        "op": "<=",
+        "value": "1.50",
+        "pos": 695
+      },
+      "checked": {
+        "page": 64,
+        "op": "<=",
+        "value": "1.50",
+        "pos": 695
+      }
+    }
+  },
+  {
+    "id": "D04",
+    "scope": {
+      "raw": "1",
+      "ms": 2527,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "2c6a15a295662142d02f6d6c222b9ca65e9a7509115466798b0e26f9230e4524",
+      "rules": {
+        "page": 66,
+        "op": "<=",
+        "value": "2.50",
+        "pos": 2431
+      },
+      "selector": {
+        "page": 66,
+        "op": "<=",
+        "value": "2.50",
+        "pos": 747
+      },
+      "checked": {
+        "page": 66,
+        "op": "<=",
+        "value": "2.50",
+        "pos": 747
+      }
+    }
+  },
+  {
+    "id": "D07",
+    "scope": {
+      "raw": "1",
+      "ms": 2042,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "9c36026fa40887c2dd1c1eabe00ea165566d297dc63cc1bf48c43503d21fee63",
+      "rules": {
+        "page": 49,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 627
+      },
+      "selector": {
+        "page": 49,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 627
+      },
+      "checked": {
+        "page": 49,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 627
+      }
+    }
+  },
+  {
+    "id": "D09",
+    "scope": {
+      "raw": "1",
+      "ms": 1396,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "fc6db5bd681cf39747ed446260c92b13e0b9731354ef985121e9fae3865c0dcb",
+      "rules": {
+        "page": 51,
+        "op": "<=",
+        "value": "1.5",
+        "pos": 2211
+      },
+      "selector": {
+        "page": 51,
+        "op": "<=",
+        "value": "1.5",
+        "pos": 2211
+      },
+      "checked": {
+        "page": 51,
+        "op": "<=",
+        "value": "1.5",
+        "pos": 2211
+      }
+    }
+  },
+  {
+    "id": "D10",
+    "scope": {
+      "raw": "1",
+      "ms": 1380,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "bb5195cc1e78cf3ebc2b489d0a5257b22fa55cf54e28ee68ad8a62de2470b70c",
+      "rules": {
+        "page": 52,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 561
+      },
+      "selector": {
+        "page": 52,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 561
+      },
+      "checked": {
+        "page": 52,
+        "op": ">=",
+        "value": "1.25",
+        "pos": 561
+      }
+    }
+  },
+  {
+    "id": "D13",
+    "scope": {
+      "raw": "1",
+      "ms": 1329,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "baffeda3a1b14fe9d6ecd72f5f30501bc35c300ee00c0835e818c8e1d69433ec",
+      "rules": {
+        "page": 56,
+        "op": "<=",
+        "value": "2.5",
+        "pos": 620
+      },
+      "selector": {
+        "page": 56,
+        "op": "<=",
+        "value": "2.5",
+        "pos": 620
+      },
+      "checked": {
+        "page": 56,
+        "op": "<=",
+        "value": "2.5",
+        "pos": 620
+      }
+    }
+  },
+  {
+    "id": "D16",
+    "scope": {
+      "raw": "1",
+      "ms": 1268,
+      "status": "review candidate",
+      "count": 1,
+      "digest": "b53462c17faaaf8c464eac89398d410c20157dd15dc7b04b20e18af1f35696c5",
+      "rules": {
+        "page": 57,
+        "op": "<=",
+        "value": "3.0",
+        "pos": 4307
+      },
+      "selector": {
+        "page": 57,
+        "op": "<=",
+        "value": "3.0",
+        "pos": 2279
+      },
+      "checked": {
+        "page": 57,
+        "op": "<=",
+        "value": "3.0",
+        "pos": 2279
+      }
+    }
+  },
+  {
+    "id": "D18",
+    "scope": {
+      "raw": "1",
+      "ms": 1606,
+      "status": "no scope evidence",
+      "count": 2,
+      "digest": "8d2313059be172238431f7ffd6a445be8b03ed2d224cf62d5612c95356e87dd7",
+      "rules": null,
+      "selector": {
+        "page": 59,
+        "op": "<=",
+        "value": "3.0",
+        "pos": 379
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "D21",
+    "scope": {
+      "raw": "1",
+      "ms": 1929,
+      "status": "review candidate",
+      "count": 3,
+      "digest": "1314de32d3af4ea4d79c6b09b0bc37d861fe208049ce12ecde2683cb80696daa",
+      "rules": {
+        "page": 64,
+        "op": "<=",
+        "value": "2",
+        "pos": 2731
+      },
+      "selector": {
+        "page": 64,
+        "op": "<=",
+        "value": "2",
+        "pos": 2731
+      },
+      "checked": {
+        "page": 64,
+        "op": "<=",
+        "value": "2",
+        "pos": 2731
+      }
+    }
+  },
+  {
+    "id": "D22",
+    "scope": {
+      "raw": "3",
+      "ms": 2020,
+      "status": "competing limits",
+      "count": 3,
+      "digest": "1314de32d3af4ea4d79c6b09b0bc37d861fe208049ce12ecde2683cb80696daa",
+      "rules": null,
+      "selector": {
+        "page": 64,
+        "op": "<=",
+        "value": "2",
+        "pos": 3244
+      },
+      "checked": null
+    }
+  },
+  {
+    "id": "D23",
+    "scope": {
+      "raw": "2",
+      "ms": 1636,
+      "status": "review candidate",
+      "count": 2,
+      "digest": "ec342452b6a9c351b74623166cb732d19cd486d9602aec0b08eb74fef5201f30",
+      "rules": {
+        "page": 64,
+        "op": ">=",
+        "value": "1.2",
+        "pos": 3021
+      },
+      "selector": {
+        "page": 64,
+        "op": ">=",
+        "value": "1.2",
+        "pos": 3021
+      },
+      "checked": {
+        "page": 64,
+        "op": ">=",
+        "value": "1.2",
+        "pos": 3021
+      }
+    }
+  },
+  {
+    "id": "D24",
+    "scope": {
+      "raw": "",
+      "ms": 0,
+      "status": "no scope evidence",
+      "count": 0,
+      "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "rules": null,
+      "selector": null,
+      "checked": null
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "current",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "hold"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "due_long",
+    "group": "maturity",
+    "status": "hold"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "hold"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "GOOD",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "due_long",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "CPIN",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "PWON",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "PWON",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "PWON",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "current",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "due_long",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "due_short",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "SMSM",
+    "mode": "context",
+    "field": "short",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "WOOD",
+    "mode": "context",
+    "field": "cost",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "WOOD",
+    "mode": "context",
+    "field": "due_lease",
+    "group": "maturity",
+    "status": "exact"
+  },
+  {
+    "code": "WOOD",
+    "mode": "context",
+    "field": "lease_cur",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "WOOD",
+    "mode": "context",
+    "field": "lease_long",
+    "group": "statement",
+    "status": "exact"
+  },
+  {
+    "code": "WOOD",
+    "mode": "context",
+    "field": "pbt",
+    "group": "statement",
+    "status": "exact"
+  }
+]

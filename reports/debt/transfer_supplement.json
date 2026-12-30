@@ -1,0 +1,91 @@
+{
+  "TLKM": {
+    "fixed": {
+      "page": 120,
+      "label": "pinjaman bunga tetap",
+      "value": 37407,
+      "printed": "37.407",
+      "boxes": [
+        [
+          681,
+          341,
+          731,
+          350
+        ]
+      ],
+      "anchors": [
+        [
+          642,
+          327,
+          679,
+          335
+        ],
+        [
+          817,
+          327,
+          854,
+          335
+        ]
+      ]
+    },
+    "floating": {
+      "page": 120,
+      "label": "pinjaman bunga mengambang",
+      "value": 37504,
+      "printed": "37.504",
+      "boxes": [
+        [
+          681,
+          355,
+          731,
+          363
+        ]
+      ],
+      "anchors": [
+        [
+          642,
+          327,
+          679,
+          335
+        ],
+        [
+          817,
+          327,
+          854,
+          335
+        ]
+      ]
+    }
+  },
+  "CLEO": {},
+  "MAPA": {
+    "loan_interest": {
+      "page": 70,
+      "label": "beban bunga utang bank",
+      "value": 12866,
+      "printed": "12.866",
+      "boxes": [
+        [
+          492,
+          693,
+          531,
+          700
+        ]
+      ],
+      "anchors": [
+        [
+          467,
+          634,
+          495,
+          641
+        ],
+        [
+          591,
+          634,
+          620,
+          641
+        ]
+      ]
+    }
+  }
+}

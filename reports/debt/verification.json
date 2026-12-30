@@ -1,0 +1,32 @@
+{
+  "version": "2.1.0",
+  "tests": {
+    "local_with_assets_before_final_bridge": 290,
+    "after_bridge_debt_suite": 22,
+    "warning": "Starlette TestClient httpx deprecation",
+    "clean_passed": 224,
+    "clean_optional_skips": 67,
+    "replayed_notebooks": 86,
+    "missing_pdf_guard": true,
+    "verified_download": "AKRA"
+  },
+  "chrome": {
+    "issuers": 15,
+    "model": "MiniLM",
+    "manual_ocr": "ULTJ 5",
+    "prior_finance_issuers": 12,
+    "scenarios": [
+      "unknown",
+      "invalid exposure",
+      "100 bp",
+      "state across views"
+    ],
+    "median_extract_ms": 1106,
+    "median_render_ms": 1357
+  },
+  "health": {
+    "streamlit": "ok",
+    "api": "rules only"
+  },
+  "scope": "Review demonstration. First runs and post-repair replay are separate."
+}

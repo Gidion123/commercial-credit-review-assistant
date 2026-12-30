@@ -1,0 +1,15 @@
+{
+  "full_tests": 245,
+  "failed": 0,
+  "warning": "Starlette TestClient httpx deprecation",
+  "clean_tests": 178,
+  "optional_skipped": 67,
+  "notebooks_replayed": 64,
+  "chrome": {
+    "full_reports": 14,
+    "layout_comparison": 1,
+    "mobile_width": 390,
+    "audit_downloads": 15,
+    "previous_scan_lab": "passed"
+  }
+}
